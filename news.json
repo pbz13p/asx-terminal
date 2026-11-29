@@ -1,5 +1,30 @@
 [
  {
+  "id": "20261130-overnight",
+  "time": "2026-11-30 07:20",
+  "title": "隔夜市场（周末）：OPEC+维持产量不变、无意外；周末无新利空，今天澳股看矿业能源延续反弹",
+  "what": "周末全球股市休市。上周五收盘：道指50,774.94（周+5.46%），标普7,297.49（周+5.60%），纳指24,129.50（周+6.68%）；布伦特$95.44、WTI $83.08；纽约金期货$3,668.5，银期货$43.70；澳元约0.665（待核）。11月29日（周日）OPEC+七个核心成员声明未宣布任何产量调整，据代表称2027年一季度产量目标维持不变；用于定2027年配额的产能评估延到明年3月底，伊拉克、哈萨克斯坦嫌给的产能数偏低。沙特拉斯坦努拉港周日卫星图显示有油轮停靠，此前胡塞袭击后装船据报暂停。",
+  "why": "OPEC+在伊朗战争和成员产能争议下选择观望，结果与市场预期一致；周末没有新的中美、央行重大消息。",
+  "impact": "今天（11月30日）澳股：OPEC+结果无意外，油价开盘大概率平稳，能源股看中东局势；矿业、黄金延续上周五金属反弹的可能性较大，科技、锂矿小盘看美股期货（墨尔本约10点开盘）。A股周一延续稳市政策情绪，但上周五已暴涨，追高风险大；今天中午12:30公布中国11月官方PMI。本周重点：美国就业数据（美联储12月加息几乎已定）。",
+  "tags": [
+   "隔夜市场"
+  ],
+  "sources": [
+   {
+    "name": "The National（OPEC+）",
+    "url": "https://www.thenationalnews.com/business/energy/2026/11/29/opec-set-to-hold-output-steady-as-capacity-audit-row-delays-2027-quotas/"
+   },
+   {
+    "name": "CNBC（OPEC+）",
+    "url": "https://www.cnbc.com/2026/11/29/opec-oil-output-iran-war.html"
+   },
+   {
+    "name": "Reuters/The Star（油价）",
+    "url": "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/28/the-middle-east-war---oil-notches-first-weekly-gain-in-november-on-supply-fears"
+   }
+  ]
+ },
+ {
   "id": "20261129-overnight",
   "time": "2026-11-29 07:20",
   "title": "隔夜市场（周末）：全球休市；油价周五收$95.4、首个周涨，伊朗称霍尔木兹继续关闭，OPEC+今天开会",
