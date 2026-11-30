@@ -1,5 +1,34 @@
 [
  {
+  "id": "20261201-overnight",
+  "time": "2026-12-01 07:20",
+  "title": "隔夜市场：美股月末续涨，纳指约+1.3%、芯片股领涨；布伦特约$96、金价约$3,660；澳股今天看高开",
+  "what": "美股周一（11月30日）收盘前约1小时（美东15:04）：标普7,350.66（+0.73%），道指50,924.34（+0.29%），纳指24,446.88（+1.32%），罗素2000持平，VIX降7%至22.1；美股墨尔本时间8点收盘，终值待核。美光+6.7%、博通+4.6%、Marvell+6.9%，Anthropic +约9%~12%；软件股走弱（Salesforce -1.2%），英伟达约持平。布伦特约$92~96（各源不一，日内约+1.6%，11月月跌约18%），金价约$3,658（-0.3%），美10年期约4.93%，澳元约0.66（窄幅0.66~0.668）。亚洲周一：韩国Kospi +6.2%，A股创业板+4.02%。",
+  "why": "上周标普创2025年4月来最佳一周后，AI担忧缓和、芯片股年末反弹；英伟达CEO黄仁勋本周赴国会就Megaspeed关系作证（AP称周二，另有报道称12月3日），股价承压；霍尔木兹油轮遇袭、沙特设施受击，油价小涨但月线仍大跌。",
+  "impact": "今天（12月1日）澳股：美股科技、芯片续涨，ASX 200（昨收8,929、两周新高）大概率小幅高开，科技（WiseTech等）、锂矿小盘偏强；能源股随油价小涨，金矿持平偏弱。A股：连续两天大涨后科技股情绪仍热但波动大。本周要点：今天澳洲三季度GDP分项数据、周三澳洲GDP（预期季增0.4%）、周五美国非农，美联储12月8–9日大概率加息。",
+  "tags": [
+   "隔夜市场"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance 直播（盘中数据）",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-november-30-dow-sp-500-nasdaq-tech-crypto-141605527.html"
+   },
+   {
+    "name": "AP / Post-Gazette",
+    "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-november-30-2026-YMHUFZWPLBYIFXPWILGVIQ7TV4/"
+   },
+   {
+    "name": "Reuters / SJV Sun（油价）",
+    "url": "https://sjvsun.com/u-s/oil-prices-rise-but-face-first-monthly-loss-since-june/"
+   },
+   {
+    "name": "StoneX（澳元、本周日程）",
+    "url": "https://www.stonex.com/en-gb/news-and-analysis/aud-usd-outlook-aussie-dollar-bears-face-a-wall-street-roadblock-2026-11-30/"
+   }
+  ]
+ },
+ {
   "id": "20261130-ashare-close-chinext-4pct",
   "time": "2026-11-30 19:20",
   "title": "A股收盘续涨：创业板+4.02%、科创50 +5.63%，成交2.32万亿；澳股收涨1.1%至8,929",
