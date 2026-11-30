@@ -1,5 +1,36 @@
 [
  {
+  "id": "20261130-ashare-close-chinext-4pct",
+  "time": "2026-11-30 19:20",
+  "title": "A股收盘续涨：创业板+4.02%、科创50 +5.63%，成交2.32万亿；澳股收涨1.1%至8,929",
+  "what": "11月30日收盘：沪指+1.89%至3,674.49，深成指+3.14%至11,153.74，创业板指+4.02%至2,542.18，科创50 +5.63%至1,422（11月累计+22.5%）；沪深成交23,237亿元（前日约2万亿），4,956只上涨、525只下跌；半导体、HBM、CPO、通信设备涨停潮，银行、石化下跌。ASX 200收涨1.1%至8,929，连涨3天、两周新高，11月全月+0.2%；WiseTech约+7.7%，力拓+2.6%。",
+  "why": "融资保证金比例下限从100%降到80%今天生效，叠加11月27日国常会稳市部署、六大行回购增持贷款；资金从银行等红利股转向硬科技。澳股跟随上周五美股大涨（标普周涨5.6%），美股期货偏强，中国PMI企稳（制造业49.4）。",
+  "impact": "A股科技股情绪延续，但两天科创50累计涨超20%，短线波动会很大，银行等红利股被抽血；澳股矿业、科技受益于中国和美股情绪。本周风险点：12月8–9日美联储大概率加息、周五美国非农、明天澳储行行长Bullock讲话；布伦特约$92。",
+  "tags": [
+   "A股",
+   "澳股",
+   "宏观"
+  ],
+  "sources": [
+   {
+    "name": "JKN财经日报",
+    "url": "https://news.jkn.co.kr/editions/chinese/post/1134315"
+   },
+   {
+    "name": "21经济网",
+    "url": "https://www.21jingji.com/article/20261130/herald/60bbbb62af89b03357941a3db0cb772b.html"
+   },
+   {
+    "name": "Trading Economics",
+    "url": "https://tradingeconomics.com/australia/stock-market/news/605324"
+   },
+   {
+    "name": "Saxo",
+    "url": "https://www.home.saxo/en-mena/content/articles/macro/market-quick-take---global-risk-sentiment-kicks-off-the-week-on-strong-footing---30-november-2026-30112026"
+   }
+  ]
+ },
+ {
   "id": "20261130-ashare-midday-star50-4.6pct",
   "time": "2026-11-30 15:20",
   "title": "A股午盘续涨：科创50 +4.60%、创业板+2.77%，半日成交1.48万亿；融资保证金降到80%今天生效",
