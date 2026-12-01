@@ -1,5 +1,36 @@
 [
  {
+  "id": "20261201-ashare-close-chinext-2.9pct",
+  "time": "2026-12-01 19:20",
+  "title": "A股收盘续跌：创业板-2.88%、科创50跌超3%，成交缩到1.9万亿；澳股逆势涨0.78%至8,998两周新高",
+  "what": "12月1日A股收盘：沪指-0.58%报3653.22，深成指-1.37%报11001.46，创业板指-2.88%报2469.09，科创50跌超3%（精确数待核）；沪深成交约1.90万亿，比上一交易日少约4242亿，3900多只股票下跌、71股涨停。稀土永磁（北方稀土等涨停）、MLCC、小金属、地产逆势走强；机器人、影视传媒、高位人气股走弱，尾盘宽基ETF明显放量。同日ASX 200收涨0.78%至8,998.2（两周新高），房地产+2.1%、四大行涨0.6%~1%，BHP、力拓小跌；澳元约0.664，布伦特约$91~92。",
+  "why": "A股：上周五和周一科创50累计大涨超20%后获利回吐，资金从高位科技股转向稀土、地产等，报道未给出具体利空；美国对华营商警示、中国拟限制人形机器人出口令机器人板块承压。澳股：房价创40年最大跌幅，市场押注澳储行12月8日不加息（掉期隐含约98%不变），利率敏感的地产、银行股上涨。",
+  "impact": "A股科技股短线进入高波动整理，尾盘宽基ETF放量或有资金托底，明天看沪指能否守住3600；稀土板块受中美摩擦题材支撑。澳股：今晚澳储行行长Bullock讲话、明天澳洲三季度GDP是关键，若措辞偏鸽，对小盘成长股和地产偏利好。对美股、油价影响很小。",
+  "tags": [
+   "A股",
+   "澳股",
+   "央行"
+  ],
+  "sources": [
+   {
+    "name": "21经济网（A股收盘）",
+    "url": "https://www.21jingji.com/article/20261201/herald/05e76a78923f408381f16dd587cca01e.html"
+   },
+   {
+    "name": "JKN财经日报",
+    "url": "https://news.jkn.co.kr/editions/chinese/post/1137726"
+   },
+   {
+    "name": "Reuters / Business Recorder（澳股收盘）",
+    "url": "https://www.brecorder.com/news/40451526/australian-shares-close-at-2-week-high-as-housing-slump-boosts-rate-pause-bets"
+   },
+   {
+    "name": "CommBank/AAP",
+    "url": "https://www.commbank.com.au/articles/newsroom/2026/12/aussie-shares-rise-again-as-rebound-gathers-steam.html"
+   }
+  ]
+ },
+ {
   "id": "20261201-ashare-midday-pullback",
   "time": "2026-12-01 15:20",
   "title": "A股连涨两天后回落：科创50午盘-3.24%、创业板-2.29%，近4000股下跌",
