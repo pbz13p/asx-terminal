@@ -1,5 +1,56 @@
 [
  {
+  "id": "20261202-overnight",
+  "time": "2026-12-02 07:20",
+  "title": "隔夜市场：AI股反弹带美股上涨，纳指约+1.4%；美债10年期重上5%，油价大涨",
+  "what": "美东12月1日（周二）收盘前约1小时：道指+0.24%报50,947，标普+0.86%报7,408，纳指+1.37%报24,814（盘中数，收盘待核）；英伟达涨超3%。WTI约$86（+4%~+5%），布伦特约$91~92；黄金约$3,640~3,680（小幅波动）；美10年期收益率升约13个基点至5.06%；比特币涨约3%至约$61,000。澳元昨天约0.664，最新待核。",
+  "why": "11月美股创2008年来最差11月后AI股反弹，黄仁勋在国会闭门作证期间芯片股走强；ISM制造业55.4、10月职位空缺770万都好于预期，强化美联储下周加息预期（CME约95%加25个基点）；霍尔木兹海峡油轮遇袭推高油价。澳储行行长Bullock周二晚称政策已“有约束力”但通胀“高得令人不安”，要“灵活”，未释放加息信号，市场仍预期下周按兵不动。",
+  "impact": "澳股今天大概率平开到小幅高开：能源股（WDS、STO）受油价支撑，科技股跟随美股反弹；但美债收益率上5%对高估值小盘股和地产股不利。今天11:30公布澳洲三季度GDP，是关键。A股看科技股能否止跌。",
+  "tags": [
+   "隔夜市场"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance（美股直播）",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-1-dow-sp-500-nasdaq-nvidia-jensen-huang-151344304.html"
+   },
+   {
+    "name": "Reuters/Yahoo（盘前）",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/wall-st-futures-gain-ai-102253814.html"
+   },
+   {
+    "name": "ABC（Bullock讲话）",
+    "url": "https://www.abc.net.au/news/2026-12-01/interest-rate-hike-or-hold-decision-next-week/107446244"
+   }
+  ]
+ },
+ {
+  "id": "20261202-oil-jumps-hormuz-tanker-attacks",
+  "time": "2026-12-02 07:20",
+  "title": "霍尔木兹油轮遇袭，WTI单日大涨约4%~5%至$86",
+  "what": "美东12月1日，WTI原油涨约4.7%~4.9%至约$86.3~86.5（盘中），布伦特涨约3%~4%至$91~92；11月油价已跌约19%~21%。伊朗革命卫队称两艘油轮在霍尔木兹海峡附近触雷，伊朗还把26艘船列入禁行名单；胡塞武装称袭击沙特吉达港等设施（沙特称影响有限）。触雷说法未经独立核实。",
+  "why": "中东航运受袭、美伊冲突可能重新升级，盖过了市场对明年供应过剩的担心（OPEC+已把2027年产量决定推迟到6月）。",
+  "impact": "油价回升会推高通胀预期，配合美联储下周大概率加息，美债收益率上行；澳股能源股（WDS、STO）和A股石油、油运板块受支撑，航空、化工承压；黄金走势分化。若海峡局势继续升级，油价波动会更大。",
+  "tags": [
+   "油价",
+   "宏观"
+  ],
+  "sources": [
+   {
+    "name": "Reuters/Yahoo",
+    "url": "https://finance.yahoo.com/energy/articles/oil-edges-higher-mideast-disruptions-014454448.html"
+   },
+   {
+    "name": "FinanceFeeds",
+    "url": "https://financefeeds.com/brent-crude-oil-price-91-67-tuesday-iran-hormuz-mine-claims-february-contract-bull-92-44-bear-90-44/"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/trading-ideas/movers/26/12/63758654/united-states-oil-jumps-amid-strait-of-hormuz-tensions"
+   }
+  ]
+ },
+ {
   "id": "20261201-trump-nvidia-stake-semafor",
   "time": "2026-12-01 23:20",
   "title": "Semafor：特朗普认真考虑让美国政府入股英伟达，英伟达盘前约+4%",
