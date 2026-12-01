@@ -1,5 +1,54 @@
 [
  {
+  "id": "20261201-trump-nvidia-stake-semafor",
+  "time": "2026-12-01 23:20",
+  "title": "Semafor：特朗普认真考虑让美国政府入股英伟达，英伟达盘前约+4%",
+  "what": "12月1日（美东早上）Semafor援引多名不具名白宫高级官员称，特朗普认真考虑让美国政府持有英伟达股份，但尚未向公司提出；规模和方式未披露，先例是政府去年持有英特尔约10%。特朗普对《纽约邮报》说“想过，但这次没提”。英伟达盘前涨4.3%至$159.20（Forbes，美东06:54）。同日黄仁勋闭门接受众议院外委会和对华特别委员会问话，周四出席参议院银行委员会出口管制公开听证。美股期货：标普+0.66%、纳指100 +0.93%（美东06:20）。",
+  "why": "白宫在出口管制、对华芯片流向调查期间加强对英伟达的控制；市场把政府入股理解为政策托底、降低被重罚风险。",
+  "impact": "今晚美股芯片和AI股可能高开、延续反弹，对ASX科技小盘情绪偏正面；但听证会若曝出芯片流入中国的新细节，美国可能加码对华出口管制，A股国产算力链反而可能受题材提振。消息是匿名报道，白宫和英伟达都未证实。",
+  "tags": [
+   "公司",
+   "美股",
+   "中美"
+  ],
+  "sources": [
+   {
+    "name": "Semafor",
+    "url": "https://www.semafor.com/article/12/01/2026/trump-serious-about-nvidia-stake-as-white-house-monitors-huang"
+   },
+   {
+    "name": "Forbes",
+    "url": "https://www.forbes.com/sites/siladityaray/2026/12/01/nvidia-shares-jump-4-after-report-says-trump-is-weighing-government-stake-in-chipmaker/"
+   },
+   {
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/before-the-bell-december-1-2026"
+   }
+  ]
+ },
+ {
+  "id": "20261201-china-warns-funds-heavy-selling",
+  "time": "2026-12-01 23:20",
+  "title": "彭博：中国监管近几周警告量化、保险等机构不要大举卖出A股",
+  "what": "12月1日彭博援引知情人士称，近几周中国官员警告量化基金、保险公司和其他资管机构不要大量卖出股票；交易所多次要求基金经理减少卖出，否则可能限制交易账户，部分券商也提醒量化不要净卖出；“过度卖出”的标准不清楚。当天A股创业板收跌2.88%、科创50跌超3%。",
+  "why": "11月下旬科技股大跌后，国常会定调稳市、“国家队”和回购增持贷款接力，监管同时从卖方一侧限制抛压。",
+  "impact": "A股下跌空间短期受压制、波动可能变小，但量化成交和流动性可能下降；对冲和高频策略受影响。对澳股、美股、油价影响很小。消息来自匿名信源，官方未公开确认。",
+  "tags": [
+   "A股",
+   "宏观"
+  ],
+  "sources": [
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-01/china-warned-funds-against-heavy-selling-after-stock-market-rout"
+   },
+   {
+    "name": "Newsquawk",
+    "url": "https://www.newsquawk.com/headlines/china-reportedly-warned-funds-against-heavy-selling-after-the-stock-rout-bloomberg-tv-reports"
+   }
+  ]
+ },
+ {
   "id": "20261201-ashare-close-chinext-2.9pct",
   "time": "2026-12-01 19:20",
   "title": "A股收盘续跌：创业板-2.88%、科创50跌超3%，成交缩到1.9万亿；澳股逆势涨0.78%至8,998两周新高",
