@@ -1,5 +1,32 @@
 [
  {
+  "id": "20261201-au-house-prices-40yr-slump",
+  "time": "2026-12-01 11:20",
+  "title": "澳洲房价创40年最大跌幅：11月全国-1.7%，比4月高点跌8.5%；悉尼年跌11.7%、墨尔本-8.6%",
+  "what": "Cotality今早（12月1日）公布11月房价指数：全国单月-1.7%，三个月-4.5%，一年-5.8%；比2026年4月高点跌8.5%，全国中位数从$948,551降到$867,835，是至少40年来最大的一轮下跌。悉尼月跌2.0%/年跌11.7%，墨尔本-0.9%/-8.6%，布里斯班单月-3.0%（最深），珀斯-2.5%；三个月成交量约11.36万套，同比少28%。Cotality预计还会再跌5%~9%，“看不到见底迹象”。",
+  "why": "澳储行今年已加息五次、通胀高（10月CPI 4.9%），叠加负担能力和生活成本压力，以及工党政府对投资房政策的调整；Cotality称澳储行不降息前房价难回升，2月还有再加息风险。",
+  "impact": "澳股：利空四大行（房贷占比高，坏账和贷款增长预期变差）和REITs、建材、房产中介（如REA、Domain相关），但也会让澳储行2月再加息的理由变弱，对利率敏感的小盘成长股偏利好；澳元可能偏弱。对美股、A股、油价影响很小。今天还要看澳储行行长Bullock讲话。",
+  "tags": [
+   "澳股",
+   "宏观",
+   "央行"
+  ],
+  "sources": [
+   {
+    "name": "ABC（40年最大跌幅）",
+    "url": "https://www.abc.net.au/news/2026-12-01/house-prices-fall-biggest-slide-in-40-years/107436194"
+   },
+   {
+    "name": "Broker Daily（分城市数据）",
+    "url": "https://www.brokerdaily.au/economy/22310-brisbane-perth-lead-falls-as-40-year-housing-downturn-deepens"
+   },
+   {
+    "name": "Cotality 11月房价指数PDF",
+    "url": "https://discover.cotality.com/hubfs/COTALITY%20HVI%20NOV%202026%20FINAL.pdf"
+   }
+  ]
+ },
+ {
   "id": "20261201-overnight",
   "time": "2026-12-01 07:20",
   "title": "隔夜市场：美股月末续涨，纳指约+1.3%、芯片股领涨；布伦特约$96、金价约$3,660；澳股今天看高开",
