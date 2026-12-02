@@ -1,5 +1,34 @@
 [
  {
+  "id": "20261203-overnight",
+  "time": "2026-12-03 07:20",
+  "title": "隔夜市场：道指涨约0.7%、纳指跌约0.3%，英伟达受国会调查拖累；油金续涨",
+  "what": "美股周三（截至美东14:04，离收盘约2小时，非收盘价）：道指+0.71%约51,297，标普+0.11%约7,413，纳指-0.31%约24,724；英伟达约-2.3%~-3%。布伦特盘中约$95~96(+约1%)，WTI约$87~88；金价约$3,680(+1.3%~1.5%)；美10年期约5.06%~5.07%。ADP 11月私营就业+7.6万。",
+  "why": "黄仁勋周二闭门作证后遭两党议员批评（芯片是否流入中国），司法部据报传唤英伟达作证，周四还要在参院公开作证；伊朗称又有2艘油轮在霍尔木兹触雷（未获独立证实）；市场押下周美联储加息约九成。",
+  "impact": "ASX 200昨天五连涨收复9,000，今天料平开或小涨：油价金价撑能源、金矿股，科技股偏弱；A股算力/芯片股可能受英伟达拖累；澳元昨GDP后在0.66附近偏弱。",
+  "tags": [
+   "隔夜市场"
+  ],
+  "sources": [
+   {
+    "name": "STL.News",
+    "url": "https://www.stl.news/stock-market-update-december-2-2026-230-pm-et/"
+   },
+   {
+    "name": "AP/Korea Times",
+    "url": "https://www.koreatimes.co.kr/world/20261203/much-of-wall-street-rises-but-nvidias-drop-helps-keep-us-stock-market-mixed"
+   },
+   {
+    "name": "OilPrice",
+    "url": "https://oilprice.com/Latest-Energy-News/World-News/Brent-Tops-96-as-Iran-Reports-Two-More-Tanker-Mine-Strikes.html"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-dow-sp-500-rise-nasdaq-falls-as-nvidia-shares-sink-185835779.html"
+   }
+  ]
+ },
+ {
   "id": "20261202-nvda-huang-house",
   "time": "2026-12-02 23:20",
   "title": "黄仁勋国会闭门作证遭两党批评“故意视而不见”，英伟达盘前约-2.4%，纳指期货一度-1.1%",
