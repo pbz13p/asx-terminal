@@ -1,5 +1,35 @@
 [
  {
+  "id": "20261202-buffett-dies",
+  "time": "2026-12-02 11:40",
+  "title": "巴菲特去世，享年96岁：伯克希尔官宣，遗留股票将由三个子女捐给慈善",
+  "what": "伯克希尔·哈撒韦美东12月1日（周二）傍晚宣布，沃伦·巴菲特当天平静离世，享年96岁（Fox Business 美东18:18发稿，即墨尔本12月2日约10:18）；死因、地点未公布。Greg Abel自2026年初任CEO，儿子Howard Buffett今年9月接任董事长，巴菲特任名誉董事长。他生前已捐出超过600亿美元伯克希尔股票（主要给盖茨基金会），剩余股票交给三个子女分配给慈善。",
+  "why": "高龄自然离世；公司管理层交接此前已完成。",
+  "impact": "伯克希尔接班早已落地，短期对美股大盘影响有限；伯克希尔股价今晚开盘可能有波动（盘后变动待核）。中长期看点：他剩下的伯克希尔股票会逐步捐出、被慈善机构卖出，可能对伯克希尔B类股形成长期抛压；伯克希尔的投资风格和巨额现金怎么用，可能更快转向Abel的路线。对澳股、A股、油价基本无直接影响。",
+  "tags": [
+   "美股",
+   "公司"
+  ],
+  "sources": [
+   {
+    "name": "Fox Business",
+    "url": "https://www.foxbusiness.com/business-leaders/warren-buffett-billionaire-investor-who-built-berkshire-hathaway-dies-96"
+   },
+   {
+    "name": "AP / Yahoo",
+    "url": "https://www.yahoo.com/news/markets/stocks/articles/latest-berkshire-hathaways-warren-buffett-000743928.html"
+   },
+   {
+    "name": "NBC News",
+    "url": "https://www.nbcnews.com/business/business-news/warren-buffett-legendary-investor-oracle-omaha-dies-96-rcna130676"
+   },
+   {
+    "name": "新浪财经",
+    "url": "https://finance.sina.cn/2026-12-02/detail-inkasuir2672050.d.html"
+   }
+  ]
+ },
+ {
   "id": "20261202-overnight",
   "time": "2026-12-02 07:20",
   "title": "隔夜市场：AI股反弹带美股上涨，纳指约+1.4%；美债10年期重上5%，油价大涨",
