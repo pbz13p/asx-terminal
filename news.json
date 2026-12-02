@@ -1,5 +1,36 @@
 [
  {
+  "id": "20261202-nvda-huang-house",
+  "time": "2026-12-02 23:20",
+  "title": "黄仁勋国会闭门作证遭两党批评“故意视而不见”，英伟达盘前约-2.4%，纳指期货一度-1.1%",
+  "what": "黄仁勋12月1日在众议院外委会和中国特委会接受近12小时闭门问询（涉Megaspeed前高管疑似间谍案）。民主党议员Meeks称他宣誓下承认部分英伟达芯片曾被转运到中国（共和党一方说法较弱：只是不否认走私报道）；外委会主席Mast称其“故意视而不见”。英伟达周三盘前跌约2.3%-2.6%，纳指100期货一度-1.1%（-292点），标普期货-0.3%，道指期货+0.2%；美10年期约5.07%，布伦特约$95.75。",
+  "why": "议员要在本月国防授权法(NDAA)里加芯片出口管制条款，民主党称1月起展开调查、要求商务部长卢特尼克等公开作证；有报道称司法部已就芯片走私向英伟达发传票（暂作证人）。黄仁勋周四还要在参院银行委员会公开作证。",
+  "impact": "英伟达和AI芯片股承压，纳指弱于道指；对华芯片管制可能收紧，A股国产算力/替代链或受益、A股和澳股科技情绪受拖累；油价高位叠加美债5%以上压制估值。",
+  "tags": [
+   "美股",
+   "公司",
+   "中美"
+  ],
+  "sources": [
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/nvidia-shares-fall-premarket-as-lawmakers-accuse-huang-of-willful-blindness-5061086"
+   },
+   {
+    "name": "Politico/Yahoo",
+    "url": "https://www.yahoo.com/news/politics/articles/willful-blindness-house-members-rip-044445238.html"
+   },
+   {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/lawmakers-say-huang-admits-chips-rerouted-to-china/"
+   },
+   {
+    "name": "财闻网",
+    "url": "https://www.caiwennews.com/article/1730396.shtml"
+   }
+  ]
+ },
+ {
   "id": "20261202-santos-midocean-stake",
   "time": "2026-12-02 19:20",
   "title": "美沙背景LNG投资方MidOcean约44亿澳元买下桑托斯13%：STO盘中涨16%，ASX五连涨收复9,000",
