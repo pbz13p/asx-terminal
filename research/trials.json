@@ -27,6 +27,15 @@
    "grid": "round 98 signals R1-R5 + ladder L1-L5 on US stocks (same rules)",
    "main": "R4 replicates only if t>=3 in 2008-2018 and 2019+ with >=100 events each",
    "controls": "baseline (b): stock-days inside a setup episode with no signal yet"
+  },
+  {
+   "round": 106,
+   "file": "study106.py",
+   "registered": "2026-12-02",
+   "trials": 2,
+   "grid": "exits A (close d) / B (close d+1); one signal rule (US move >=1.5 sd, left-over >=2%)",
+   "main": "成立 only if out-of-sample >=100 trades, mean net >0, date t>=2, annualised Sharpe >1",
+   "controls": "same-day open->exit return of other small tradable stocks without a signal"
   }
  ]
 }
