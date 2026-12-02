@@ -1,5 +1,33 @@
 [
  {
+  "id": "20261202-au-gdp-q3-miss",
+  "time": "2026-12-02 13:20",
+  "title": "澳洲三季度GDP只增0.3%、不及预期：澳元跌破0.662，下周澳储行更可能按兵不动",
+  "what": "澳统计局12月2日11:30公布：三季度GDP环比+0.3%、同比+1.9%（低于预期，去年底为2.5%）；人均GDP环比约持平；家庭消费+0.5%，储蓄率从5.3%降到5.1%；工资总额同比+5.5%为2021年来最慢。澳元随后跌破0.662，接近11个月低点。",
+  "why": "澳储行今年已加息5次到4.85%，加上油价高，家庭可选消费收缩（-0.1%）；数据中心带动企业投资+3.9%，但进口大增使净出口拖累0.9个百分点。",
+  "impact": "12月8日澳储行议息：增长放缓支持暂停加息（市场解读），利率敏感的银行、地产、零售股相对受益；澳元走弱利好出口矿企的澳元利润。但10月CPI 4.9%仍高，加息风险没消失。美联储12月9日几乎确定加息，美澳利差拉大继续压澳元。",
+  "tags": [
+   "宏观",
+   "澳股",
+   "汇率",
+   "央行"
+  ],
+  "sources": [
+   {
+    "name": "ABS",
+    "url": "https://www.abs.gov.au/statistics/economy/national-accounts/australian-national-accounts-national-income-expenditure-and-product/latest-release"
+   },
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-02/australia-s-economic-growth-misses-estimates-after-rba-hikes"
+   },
+   {
+    "name": "FXStreet",
+    "url": "https://www.fxstreet.com/news/australian-dollar-slides-below-06620-as-gdp-miss-backs-rba-pause-202612020038"
+   }
+  ]
+ },
+ {
   "id": "20261202-buffett-dies",
   "time": "2026-12-02 11:40",
   "title": "巴菲特去世，享年96岁：伯克希尔官宣，遗留股票将由三个子女捐给慈善",
