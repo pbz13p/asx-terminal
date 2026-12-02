@@ -217,7 +217,7 @@ def main():
     out = os.environ.get("STUDY106_OUT", "out/study106_results.json")
     Path(out).parent.mkdir(parents=True, exist_ok=True)
     Path(out).write_text(json.dumps(res, ensure_ascii=False, indent=1), encoding="utf-8")
-    print(json.dumps(res, ensure_ascii=False, indent=1))
+    print("[106] verdict:", res["verdict"])   # full numbers only in the encrypted file (public repo: Actions logs are public)
 
 
 if __name__ == "__main__":
