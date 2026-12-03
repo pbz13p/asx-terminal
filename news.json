@@ -1,5 +1,61 @@
 [
  {
+  "id": "20261204-overnight",
+  "time": "2026-12-04 07:20",
+  "title": "隔夜市场：比特币暴跌约13%、网络安全股大涨，美股涨跌不一；黄仁勋参院作证，英伟达小跌",
+  "what": "美股周四（盘中数据，美东约13:30，非收盘价）：道指约-0.3%（51,100左右），标普约-0.1%~+0.1%（7,394~7,407），纳指约+0.1%~+0.4%（24,710~24,786）；英伟达约-0.9%~-1.6%，盘初一度-3.7%。比特币一度跌到约$50,800（两年新低），盘中约$51,600~53,000（-10%~-13%）。布伦特约$93.4~93.9（-1.5%~-2%），WTI约$85（-2.3%）；黄金约$3,770~3,780（约+2.5%，盘中报价，待核）；美10年期约5.08%；澳元约0.662（-0.3%）。",
+  "why": "美国国家安全局(NSA)周三称AI公司披露了影响现有加密的“发现”，要求立刻转向抗量子加密，多家大科技公司联名支持，引发加密货币抛售、资金转向网络安全股和黄金；黄仁勋在参院银行委员会作证，承认有芯片被走私到中国；Salesforce指引偏弱跌约7%~10%；市场基本押定下周二(12月9日)美联储加息25基点。",
+  "impact": "ASX 200昨收9,121.6（+0.6%，六连涨，离8月历史高点约1.6%），今天料平开、略承压：油价回落拖能源股，金价涨撑金矿股，科技/加密相关股偏弱；澳储行下周二几乎确定按兵不动(4.85%)。A股：算力芯片情绪受英伟达拖累有限，费城半导体反而涨约2.8%；网络安全、量子加密概念可能被炒。",
+  "tags": [
+   "隔夜市场"
+  ],
+  "sources": [
+   {
+    "name": "AP/Post-Gazette",
+    "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-3-2026-K3RHXCJV2SWNO3K5LIFHDLSTAY/"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-3-dow-sp-500-nasdaq-crypto-encryption-nvidia-ceo-jensen-huang-173424234.html"
+   },
+   {
+    "name": "Motley Fool",
+    "url": "https://www.fool.com/coverage/stock-market-today/2026/12/03/stock-market-today-dec-3-wall-street-s-ai-trade-takes-a-turn-as-cybersecurity-stocks-surge-and-nvidia-ceo-faces-congress/"
+   },
+   {
+    "name": "ABC",
+    "url": "https://www.abc.net.au/news/2026-12-03/asx-markets-business-news-live-updates-thursday-3-december/107454768"
+   }
+  ]
+ },
+ {
+  "id": "20261204-bitcoin-crash-nsa-encryption",
+  "time": "2026-12-04 07:20",
+  "title": "NSA警告AI威胁现有加密：比特币一度跌13%至约$50,800两年新低，网络安全股涨15%以上",
+  "what": "12月3日比特币一度跌到约$50,800（2024年8月以来最低），盘中约-10%~-13%（周三下午还在$59,000以上）；以太坊约$1,568。Strategy(MSTR)约-14%，Coinbase约-8.5%；Palo Alto约+16%~17%，Cloudflare约+17%，CrowdStrike约+13%，IBM约+7%，Anthropic(ANT)约+6%~7%。",
+  "why": "美国国家安全局12月2日称AI公司披露了影响密码系统的“发现”，建议立即转向抗量子加密；Amazon、Anthropic、Apple、Cloudflare、Google、微软、OpenAI、Oracle等联名支持。据报道官方和多位密码学家称目前不构成“立即、广泛”的威胁，也没有公开演示能破解比特币。",
+  "impact": "加密资产和相关股（矿企、交易所、持币公司）短期高波动；资金流向网络安全股和黄金。澳股：加密/区块链小盘股可能跟跌，网络安全小盘或被炒；A股：量子加密、信创、网络安全概念可能走强。",
+  "tags": [
+   "美股",
+   "公司",
+   "黄金"
+  ],
+  "sources": [
+   {
+    "name": "CoinDesk",
+    "url": "https://www.coindesk.com/business/2026/12/03/bitcoin-slid-on-a-cryptography-warning-that-never-said-which-systems-were-at-risk"
+   },
+   {
+    "name": "Reuters/GBAF",
+    "url": "https://www.globalbankingandfinance.com/crypto-prices-sink-us-tech-companies-sound-quantum-security/"
+   },
+   {
+    "name": "AP/Post-Gazette",
+    "url": "https://www.post-gazette.com/business/personal-finance/stock-market-today-december-3-2026-K3RHXCJV2SWNO3K5LIFHDLSTAY/"
+   }
+  ]
+ },
+ {
   "id": "20261203-overnight",
   "time": "2026-12-03 07:20",
   "title": "隔夜市场：道指涨约0.7%、纳指跌约0.3%，英伟达受国会调查拖累；油金续涨",
