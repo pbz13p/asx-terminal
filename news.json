@@ -1,5 +1,60 @@
 [
  {
+  "id": "20261205-overnight",
+  "time": "2026-12-05 07:20",
+  "title": "隔夜市场：AI股继续抛售，纳指尾盘约-2.7%、标普约-1.6%；非农意外负增长，金价反弹",
+  "what": "美股周五尾盘（收盘前约1小时，延迟行情）：纳指约-2.7%至约24,110，标普约-1.6%至约7,284，道指约-0.8%至约50,740，VIX升约10%至20.3；英伟达盘中跌约7%-8%，博通约-8%、AMD约-9%、甲骨文约-8%。布伦特约$91.7(-1.3%)，WTI约$83.3(-1.3%)；金价公布非农后从跌转涨，约$3,750-3,780(+1%左右)；比特币跌破$50,000、约$48,000。澳元待核。正式收盘数据待核。",
+  "why": "华尔街日报称OpenAI四季度营收比内部目标低约20%，AI链（芯片、云算力）继续被抛；美国11月非农-6,000人、远差于预期+90,000，经济放缓担忧上升。",
+  "impact": "澳股周一大概率低开，科技和AI相关股（如数据中心、锂/稀土概念）压力大，金矿股可能受金价支撑；A股周一科技成长股（创业板、科创50）可能继续承压；油价小跌对能源股略不利。",
+  "tags": [
+   "隔夜市场",
+   "美股",
+   "澳股",
+   "A股",
+   "黄金",
+   "油价"
+  ],
+  "sources": [
+   {
+    "name": "Finwire",
+    "url": "https://finwire.io/news/stock-markets-news/evening-digest-openai-revenue-concerns-deepen-bitcoin-falls-below-50k"
+   },
+   {
+    "name": "CNBC",
+    "url": "https://www.cnbc.com/2026/12/04/openai-revenue-target-wsj.html"
+   },
+   {
+    "name": "Kitco",
+    "url": "https://www.kitco.com/news/article/2026-12-04/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
+   }
+  ]
+ },
+ {
+  "id": "20261205-us-payrolls-minus-6k",
+  "time": "2026-12-05 07:20",
+  "title": "美国11月非农意外减少6,000人（预期+9万），但下周美联储仍大概率加息",
+  "what": "美国劳工部周五（墨尔本时间今天0:30）公布：11月非农就业-6,000人，预期+90,000；失业率4.0%（前值4.1%）；时薪环比+0.2%、同比+3.0%；9月下修到+3,000（原+60,000），10月下修到+144,000。公布前期货定价下周（12月8-9日）加息25个基点概率约92.5%，公布后市场仍押加息，但押后续连续加息的减少。",
+  "why": "招聘明显放缓，前两月也大幅下修；但通胀仍高（上周核心PCE 3.3%），美联储重点仍在控通胀。",
+  "impact": "美债收益率回落、金价反弹；若下周加息同时释放'到此为止'信号，利好美股和成长股，否则风险资产继续承压；澳元和澳股跟随美联储预期波动，A股影响间接。",
+  "tags": [
+   "宏观",
+   "央行",
+   "美股",
+   "黄金",
+   "汇率"
+  ],
+  "sources": [
+   {
+    "name": "Kitco",
+    "url": "https://www.kitco.com/news/article/2026-12-04/gold-silver-retreat-us-payrolls-unexpectedly-decline-kitco-am-report"
+   },
+   {
+    "name": "FXEmpire",
+    "url": "https://www.fxempire.com/forecasts/article/gold-faces-3800-resistance-after-us-payrolls-fall-by-6000-1649809"
+   }
+  ]
+ },
+ {
   "id": "20261204-gold-bitcoin-slide-europe",
   "time": "2026-12-04 21:20",
   "title": "AI抛售延续到欧洲时段：金价跌2.3%至约$3,647，比特币再跌约5%至约$51,000，纳指期货约-2.2%",
