@@ -1,5 +1,34 @@
 [
  {
+  "id": "20261204-ashare-midday-chinext-1.7pct",
+  "time": "2026-12-04 15:20",
+  "title": "A股午盘普跌：创业板-1.72%、深成指-1.27%，约4600只个股下跌，半导体材料、化工领跌",
+  "what": "12月4日A股午盘：沪指-0.62%报3641.17，深成指-1.27%报10895.08，创业板指-1.72%报2422.09，科创50 +0.36%报1388.23；半日成交约1.30万亿；610涨、4564跌（中新网称近4900只下跌）。早盘一度高开（沪指+0.59%至3685.62），量子科技、贵金属、数据安全领涨后冲高回落。电子化学品、玻纤、化工原料、工业金属领跌；白酒、家电、大行银行逆势涨。",
+  "why": "媒体没有给出明确原因；隔夜美股涨跌不一（道指-0.2%、标普+0.06%、纳指+0.34%），油价跌约2.5%~3%拖累石化、能源；本周前几天科技股大涨大跌后资金流向防御板块（白酒、银行）。央行今天做8000亿元3个月买断式逆回购，净投放约3000亿。",
+  "impact": "A股小盘和题材股承压、权重和防御股相对抗跌，下午看能否收窄，收盘数据18:00后出。亚洲其他市场偏强（韩国Kospi约+2.7%、日经+0.7%），A股弱势偏本地因素。今晚美国11月非农（预期+9万、失业率4.1%）和下周二美联储几乎确定加息25基点，是下周A股和澳股的关键变量。",
+  "tags": [
+   "A股"
+  ],
+  "sources": [
+   {
+    "name": "21世纪经济报道",
+    "url": "https://www.21jingji.com/article/20261204/herald/a6f04fa882468f581a573bb9e1d4ba98.html"
+   },
+   {
+    "name": "中新网",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-04/10742609.shtml"
+   },
+   {
+    "name": "Reuters/Finwire",
+    "url": "https://finwire.io/news/economy-news/asian-shares-rise-on-tech-rally-bitcoin-extends-fall-on-encryption-fear"
+   },
+   {
+    "name": "Reuters/Investing.com",
+    "url": "https://www.investing.com/news/economy-news/asian-market-rebound-battles-into-sixth-day-as-nvidia-and-fed-loom-large-5063053"
+   }
+  ]
+ },
+ {
   "id": "20261204-overnight",
   "time": "2026-12-04 07:20",
   "title": "隔夜市场：比特币暴跌约13%、网络安全股大涨，美股涨跌不一；黄仁勋参院作证，英伟达小跌",
