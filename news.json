@@ -1,5 +1,37 @@
 [
  {
+  "id": "20261204-openai-revenue-miss-ai-selloff",
+  "time": "2026-12-04 19:20",
+  "title": "华尔街日报：OpenAI营收比内部目标低约20%，全球AI股抛售：纳指期货约-2.5%，韩股约-4.8%，A股创业板收跌4.48%",
+  "what": "华尔街日报（美东周四晚）报道：OpenAI 11月底年化营收约500亿美元，和两个月前持平，比内部目标低约20%，上市计划已推到2027年（OpenAI拒绝置评）。之后纳指100期货约-2.4%~-2.6%（约26,948），标普期货约-1.2%~-1.3%，道指期货约-0.6%；亚洲：韩国Kospi约-4.8%（午盘时还涨约2.7%）、日经约-2.5%、恒指约-1%、沪深300约-1.4%，软银约-7%，三星、SK海力士约-6%，英伟达盘前约-3%。A股收盘：上证-1.24%，深成指-3.03%，创业板指-4.48%，成交约2.02万亿（放量约3950亿），近5100只下跌，电子特气、CPO、电池链领跌，网络安全、量子科技、白酒逆势涨。ASX 200约+0.4%，基本没受影响。",
+  "why": "报道称消费者和企业的付费增长不如预期，GPT-6.2反响平淡，Anthropic竞争加剧。市场担心AI巨额投入的回报跟不上，砸了算力硬件、芯片和光模块（CPO）链；这也是今天A股下午跳水的主要外部背景（A股媒体本身没写明原因）。",
+  "impact": "美股：今晚开盘科技股承压，晚上00:30（墨尔本时间）美国11月非农（预期约+8.6万~9万、失业率4.1%）决定下周二美联储是否加息（市场押约九成加25基点），数据偏强则雪上加霜。A股：下周一算力硬件/CPO/半导体材料可能继续弱，防御（白酒、银行）和网络安全相对抗跌。澳股：直接AI暴露少，但下周一科技股（如数据中心NextDC等）可能跟跌；Anthropic将于12月21日前加入纳指100。油价：布伦特约$92、WTI约$83~84，小跌。",
+  "tags": [
+   "美股",
+   "A股",
+   "公司",
+   "宏观"
+  ],
+  "sources": [
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/us-stock-futures-flat-amid-cybersecurity-rate-hike-risks-payrolls-awaited-5065957"
+   },
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-04/openai-is-falling-behind-internal-revenue-target-wsj-says"
+   },
+   {
+    "name": "Oninvest",
+    "url": "https://en.oninvest.com/article/top-stories-this-morning-anthropic-to-join-the-nasdaq-100-openai-falls-short-of-revenue-target"
+   },
+   {
+    "name": "21世纪经济报道（A股收评）",
+    "url": "https://www.21jingji.com/article/20261204/herald/b483716f020efc337d25dd148d94506c.html"
+   }
+  ]
+ },
+ {
   "id": "20261204-ashare-afternoon-chinext-4pct",
   "time": "2026-12-04 17:20",
   "title": "A股午后跳水：创业板指盘中跌超4%、深成指约-2.9%，全市场超5100只下跌",
