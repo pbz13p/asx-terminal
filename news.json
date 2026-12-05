@@ -1,5 +1,35 @@
 [
  {
+  "id": "20261205-fujairah-tanker-iran-friendly-fire",
+  "time": "2026-12-05 21:20",
+  "title": "富查伊拉以东油轮遭不明弹药击中起火；伊朗称美军F-16是被友军误击，特朗普警告没有持久协议就再打",
+  "what": "英国海事贸易行动办公室（UKMTO）称，一艘油轮在阿联酋富查伊拉以东约18海里被“不明弹药”击中，机舱起火后已扑灭（中东之眼报道发于格林尼治时间12月5日01:52，即墨尔本12:52）；船员情况说法不一（安纳多卢通讯社称全部安全，中东之眼称数人受伤），船名、肇事方未公布。伊朗军方（哈塔姆安比亚中央总部）墨尔本时间今天17:35前后称，坠落的美军F-16是被另一架美机“误射导弹”击落，与华邮“五角大楼倾向伊朗导弹击落”的说法相反，均未获独立核实；美中央司令部称原因在调查。特朗普接受福克斯采访称“伊朗想达成协议，但必须是能持久的协议”，否则会再次打击；伊朗革命卫队另称夜间俘获一艘美军无人艇（未核实）；巴基斯坦邀请美伊到伊斯兰堡谈判，伊朗总统佩泽希齐扬表示欢迎。",
+  "why": "美国对伊朗港口海上封锁、伊朗宣称在条件满足前关闭霍尔木兹，双方在海峡附近持续交火；富查伊拉是阿联酋绕开霍尔木兹的原油出口港，在这里出事说明风险外溢到“绕行通道”。",
+  "impact": "周末市场休市，周一开盘油价风险溢价可能再升（周五布伦特约$91.7）；利好澳股能源股（WDS、STO）和油运，航空、化工承压；若伊斯兰堡谈判落地则可能反向回落。避险情绪叠加周五AI股抛售，澳股、A股周一偏弱的风险更高。",
+  "tags": [
+   "油价",
+   "宏观"
+  ],
+  "sources": [
+   {
+    "name": "Anadolu Agency",
+    "url": "https://www.aa.com.tr/en/middle-east/tanker-hit-by-unknown-projectile-near-uaes-fujairah-british-maritime-agency/4148735"
+   },
+   {
+    "name": "Middle East Eye",
+    "url": "https://www.middleeasteye.net/live-blog/live-blog-update/ukmto-says-tanker-hit-unknown-projectile-uae-coast-crew-injured"
+   },
+   {
+    "name": "RFE/RL",
+    "url": "https://www.rferl.org/a/us-f16-crash-hormuz-pilot-rescue-iran-trump/33913798.html"
+   },
+   {
+    "name": "Iran International",
+    "url": "https://www.iranintl.com/en/liveblog/202612052272"
+   }
+  ]
+ },
+ {
   "id": "20261205-us-f16-down-hormuz",
   "time": "2026-12-05 13:20",
   "title": "美军一架F-16在霍尔木兹海峡附近坠落，华邮称五角大楼倾向是被伊朗导弹击落；飞行员获救",
