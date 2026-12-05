@@ -1,5 +1,36 @@
 [
  {
+  "id": "20261205-nvda-late-10q-material-weakness",
+  "time": "2026-12-05 11:20",
+  "title": "英伟达季报10-Q逾期、自曝内控“重大缺陷”（与黄仁勋调查有关），周五收跌约8%、盘后再跌约2.7%",
+  "what": "英伟达美东12月4日（周五）收盘后提交延迟申报通知（NT 10-Q），截至10月25日那一季的10-Q没按期交，最晚12月9日（周三）补交；这是2006年以来第一次季报逾期。通知承认财务报告内控存在“重大缺陷”：高管层“没有树立恰当的风气”、高管没按规定申报个人关系、举报热线对一名前高管的举报没有上报等；并撤回2026财年年报及今年两份季报里“内控有效”的结论（普华永道的审计意见同样不再可依赖）。公司称目前没发现已公布财报有错报，暂无重述。股价周五日内因Semafor报道“将延迟申报”大跌，收跌约7.8%~8%（各家数字略不同），盘后约再跌2.7%；费城半导体指数约-6.4%（单一来源，待核）。",
+  "why": "董事会11月8日起对黄仁勋展开独立调查（涉及他与Megaspeed前高管的关系、与员工的关系、可能违反出口管制），公司同时在复查台湾部分受管制产品出货是否合规。CFO本周一还说会按时交。",
+  "impact": "美股：周一英伟达和AI芯片链可能继续承压，叠加OpenAI营收不及目标，纳指风险偏高；若12月9日前顺利补交、没有重述，可能缓和。下周二至三美联储大概率加息25基点也是关键。澳股：数据中心、AI概念小盘（如NextDC）周一可能跟跌。A股：算力硬件/CPO链周一可能继续弱，国产替代芯片可能被炒；对油价影响小。",
+  "tags": [
+   "美股",
+   "公司",
+   "中美"
+  ],
+  "sources": [
+   {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/nvidia-delays-10-q-material-weaknesses/"
+   },
+   {
+    "name": "Trend & Ticker",
+    "url": "https://trendandticker.com/news/markets/semiconductors/2026-12-04/nvidia-nvda-late-10-q-notice-material-weaknesses-huang-probe"
+   },
+   {
+    "name": "Reuters/TradingView",
+    "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47F0RO:0-nvidia-expected-to-delay-its-10-q-filing-semafor-reports/"
+   },
+   {
+    "name": "Reuters/Spokesman",
+    "url": "https://www.spokesman.com/stories/2026/dec/04/wall-street-sinks-as-nvidia-fuels-fresh-ai-jitters/"
+   }
+  ]
+ },
+ {
   "id": "20261205-overnight",
   "time": "2026-12-05 07:20",
   "title": "隔夜市场：AI股继续抛售，纳指尾盘约-2.7%、标普约-1.6%；非农意外负增长，金价反弹",
