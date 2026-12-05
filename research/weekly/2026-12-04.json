@@ -1,0 +1,27 @@
+{
+  "week_end": "2026-12-04",
+  "written": "2026-12-05",
+  "summary": "ASX 200 连涨 7 天，一周涨 3.72%（+328.3 点，收 9,161.9，离 60 天高点 9,194.8 只差 0.36%），小盘指数涨 3.94%，连续第二周跑赢大盘。黄金股 +8.45%、能源 +6.64%、科技 +6.28%、金融 +5.04% 领涨，只有医疗 -1.62% 下跌（CSL 一周 -5.26% 到 196 澳元）。大盘股 Codan（CDA）上调盈利指引，一周 +22.31% 到 60.79 澳元。澳洲三季度 GDP 只涨 0.3%（预期 0.5%），年率 1.9%，但企业投资季增 6.6%（数据中心）。美国 11 月非农 -6,000（预期约 +9 万），失业率降到 4.0%，前两个月合计下修 7.8 万。下周二 RBA 议息、周三美联储（期货约九成押加息 25 个基点）。波动率预测第 2 周打分：5 天预测 199 只，误差 ±25% 内 45.7%（上周 57.7%，变差），比简单法准 67.3%（上周 60.2%，变好），方向对 74.2%。",
+  "past": [
+    {"date": "2026-12-02", "region": "澳洲", "event": "三季度 GDP", "result": "季增 0.3%（预期 0.5%），年率 1.9%（预期 2.1%）；企业投资 +6.6%、居民消费 +0.5%，净出口拖累 0.9 个百分点；名义 GDP +2.1%（2022 年以来最高）。MacroBusiness 称人均 GDP 重新负增长（人均数字在付费墙后，待核）"},
+    {"date": "2026-12-04", "region": "美国", "event": "11 月非农就业", "result": "-6,000（预期约 +9 万，二手来源）；失业率 4.0%（前值 4.1%）；时薪月增 0.2%、年增 3.0%；9 月下修到 +3,000、10 月下修到 +14.4 万，两月合计下修 7.8 万（BLS 原文）"},
+    {"date": "本周", "region": "大宗", "event": "油价、金价、铜、澳元", "result": "布伦特 -5.24% 到 92.31 美元；金价 +0.17% 到 3,647 美元/盎司（周五单日 -3.03%）；铜 -2.68% 到 5.45 美元/磅；澳元 -1.28% 到 0.6586；美国 10 年期 5.08%，澳洲 10 年期 4.92%（+9 基点）（smallcaps 周报）"},
+    {"date": "本周", "region": "澳洲", "event": "公司大事", "result": "Codan 上调盈利指引（一周 +22.31%）；Megaport 拟最多 8,400 万美元收购 Aryaka；Maronan Metals（MMA）收到全现金收购要约，一周 +65.79%；报道称 Elliott 要求 Northern Star 与 Gold Fields 谈更高报价"}
+  ],
+  "next": [
+    {"date": "2026-12-08", "region": "澳洲", "event": "RBA 议息（14:30 公布）", "note": "现金利率 4.85%（上周来源）；市场定价待核"},
+    {"date": "2026-12-09", "region": "美国", "event": "美联储 12 月会议（8–9 日，美东 9 日 14:00 公布）", "note": "目前 3.75–4.00%；CME 期货约 91% 押加息 25 个基点（12-03，二手来源）"},
+    {"date": "12 月中", "region": "澳洲", "event": "11 月就业数据", "note": "日期待核"},
+    {"date": "12 月中", "region": "美国", "event": "11 月 CPI", "note": "日期待核"}
+  ],
+  "vol_track": {"forecast_date": "2026-11-27", "horizon": "5 天", "n": 199, "hit_25pct": 45.7, "beat_naive": 67.3, "direction": 74.2, "prev_hit_25pct": 57.7, "source": "GitHub Actions market-study run 47375266828（[track] 行，2026-12-04 16:38 UTC）"},
+  "sources": [
+    "https://smallcaps.com.au/article/weekly-wrap-2026-12-04-47029a3f-fc27-429f-b22c-6019308b4760",
+    "https://sharetrader.com.au/news/2026-12-04-asx-200-gains-3-72-per-cent-for-the-week-as-health-care-rebounds",
+    "https://mediarelease.co/au/mr03436-australian-economy-grew-03-in-the-september-quarter-02122026.html",
+    "https://www.macrobusiness.com.au/2026/12/australian-economy-shifts-back-into-per-capita-recession/",
+    "https://www.bls.gov/news.release/empsit.htm",
+    "https://admiralmarkets.com/education/articles/fundamental-analysys/nonfarm-payrolls-preview-4-december-2026",
+    "GitHub Actions market-study run 47375266828（[track] 行）"
+  ]
+}
