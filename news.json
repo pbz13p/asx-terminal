@@ -1,5 +1,40 @@
 [
  {
+  "id": "20261207-overnight-weekend-mines",
+  "time": "2026-12-07 07:20",
+  "title": "隔夜市场（周末）：全球休市；伊朗周日再称2艘油轮触雷，今早油价看霍尔木兹；本周美联储议息",
+  "what": "周末全球休市，沿用周五收盘：标普500 7,297.07（-1.47%）、纳指24,186.78（-2.37%）、道指50,760.79（-0.77%）；WTI $83.15、布伦特$91.63；金价周五非农后反弹、逼近$3,800（Kitco）；澳元约0.66出头（待核）。周日（12月6日）伊朗陆军和革命卫队分别通过国家电视台称，2艘“违规”油轮在阿曼湾西部和霍尔木兹海峡触雷起火（法新社转述，未获独立核实；半岛电视台标题称伊朗说是6艘，说法不一）；英国海事贸易行动办公室（UKMTO）称阿联酋豪尔费甘以东13海里一艘锚泊油轮被不明弹药击中，船员安全。多哈论坛上六国外长呼吁加强外交降温。",
+  "why": "美国封锁伊朗港口、伊朗限制霍尔木兹通行，伊朗用“触雷/受罚”警告擅自通过的油轮；美方称主航道水雷已清除。叠加周五AI股抛售和11月非农-6,000人的余波。",
+  "impact": "今早油价期货开盘大概率带风险溢价走高，利好澳股能源股（WDS、STO）和金矿股，利空航空；澳股整体受周五美股下跌拖累、偏弱开盘；A股科技成长股可能继续承压。本周看点：美联储12月8-9日议息（市场押加息25个基点）、英伟达最晚12月9日补交10-Q、澳储行本周议息、中国11月外储和外贸数据。",
+  "tags": [
+   "隔夜市场",
+   "油价",
+   "黄金",
+   "美股",
+   "澳股",
+   "A股",
+   "央行"
+  ],
+  "sources": [
+   {
+    "name": "Arab News / AFP",
+    "url": "https://www.arabnews.com/middle-east/iran-says-two-tankers-on-fire-after-hitting-mines-in-hormuz-3015451"
+   },
+   {
+    "name": "Al Jazeera",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/6/iran-war-live-irgc-says-5-ships-on-fire-hezbollah-protests-in-beirut"
+   },
+   {
+    "name": "Kitco（金价）",
+    "url": "https://www.kitco.com/news/article/2026-12-04/gold-climbs-toward-3800-silver-gains-weak-us-jobs-data-lifts-metals-kitco"
+   },
+   {
+    "name": "N Globe（周五收盘）",
+    "url": "https://nglobenews.com/en/article/us-stocks-close-dec4-ai-selloff-wipes-week-gains-2026-12-04"
+   }
+  ]
+ },
+ {
   "id": "20261206-irgc-five-tankers-hormuz",
   "time": "2026-12-06 11:20",
   "title": "伊朗革命卫队称霍尔木兹东段5艘“违规”油轮发生爆炸起火；船名和伤亡未公布、未获独立核实",
