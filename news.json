@@ -1,5 +1,58 @@
 [
  {
+  "id": "20261207-ashare-close-chinext-2pct",
+  "time": "2026-12-07 19:20",
+  "title": "A股收盘普跌：创业板-2.25%、北证50跌超4%，近3900股下跌，成交缩到约1.57万亿",
+  "what": "12月7日A股收盘：沪指-0.50%（约3600点）、深成指-0.95%、创业板指-2.25%、北证50 -4.02%；1556涨3887跌，成交约1.57万亿，比上周五少约4500亿。光刻机、半导体、CPO、军工领跌；白酒、贵金属、航运、旅游逆势涨。",
+  "why": "台股周一暴跌5%、英伟达重新审查台湾受管制芯片出货，叠加美联储本周大概率加息，科技成长股继续被卖；资金转向消费和贵金属避险。",
+  "impact": "A股科技、算力链短线承压，消费白酒相对抗跌；成交缩量说明情绪偏谨慎。澳股今天基本持平（ASX 200约-0.2%），金矿股走强。",
+  "tags": [
+   "A股",
+   "澳股"
+  ],
+  "sources": [
+   {
+    "name": "中新网",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-07/10744269.shtml"
+   },
+   {
+    "name": "界面/新浪",
+    "url": "https://k.sina.cn/article_6192937794_17120bb4202002x0y8.html"
+   },
+   {
+    "name": "Swingfolio",
+    "url": "https://swingfolio.com/daily/2026-12-07/afternoon"
+   }
+  ]
+ },
+ {
+  "id": "20261207-us-futures-amodei-pause-doj",
+  "time": "2026-12-07 19:20",
+  "title": "美股期货走低：纳指期货约-0.85%；Anthropic CEO称只支持含中国的全球可核查AI暂停，司法部称暂无英伟达犯罪证据",
+  "what": "周一美东01:26（墨尔本17:26）纳指100期货-0.85%至26,710、标普期货-0.43%、道指期货-0.29%；Anthropic盘前约-2.5%至$122.9。周日美司法部长称暂无英伟达及黄仁勋违法证据，期货一度上涨后转跌。今天起美股开始近23小时交易。布伦特约$93、WTI约$84（+1.4%），金价约$3,770–3,800。",
+  "why": "Amodei周日发帖：不该单方面暂停，但真有包括中国在内、可核查的全球暂停就该做，并主张加强监管和芯片出口管制，市场担心AI投入放缓；本周三美联储大概率加息25个基点。",
+  "impact": "今晚美股AI、芯片股可能继续承压，英伟达司法风险略降但补交季报、12月17日商务部长作证仍是变数；周四早公布美联储决定前波动大；澳股科技权重低影响有限，A股算力链情绪仍受压。",
+  "tags": [
+   "美股",
+   "公司",
+   "央行"
+  ],
+  "sources": [
+   {
+    "name": "Investing.com",
+    "url": "https://in.investing.com/news/stock-market-news/us-stock-index-futures-rise-on-nvidia-relief-fed-rate-hike-in-focus-5742732"
+   },
+   {
+    "name": "Investing.com（Amodei）",
+    "url": "https://www.investing.com/news/stock-market-news/anthropic-ceo-amodei-calls-for-global-verifiable-ai-pause-including-china-5069910"
+   },
+   {
+    "name": "ATFX",
+    "url": "https://www.atfxcapital.com/en/analysis/market-news/20261207-daily-market-highlight"
+   }
+  ]
+ },
+ {
   "id": "20261207-taiex-close-5pct",
   "time": "2026-12-07 17:20",
   "title": "更正：台股周一收跌2,077点（-5.07%）收在最低，史上第4大点数跌幅；台积电-5.31%",
