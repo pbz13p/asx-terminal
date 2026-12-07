@@ -1,5 +1,45 @@
 [
  {
+  "id": "20261207-nvda-taiwan-shipments-taiex",
+  "time": "2026-12-07 15:20",
+  "title": "英伟达称重新审查在台湾的受管制芯片出货是否合规，台股周一盘中跌约5%、跌破4万点",
+  "what": "英伟达在10-Q逾期通知里称正在“重新评估在台湾的部分受管制产品出货是否符合美国规定”（季报将在12月9日前补交）。台股周一开盘即跌，加权指数盘中最低38,905点（约-5%），跌破4万点和年线；台积电、鸿海开盘跌超4%，据中央社报道收盘重挫逾1,600点（约-4%，精确收盘待核）。A股午盘创业板-1.53%、光模块和电子板块领跌；日经约-0.5%、韩股约-0.3%；澳股午后约-0.2%。",
+  "why": "上周五AI股大跌（费城半导体指数-6.4%、英伟达约-8%）后，英伟达又自曝内控重大缺陷和台湾出货审查，市场担心出口管制违规、台湾客户订单（上季营收约303亿美元）受影响；台湾经济部称考虑扩大先进芯片出口管制。英伟达未说有违规，也没有被起诉。",
+  "impact": "美股：今晚芯片和AI股仍承压，周三补交10-Q、周三美联储议息、周四黄仁勋众议院闭门作证是三个关键时点。A股：光模块/算力链（新易盛、中际旭创等）跟着英伟达波动，资金转向消费和贵金属。澳股：科技权重小，影响主要在数据中心、AI概念股；明天澳储行议息（预期按兵不动）。",
+  "tags": [
+   "美股",
+   "公司",
+   "A股",
+   "澳股"
+  ],
+  "sources": [
+   {
+    "name": "Unbiased Headlines（英伟达逾期通知内容）",
+    "url": "https://unbiasedheadlines.com/article/nvidia-says-it-is-re-evaluating-taiwan-shipments-for-us-export-compliance"
+   },
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-07/taiwan-stocks-tumble-5-as-nvidia-reviews-chip-shipments"
+   },
+   {
+    "name": "联合新闻网",
+    "url": "https://udn.com/news/story/7251/9924263"
+   },
+   {
+    "name": "华视/中央社",
+    "url": "https://news.cts.com.tw/cna/money/202612/202612073109201.html"
+   },
+   {
+    "name": "21经济网 A股午评",
+    "url": "https://www.21jingji.com/article/20261207/herald/302f49340f367b77deb372f24db75166.html"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-07/asx-markets-business-live-news/107467882"
+   }
+  ]
+ },
+ {
   "id": "20261207-overnight-weekend-mines",
   "time": "2026-12-07 07:20",
   "title": "隔夜市场（周末）：全球休市；伊朗周日再称2艘油轮触雷，今早油价看霍尔木兹；本周美联储议息",
