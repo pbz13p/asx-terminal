@@ -1,5 +1,34 @@
 [
  {
+  "id": "20261208-overnight",
+  "time": "2026-12-08 07:20",
+  "title": "隔夜市场：美股科技股大跌，纳指100约-1.7%，英伟达-6%、特斯拉-11%；周三美联储料加息",
+  "what": "美股周一（美东下午1:21，未收盘；收盘在墨尔本8:00）：标普500约-1.1%、纳指100约-1.7%、道指约-0.6%，费城半导体指数-4%；英伟达约-6.4%（上周五已-7.8%），特斯拉约-11%，美光-7.7%。布伦特约$92（盘中有涨有跌），黄金约$3,781（-0.4%），铜-1.6%，美10年期约5.02%，美元指数约104.7（-0.25%）。澳元：待核。",
+  "why": "特斯拉与SpaceX合并谈判因估值谈不拢终止；英伟达延迟交季报（周三截止）、内控重大缺陷、国会追查芯片流向中国（黄仁勋周四闭门作证）；市场对AI增长重新定价；周三美联储大概率加息25个基点，周四公布美国11月CPI。",
+  "impact": "澳股今天大概率偏弱开盘，科技/数据中心/锂电概念承压，金矿股相对抗跌；今天14:30澳储行议息，预期维持4.85%。A股算力链、光模块、半导体继续受压，资金可能继续去消费和贵金属。油价受霍尔木兹海峡局势支撑在$90以上。",
+  "tags": [
+   "隔夜市场"
+  ],
+  "sources": [
+   {
+    "name": "StockAnalysis（美东13:21）",
+    "url": "https://stockanalysis.com/news/nasdaq-100-falls-tesla-nvidia-ai-doubts/"
+   },
+   {
+    "name": "Reuters/Euronext",
+    "url": "https://live.euronext.com/en/financial-news/stocks-drop-tesla-nvidia-yields-and-dollar-ease-ahead-fed"
+   },
+   {
+    "name": "El Fondo（金价、布伦特）",
+    "url": "https://www.el-fondo.com/en/news/sp-500-falls-083-amid-tech-drag-and-fed-rate-expectations"
+   },
+   {
+    "name": "CNBC（特斯拉-SpaceX）",
+    "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html"
+   }
+  ]
+ },
+ {
   "id": "20261207-ashare-close-chinext-2pct",
   "time": "2026-12-07 19:20",
   "title": "A股收盘普跌：创业板-2.25%、北证50跌超4%，近3900股下跌，成交缩到约1.57万亿",
