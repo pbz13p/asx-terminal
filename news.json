@@ -1,5 +1,60 @@
 [
  {
+  "id": "20261208-nst-rejects-goldfields-39bn",
+  "time": "2026-12-08 13:20",
+  "title": "北方之星（NST）董事会一致拒绝金田（Gold Fields）加价后约393亿澳元收购提议，拒绝谈判",
+  "what": "墨尔本时间12月8日上午约10点NST公告：拒绝金田12月2日递交的修订版非约束性现金+换股提议（每股9.75澳元现金+0.312股金田股票，按12月7日价折合约27.62澳元/股，总值约393亿澳元、约259亿美元）。金田9月首次接触，这是第二次被拒。主席称提议“不反映北方之星的价值”，要专注卡尔古利超级矿坑18亿澳元扩产。NST午盘约-1.3%至26.38澳元，低于报价折合价。",
+  "why": "金价从年内5,000美元以上跌到约3,770–3,800美元，NST股价走弱，金田趁低价出手；董事会认为扩产后价值更高、报价偏低。",
+  "impact": "澳股：NST股价低于报价、短线有“再加价”博弈，但金田是否第三次加价未知；金矿板块并购预期升温，利好中小金矿估值情绪。若交易告吹且金价继续跌，NST会失去报价支撑。A股、美股影响很小（金田在约翰内斯堡和纽约上市）。",
+  "tags": [
+   "澳股",
+   "公司",
+   "黄金"
+  ],
+  "sources": [
+   {
+    "name": "Grafa",
+    "url": "https://grafa.com/en/news/australia/northern-star-resources-rejects-39-3b-gold-fields-bid"
+   },
+   {
+    "name": "Reuters/MINING.COM",
+    "url": "https://www.mining.com/web/northern-star-rejects-revised-25-9-billion-gold-fields-takeover-bid/"
+   },
+   {
+    "name": "AAP/Michael West（午盘）",
+    "url": "https://michaelwest.com.au/aussie-shares-flat-wisetech-dives-on-white-collar-deal"
+   }
+  ]
+ },
+ {
+  "id": "20261208-wisetech-white-collar-dive",
+  "time": "2026-12-08 13:20",
+  "title": "WiseTech（WTC）午盘跌近10%：创始人Richard White一年内第二次用股票做“领口”融资；ASX 200持平等澳储行",
+  "what": "12月8日午盘（AAP 12:28）：WiseTech跌近一成，科技板块跌超3%；联合创始人Richard White通过持股公司RealWise就2,200万股做了12个月内第二笔领口（collar）融资安排。ASX 200持平+0.04%至9,146，能源-1.4%（布伦特跌破90美元），银行反弹；澳元约65.61美分（周一65.83）。",
+  "why": "领口安排让创始人以股票抵押借钱、锁定价格区间，市场把它看成变相减持信号；叠加隔夜纳指-1.49%、英伟达-5.8%、特斯拉-10.4%，科技股情绪差。",
+  "impact": "澳股：科技板块（WTC、XRO等）短线承压，大盘被银行和矿业托住；14:30澳储行公布利率，预期维持4.85%，若措辞偏鹰澳元和银行股会动；今天中国公布11月进出口（路透预期出口+30.5%），影响铁矿石和矿业股。A股：算力链继续跟美股科技股波动。",
+  "tags": [
+   "澳股",
+   "公司",
+   "央行",
+   "汇率"
+  ],
+  "sources": [
+   {
+    "name": "AAP/Michael West",
+    "url": "https://michaelwest.com.au/aussie-shares-flat-wisetech-dives-on-white-collar-deal"
+   },
+   {
+    "name": "The Company Chronicle（美股收盘）",
+    "url": "https://thecompanychronicle.com/story/stocks-close-sp500-down-1-percent-tesla-10-percent-nvidia-5-8-percent-december-7-2026"
+   },
+   {
+    "name": "IndexBox（中国贸易数据预期）",
+    "url": "https://www.indexbox.io/blog/chinas-november-exports-projected-to-rise-305-as-trade-surplus-nears-record/"
+   }
+  ]
+ },
+ {
   "id": "20261208-overnight",
   "time": "2026-12-08 07:20",
   "title": "隔夜市场：美股科技股大跌，纳指100约-1.7%，英伟达-6%、特斯拉-11%；周三美联储料加息",
