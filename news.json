@@ -1,5 +1,30 @@
 [
  {
+  "id": "20261209-overnight",
+  "time": "2026-12-09 07:20",
+  "title": "隔夜市场：美股止跌小涨（盘中纳指约+0.7%），市场等周三美联储加息；油价四连跌、布伦特约$90",
+  "what": "美东周二下午约2:38（墨尔本早7点时美股还没收盘）：道指约50,650(+0.46%)、标普约7,253(+0.42%)、纳指约24,000(+0.73%)，罗素2000 -0.29%，VIX回落约7.6%到21.5。英伟达盘中在小涨小跌间摆动（前4天累计跌约16%），特斯拉约-3%续跌。布伦特约$89-90、WTI约$81-82，连跌第4天、两周低位；黄金约$3,792(+0.2%)；比特币约$47,800。澳元隔夜无新数据，昨天澳储行后约65.5美分、近一年低位。",
+  "why": "前两天AI股大跌后技术性反弹；美联储12月8-9日开会，CME显示周三加息25基点概率约95%，决议在墨尔本时间周四早6点；英伟达称周三补交逾期季报；油价因供应过剩（OPEC+维持配额、沙特降亚洲售价）压过霍尔木兹水雷/油轮风险。",
+  "impact": "澳股：美股企稳，今天ASX 200大概率平开到小幅高开，但油价走低压能源股（WDS、STO），金价稳利好金矿；周四早美联储若加息且偏鹰，澳元和成长股承压。A股：外部压力稍缓，看科技股能否延续昨天反弹。美股：周三美联储+英伟达补交季报、周四美国CPI，是本周最大风险点。",
+  "tags": [
+   "隔夜市场"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance 直播",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-dec-8-dow-sp-500-nasdaq-091431911.html"
+   },
+   {
+    "name": "FinanceFeeds",
+    "url": "https://financefeeds.com/dow-jones-50421-tuesday-three-straight-losses-as-fed-meeting-opens-bull-51257-bear-50183/"
+   },
+   {
+    "name": "IUX24（油价）",
+    "url": "https://www.iux24.com/news/oil-prices-hold-steady-as-supply-concerns-offset-hormuz-shipping-risks-20261208/"
+   }
+  ]
+ },
+ {
   "id": "20261208-woolworths-cyber-online-halt",
   "time": "2026-12-08 19:20",
   "title": "伍尔沃斯（WOW）再遭网络攻击，暂停澳新全部网购和Everyday Rewards；Megaport跌14%后停牌",
