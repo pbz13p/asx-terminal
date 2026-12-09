@@ -1,5 +1,28 @@
 [
  {
+  "id": "20261209-goldfields-withdraws-nst-bid",
+  "time": "2026-12-09 17:20",
+  "title": "金田（Gold Fields）撤回约393亿澳元收购北方之星，NST 周三暴跌约9%",
+  "what": "金田 12月8日晚宣布撤回对北方之星（NST）的加价收购提议（每股约27.62澳元＝9.75现金+0.3125股金田股票，总值约393亿）；NST 周三盘中跌近10%至约23.65澳元，收盘约-9%（待核）。ASX 200 收跌0.56%至9,084.40。",
+  "why": "NST 董事会周二一致拒绝加价提议、拒绝谈判和提供尽调资料，金田称没有董事会配合无法推进，表示“失望”。",
+  "impact": "NST 收购溢价消失，澳股黄金板块情绪受压、大盘被拖累；短期看 NST 是否有其他买家或维权股东 Elliott 发声。对美股、A股、油价影响很小。",
+  "tags": [
+   "澳股",
+   "公司",
+   "黄金"
+  ],
+  "sources": [
+   {
+    "name": "Proactive/Yahoo Finance",
+    "url": "https://au.finance.yahoo.com/news/northern-star-shares-tumble-nearly-005800427.html"
+   },
+   {
+    "name": "MT Newswires/Yahoo Finance",
+    "url": "https://au.finance.yahoo.com/news/australian-shares-end-flat-commonwealth-053503010.html"
+   }
+  ]
+ },
+ {
   "id": "20261209-ashare-midday-chinext-drop-cpi",
   "time": "2026-12-09 15:20",
   "title": "A股午盘回吐：创业板跌1.81%、超4800股下跌；中国11月PPI涨幅回落到5.3%、CPI 0.6%",
