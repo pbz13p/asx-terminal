@@ -36,6 +36,15 @@
    "grid": "exits A (close d) / B (close d+1); one signal rule (US move >=1.5 sd, left-over >=2%)",
    "main": "成立 only if out-of-sample >=100 trades, mean net >0, date t>=2, annualised Sharpe >1",
    "controls": "same-day open->exit return of other small tradable stocks without a signal"
+  },
+  {
+   "round": 107,
+   "file": "study107.py",
+   "registered": "2026-12-09",
+   "trials": 1,
+   "grid": "one global calibration factor c (no per-group factors); diagnostics by sector / price band / mcap / forecast-vol / vs naive",
+   "main": "verdict 整体偏差 / 分组问题 / 噪声为主 on 5-day errors; c frozen, shadow hit_cal only on weeks after the fit",
+   "controls": "simulated ceiling: perfect forecaster's hit rate under t4 and normal 5-day returns"
   }
  ]
 }

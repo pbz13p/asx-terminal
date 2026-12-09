@@ -85,9 +85,10 @@ def realised(code, day, h, cache=None):
     return math.sqrt(s / h * 252) * 100
 
 
-def score_items(items, h, real):
-    """real(code) -> realised vol or None. Returns the hit counts for horizon h."""
-    n = hit = beat = dn = dok = 0
+def score_items(items, h, real, calib=None):
+    """real(code) -> realised vol or None. Returns the hit counts for horizon h.
+    calib: frozen round-107 factor; when given, also the shadow hit rate of forecast x calib ("hit_cal")."""
+    n = hit = hitc = beat = dn = dok = 0
     for it in items:
         f, nv = it.get(f"vol{h}"), it.get(f"naive_vol{h}")
         y = real(it["code"])
@@ -95,6 +96,8 @@ def score_items(items, h, real):
             continue
         n += 1
         hit += abs(f / y - 1) <= HIT_BAND
+        if calib:
+            hitc += abs(f * calib / y - 1) <= HIT_BAND
         if nv:
             beat += abs(math.log(f / y)) < abs(math.log(nv / y))
             if f != nv and y != nv:
@@ -102,18 +105,24 @@ def score_items(items, h, real):
                 dok += (f > nv) == (y > nv)
     if not n:
         return None
-    return {"n": n, "hit": round(100 * hit / n, 1), "beat_naive": round(100 * beat / n, 1),
-            "direction": round(100 * dok / dn, 1) if dn else None}
+    r = {"n": n, "hit": round(100 * hit / n, 1), "beat_naive": round(100 * beat / n, 1),
+         "direction": round(100 * dok / dn, 1) if dn else None}
+    if calib:
+        r["hit_cal"] = round(100 * hitc / n, 1)
+    return r
 
 
 def score(T, cache=None):
     cache = {} if cache is None else cache
+    cal = T.get("calib") or {}
     for day, W in T["weeks"].items():
         sc = W.setdefault("score", {})
+        # round 107 shadow metric: only weeks forecast after the factor was fitted (out-of-sample)
+        c = cal.get("c") if cal.get("fit_through") and day > cal["fit_through"] else None
         for h in HORIZONS:
             if str(h) in sc:
                 continue
-            r = score_items(W["items"], h, lambda c: realised(c, day, h, cache))
+            r = score_items(W["items"], h, lambda c_: realised(c_, day, h, cache), c)
             if r:
                 sc[str(h)] = r
     return T
@@ -131,7 +140,7 @@ def summarise(T):
                     "last": hist[-1] if hist else None,
                     "change": round(hist[-1]["hit"] - hist[-2]["hit"], 1) if len(hist) >= 2 else None,
                     "avg4_hit": round(sum(x["hit"] for x in last4) / len(last4), 1) if last4 else None,
-                    "pending": pending, "stalled_4_weeks": stalled}
+                    "pending": pending, "stalled_4_weeks": stalled, "calib": T.get("calib")}
     return T["summary"]
 
 
