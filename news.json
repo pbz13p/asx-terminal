@@ -1,5 +1,81 @@
 [
  {
+  "id": "20261210-us-close-flat-correction",
+  "time": "2026-12-10 09:20",
+  "title": "更正：美股周三收平而非大跌——加息后标普一度跌1.4%，尾盘全部收复",
+  "what": "美股12月9日正式收盘：标普500 +0.01%报7,258.07，道指-3.63点（约0%）报50,735.17，纳指+0.2%报24,063.38，罗素2000 +0.7%报2,734.85。标普盘中最低7,157（美东15:20左右，较前收-1.4%），道指最多跌近600点。10年期美债收益率从5.01%降到4.92%；WTI约$82持平；金价一度跌到$3,740后回到约$3,859；VIX降到20.73。早上7:35那条“美股约跌0.7%~0.9%”是收盘前一小时的数字，以此为准。",
+  "why": "美联储加息并预示明年再加两次，消息出来后先跌；尾盘芯片股带头反弹（美光约+11%、英伟达约+2%、半导体ETF约+3.5%），长债收益率回落；文章未给出反弹的明确原因。微软、特斯拉各跌约4%。",
+  "impact": "ASX今天低开压力比早上预计的小，小盘股（罗素2000 +0.7%）情绪不差；芯片链反弹利好A股算力、存储板块情绪；金价收复跌幅。",
+  "tags": [
+   "美股",
+   "央行",
+   "隔夜市场"
+  ],
+  "sources": [
+   {
+    "name": "The Company Chronicle（引AP）",
+    "url": "https://thecompanychronicle.com/story/stocks-close-flat-fed-hike-10-year-yield-4-92-percent-december-9-2026"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+   }
+  ]
+ },
+ {
+  "id": "20261210-nvidia-10q-filed",
+  "time": "2026-12-10 09:20",
+  "title": "英伟达截止日当天补交10-Q：台湾受管制芯片出货审查或带来“重大罚款”，黄仁勋底薪降到1美元",
+  "what": "英伟达12月9日（美东周三）交上逾期的季度报告10-Q，避免了违约。报告说：仍在审查对台湾的受管制产品出货，可能产生重大罚款；SEC、司法部等在调查与新加坡Megaspeed相关的事项（2025年12月收到大陪审团传票）；董事会对高管违规的内部调查还在进行；此前发现的内控重大缺陷没有导致以往财报错报（未见重述）。另据8-K，黄仁勋底薪降至1美元。股价周三涨约2%，盘后再涨约1%。",
+  "why": "英伟达12月4日因前销售主管与客户关系问题的内部调查申请延期，截止日是12月9日。",
+  "impact": "按时交报告消除了被交易所警告、债务违约的尾部风险，短线利好英伟达和AI链；但罚款金额、调查结果仍未定，叠加国防授权法对华芯片管制，不确定性没消失。A股算力链、澳股数据中心股情绪受益。具体罚款规模待核。",
+  "tags": [
+   "公司",
+   "美股",
+   "中美"
+  ],
+  "sources": [
+   {
+    "name": "Investing.com",
+    "url": "https://za.investing.com/news/stock-market-news/nvidia-files-delayed-10q-ceo-jensen-huangs-base-salary-reduced-to-1-4620545"
+   },
+   {
+    "name": "Bloomberg",
+    "url": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-files-latest-quarterly-report-before-final-sec-deadline"
+   },
+   {
+    "name": "SEC 10-Q",
+    "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm"
+   }
+  ]
+ },
+ {
+  "id": "20261210-broadcom-q4-beat",
+  "time": "2026-12-10 09:20",
+  "title": "博通季报超预期：AI芯片收入223亿美元、同比+245%，下季指引260亿，盘后涨约2%~3%",
+  "what": "博通12月9日盘后公布2026财年四季度：营收354亿美元（+97%，预期约349亿），调整后每股收益3.91美元（预期约3.81~3.83）；AI半导体收入223亿美元（+245%）。指引下季营收约387亿美元（市场预期约370~376亿），AI收入260亿美元（上季给的本季指引是217亿）。股息上调11%至0.72美元，新增最多200亿美元回购。盘后涨约2%~2.85%。Adobe同晚财报，常规交易收跌5.6%。",
+  "why": "谷歌、Meta等大客户定制AI芯片（ASIC）和网络芯片需求继续爆发。",
+  "impact": "缓解了上周OpenAI营收不及目标、AI开支见顶的担忧，利好美股半导体和AI链；A股光模块/CPO、PCB等博通供应链可能受提振；澳股科技股情绪偏正面。",
+  "tags": [
+   "公司",
+   "美股"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-surges-ai-chip-growth-215220244.html"
+   },
+   {
+    "name": "The Inference",
+    "url": "https://theinference.org/article/broadcom-guides-26-billion-of-ai-chip-revenue-for-next-quarter"
+   },
+   {
+    "name": "investingLive",
+    "url": "https://investinglive.com/stocks/broadcom-s-ai-chip-sales-more-than-triple-to-22bn-and-the-outlook-runs-hotter-still/"
+   }
+  ]
+ },
+ {
   "id": "20261210-overnight",
   "time": "2026-12-10 07:35",
   "title": "隔夜市场：美联储加息并预示明年再加两次，美股约跌0.7%~0.9%，ASX料低开",
