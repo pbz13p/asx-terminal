@@ -1,5 +1,37 @@
 [
  {
+  "id": "20261209-ndaa-chip-export-curbs",
+  "time": "2026-12-09 23:20",
+  "title": "美国国防授权法最终文本加入对华AI芯片出口管制：英伟达Blackwell、ASML光刻机都在内，众议院最快本周表决",
+  "what": "美国国会12月8日（美东周二）公布2027财年国防授权法（NDAA）协商文本，并入三项芯片法案：AI Overwatch法（向中国出口先进AI芯片须提前15天通知国会，有分析称Blackwell级芯片约18个月难以放行）、芯片安全法（商务部一年内要求出口的先进芯片带定位或库存追踪）、MATCH法（ASML深紫外浸没式光刻机等设备对华出口和维修需美国许可，盟友150天内对齐）。三星、SK海力士在华现有工厂据报豁免。众议院最快本周表决，之后还要参议院通过和总统签字。",
+  "why": "上周黄仁勋国会作证、议员追查AI芯片流向中国后，两党推动把出口管制写进必须通过的国防法案。",
+  "impact": "利空英伟达、ASML、东京电子等对华销售（今晚美股期货纳指约-1%、费城半导体ETF盘前约-2%，同时受美联储加息预期和英伟达季报截止影响）；A股国产替代（半导体设备、算力芯片）题材可能受关注；澳股直接影响小，主要通过美股科技股情绪传导。18个月禁令属分析解读，最终条文以国会通过版本为准。",
+  "tags": [
+   "中美",
+   "美股",
+   "A股",
+   "公司"
+  ],
+  "sources": [
+   {
+    "name": "News USA Today（引Reuters）",
+    "url": "https://news-usa.today/house-to-vote-on-defense-bill-blocking-advanced-ai-chips-to-china/"
+   },
+   {
+    "name": "Chip Dispatch",
+    "url": "https://chipdispatch.com/articles/4-000-page-ndaa-text-targets-nvidia-blackwell-china-sales"
+   },
+   {
+    "name": "Bloomberg",
+    "url": "https://bloomberg.com/news/articles/2026-12-09/new-export-controls-put-on-fast-track-after-jensen-huang-hearing"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+   }
+  ]
+ },
+ {
   "id": "20261209-us-futures-nasdaq-down-nvda-10q",
   "time": "2026-12-09 19:20",
   "title": "美股期货再走低：纳指期货约-1%，英伟达今天交季报截止、美联储今晚加息、博通今晚财报",
