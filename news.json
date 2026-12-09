@@ -1,5 +1,58 @@
 [
  {
+  "id": "20261210-overnight",
+  "time": "2026-12-10 07:35",
+  "title": "隔夜市场：美联储加息并预示明年再加两次，美股约跌0.7%~0.9%，ASX料低开",
+  "what": "美股周三（收盘前约1小时数据，正式收盘待核）：道指约-0.6%~-0.9%（约50,300~50,430），标普约-0.7%~-0.9%（约7,190~7,207），纳指约-0.6%~-0.9%（约23,800~23,880）。WTI约$82基本持平，黄金约$3,770（-0.7%），10年期美债约4.97%~4.99%，比特币约$49,700~50,000（+4%）；澳元待核。",
+  "why": "美联储12-0加息25基点至4.00%-4.25%，点阵图指向2027年再加两次；英伟达延迟的10-Q今天美东17:30截止，盘中涨约1%~2.5%；博通、Adobe盘后发财报（结果待核）。",
+  "impact": "ABC称ASX今天料低开；“更高更久”的利率压估值，科技和高估值小盘承压。今天盯三件事：英伟达是否按时交10-Q、博通盘后反应、黄仁勋周四国会听证。",
+  "tags": [
+   "隔夜市场"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-9-dow-sp-500-nasdaq-091741216.html"
+   },
+   {
+    "name": "ABC",
+    "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+   },
+   {
+    "name": "Unbiased Headlines",
+    "url": "https://unbiasedheadlines.com/article/dow-down-about-460-points-after-feds-12-0-rate-hike-and-signal-of-two-more"
+   }
+  ]
+ },
+ {
+  "id": "20261210-fed-hike-4-425-two-more-2027",
+  "time": "2026-12-10 07:35",
+  "title": "美联储12-0加息25基点至4.00%-4.25%，点阵图预示2027年再加两次",
+  "what": "美东12月9日14:00（墨尔本10日06:00）FOMC一致决定加息25基点，今年第二次；点阵图中位数2027年底4.6%（9月预测4.1%），18人中17人认为明年底利率比现在高；主席沃什称通胀“仍然太高”。加拿大央行同日加息25基点至2.75%。",
+  "why": "通胀偏高（美联储预计2026年PCE 3.7%、2027年2.4%），伊朗战事推高油价；第四季度增长强。特朗普公开施压要求降息未被采纳。",
+  "impact": "美元偏强、短端美债收益率上行，澳元（已近一年低位）承压；高估值成长股、科技股不利；A股外资流入受压；金价短线偏弱。",
+  "tags": [
+   "央行",
+   "宏观",
+   "美股",
+   "汇率"
+  ],
+  "sources": [
+   {
+    "name": "StockAnalysis",
+    "url": "https://stockanalysis.com/news/fed-raises-rates-december-2026/"
+   },
+   {
+    "name": "Reuters/Yahoo",
+    "url": "https://finance.yahoo.com/economy/policy/articles/instant-view-fed-unanimously-raises-191427709.html"
+   },
+   {
+    "name": "NPR",
+    "url": "https://www.npr.org/2026/12/09/nx-s1-6068232/federal-reserve-trump-interest-rate-inflation"
+   }
+  ]
+ },
+ {
   "id": "20261209-ndaa-chip-export-curbs",
   "time": "2026-12-09 23:20",
   "title": "美国国防授权法最终文本加入对华AI芯片出口管制：英伟达Blackwell、ASML光刻机都在内，众议院最快本周表决",
