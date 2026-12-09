@@ -164,6 +164,12 @@ def main():
     out["calib"] = T.get("calib")
     p = Path(os.environ.get("STUDY107_OUT", "out/study107_results.json"))
     p.write_text(json.dumps(out, ensure_ascii=False, default=float), encoding="utf-8")
+    for d in wk:  # aggregates only (same level as the hit rates already in docs/progress.md)
+        W5 = out["weeks"][d]["5"]
+        print(f"[107] week {d}: {W5['overall']}, ceiling {W5['ceiling']}, realised/naive {W5['realised_vs_naive']}")
+        for gname, G in W5["groups"].items():
+            print(f"[107]   {gname}: " + "; ".join(f"{k} n{v['n']} hit{v['hit']} bias{v['bias']:+.2f}"
+                                                   for k, v in sorted(G.items(), key=lambda kv: -kv[1]["n"]) if v["n"] >= 15))
     po = out["pooled"].get("5", {})
     print(f"[107] verdict {verdict}: {why}; pooled 5d bias {po.get('overall', {}).get('bias')}, "
           f"ceiling t4 {po.get('ceiling', {}).get('t4')}%, calib c {out['calib'] and out['calib']['c']}")
