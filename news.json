@@ -1,5 +1,70 @@
 [
  {
+  "id": "20261211-us-selloff-nscale-nvda",
+  "time": "2026-12-11 07:20",
+  "title": "美股盘中重挫：道指跌约1,450点（-2.9%），标普逼近修正区，AI基建股领跌",
+  "what": "美东周四下午约2:10，道指跌1,458点（-2.87%）至49,277，标普500跌2.71%至7,061，纳指跌2.86%至23,375；VIX升到26以上，标普约97%成分股下跌。英伟达跌约5%，卡特彼勒跌6%~7%，Ciena跌约11%。以上是盘中数，收盘（墨尔本早上8点）待核。",
+  "why": "Nscale暂停为Anthropic建的西弗吉尼亚数据中心工程（等融资），引发AI基建投资降温担忧；英伟达补交的10-Q提到出口管制可能带来重大罚款；美联储周三加息后点阵图预示2027年再加两次，11月CPI 3.7%符合预期但不降温，10年期美债盘中摸到4.99%。",
+  "impact": "美股：标普离纪录高点（10月7,818.93）约跌10%，若收在约7,037下方即进入技术性修正。澳股：今天ASX料承压，数据中心（NXT、Macquarie Technology）、科技和矿业风险大；澳元盘中跌超1%。A股：今天半导体和AI算力链可能回吐昨天的涨幅。油价影响有限，金价小跌。",
+  "tags": [
+   "美股",
+   "澳股",
+   "A股",
+   "公司",
+   "央行"
+  ],
+  "sources": [
+   {
+    "name": "Unbiased Headlines (2:10pm ET)",
+    "url": "https://unbiasedheadlines.com/article/dow-drops-about-1400-points-and-sp-500-sheds-15-trillion-as-nvidia-slides"
+   },
+   {
+    "name": "Quartz",
+    "url": "https://qz.com/dow-drops-1324-points-ai-buildout-inflation-121026"
+   },
+   {
+    "name": "FinanceFeeds",
+    "url": "https://financefeeds.com/why-is-the-stock-market-down-today-dow-1200-points-cpi/"
+   },
+   {
+    "name": "Wisevoter (ASX futures)",
+    "url": "https://wisevoter.com/world/au/2026/12/10/asx-200-futures-fall-us-shares-sell-off"
+   }
+  ]
+ },
+ {
+  "id": "20261211-overnight",
+  "time": "2026-12-11 07:20",
+  "title": "隔夜市场：美股盘中跌近3%，AI基建恐慌+加息预期；澳元跌超1%，ASX今天料低开",
+  "what": "截至美东下午约2点（未收盘）：道指-2.87%、标普-2.71%、纳指-2.86%；英伟达约-5%。WTI约82.5美元、金价约3,740~3,800美元小跌、美元指数涨约0.8%到一年高位、10年期美债约4.92%（盘中4.99%）；澳元跌超1%。ASX 200期货早段跌约0.9%至9,037。",
+  "why": "Nscale暂停Anthropic数据中心工程、英伟达10-Q罚款风险、美联储明年再加息预期叠加。",
+  "impact": "今天澳股料低开约1%，科技、数据中心、矿业承压；今天联邦财长Chalmers公布年中经济财政展望（MYEFO）。A股半导体链可能回吐。美股收盘数字待核。",
+  "tags": [
+   "隔夜市场",
+   "美股",
+   "澳股",
+   "汇率"
+  ],
+  "sources": [
+   {
+    "name": "Unbiased Headlines",
+    "url": "https://unbiasedheadlines.com/article/dow-drops-about-1400-points-and-sp-500-sheds-15-trillion-as-nvidia-slides"
+   },
+   {
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/update-dow-down-1400-points-sp-500-near-correction-december-10-2026"
+   },
+   {
+    "name": "Schwab",
+    "url": "https://www.schwab.com/learn/story/stock-market-update-open"
+   },
+   {
+    "name": "Wisevoter",
+    "url": "https://wisevoter.com/world/au/2026/12/10/asx-200-futures-fall-us-shares-sell-off"
+   }
+  ]
+ },
+ {
   "id": "20261210-ashare-close-star50-reversal",
   "time": "2026-12-10 19:25",
   "title": "A股冲高回落：科创50盘中涨超6%后收+0.44%，创业板收+1.52%，成交1.67万亿",
