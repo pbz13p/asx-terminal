@@ -1,5 +1,47 @@
 [
  {
+  "id": "20261210-asd-cyber-briefing",
+  "time": "2026-12-10 13:25",
+  "title": "澳信号局联合ASIC、APRA紧急召集数百家银行和大企业开网络安全会；本周澳洲网络攻击接连不断",
+  "what": "12月10日10:45左右ABC报道：澳大利亚信号局（ASD）和ASIC、APRA紧急召集大企业和银行，会议定在今天下午。ASIC说是「金融体系数百家机构」的圆桌会，理由是前沿AI和量子计算让网络风险上升，要加快换成抗量子加密；APRA说各机构要准备好应对变化的威胁。没点名具体攻击者，会议结果待核。同期：伍尔沃斯约1400万客户资料外泄、网购仍停；NAB周三网银宕机被指与网络攻击有关；澳邮政约500万人资料被访问；Endeavour、McPherson's、TFE酒店也报系统受影响。",
+  "why": "本周澳洲企业连续遭网络攻击，加上监管层担心前沿AI让攻击能力上升，所以临时拉全金融业开会。",
+  "impact": "短期利空澳洲四大行、零售（WOW、EDV、MYR等）的情绪，网安和IT服务股可能受关注；银行和大企业后续要加IT/网安开支。今天中午ASX 200仍小涨约0.2%（9,105），主要靠矿业+2.7%撑着，必需消费和医疗跌约0.8%。",
+  "tags": [
+   "澳股",
+   "宏观"
+  ],
+  "sources": [
+   {
+    "name": "ABC Markets live",
+    "url": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258"
+   }
+  ]
+ },
+ {
+  "id": "20261210-asia-chip-rally-kospi-nikkei",
+  "time": "2026-12-10 13:25",
+  "title": "亚洲芯片股大涨：韩国Kospi涨约3.4%，日经重回6万点；美光隔夜+11%",
+  "what": "12月10日早盘：韩国Kospi高开3.1%，随后涨约3.4%至5,437左右；日经225一度涨1.4%~1.8%，重回60,000点上方；台股涨约2.4%。三星+4%、SK海力士+5.5%、铠侠+5.8%、软银+6.9%。",
+  "why": "美光隔夜涨11.1%：与美国芯片法案补贴挂钩的两年回购限制12月9日到期，351.6亿美元回购授权可以执行；美联储加息符合预期、美股收平，英伟达补交10-Q、博通指引超预期，市场松了口气。",
+  "impact": "利好A股存储芯片、半导体链（本周存储涨价已在发酵），澳股科技和矿业今天也走强；但美联储预示明年再加息两次，美债10年期约4.95%，高估值科技股反弹能走多远仍要看。",
+  "tags": [
+   "美股",
+   "A股",
+   "澳股",
+   "公司"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via Investing.com",
+    "url": "https://www.investing.com/news/economy-news/asia-markets-stage-relief-rally-as-fed-hikes-nvidia-files-10q-5077961"
+   },
+   {
+    "name": "TradingKey",
+    "url": "https://www.tradingkey.com/analysis/stocks/more/262342737-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+   }
+  ]
+ },
+ {
   "id": "20261210-us-close-flat-correction",
   "time": "2026-12-10 09:20",
   "title": "更正：美股周三收平而非大跌——加息后标普一度跌1.4%，尾盘全部收复",
