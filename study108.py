@@ -20,6 +20,8 @@ ROBUST (added 2026-12-11 at Frank's request, after the first output: "price cons
        rescales overnight jumps >= 3x with collapsing volume. Smaller (1-for-2) or volume-ambiguous consolidations could
        still fake a "run". Strict version drops every run that contains ANY one-day close-to-close rise >= 2x between
        the low and the peak, and drops base-rate snapshots whose next 250 days contain such a day. Reported alongside.
+HORIZON (added 2026-12-11 at Frank's request): same rules repeated with the run window and the base-rate window
+       set to 1, 2, 3 and 5 years (250 / 500 / 750 / 1250 trading days). Reported per horizon under "by_horizon".
 Trials registered: 1 (descriptive; thresholds fixed above, no tuning).
 Public log prints only progress; results go to the encrypted file.
 """
@@ -49,7 +51,7 @@ def pct(a, b):
     return round(100 * a / b, 1) if b else None
 
 
-def main():
+def run_h(H12):
     files = sorted(study.CACHE.glob("*.AU.json"))
     cal = [r[0] for r in study.load("AXJO.INDX")]
     last = cal[-1]
@@ -148,9 +150,18 @@ def main():
         for t in range(3):
             p[t] += v[t]
     out["base_pooled"] = {s: {"n": v[0], "p5x_pct": pct(v[1], v[0]), "p10x_pct": pct(v[2], v[0])} for s, v in pooled.items()}
+    print("[108] done H", H12, "runs", len(runs), flush=True)
+    return out
+
+
+def main():
+    out = run_h(250)
+    out["by_horizon"] = {}
+    for h in (250, 500, 750, 1250):
+        o = out if h == 250 else run_h(h)
+        out["by_horizon"][str(h)] = {k: o[k] for k in ("runs_5x", "runs_10x", "strict_runs_5x", "strict_runs_10x", "base_pooled")}
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps(out, ensure_ascii=False, indent=1), encoding="utf-8")
-    print("[108] done: runs", len(runs), flush=True)
 
 
 if __name__ == "__main__":
