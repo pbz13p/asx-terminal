@@ -1,5 +1,59 @@
 [
  {
+  "id": "20261211-asx-open-slump-miners-gold",
+  "time": "2026-12-11 11:20",
+  "title": "澳股开盘跌约1.7%：矿业、金矿股领跌，金价跌约4%、澳元跌到65美分",
+  "what": "12月11日（周五）早盘：ASX 200跌约152点（约-1.7%），10:17时只有24只成分股上涨；BHP -3.8%、RIO -2.9%、S32 -3.9%、Sandfire -5.3%；金矿Evolution约-4.5%、Northern Star -3.9%、Genesis约-5.5%；Ingenia -20.8%（AVID不会在听证前给出正式报价）、Megaport -5.6%、GQG -7.7%；只有Telstra、Woolworths、Cochlear等防御股小涨。金价约跌4%到约3,680美元，澳元约0.650（-1.5%），日经约-2%。指数点位各来源不一致，待核。",
+  "why": "美股周四大跌约3%（Nscale暂停Anthropic数据中心引发AI基建融资担忧、英伟达-5.5%、美联储加息后预示明年再加两次），美元走强压低金价和澳元。",
+  "impact": "澳股：矿业和金矿是今天重灾区，小盘资源股流动性差、跌幅可能更大；防御股相对抗跌。A股：半导体链昨天冲高回落，今天可能继续回吐。金价连跌，A股贵金属板块承压。",
+  "tags": [
+   "澳股",
+   "黄金",
+   "汇率"
+  ],
+  "sources": [
+   {
+    "name": "Market Index（10:17 AEDT）",
+    "url": "https://www.marketindex.com.au/news/asx-200-live-today-friday-11th-december"
+   },
+   {
+    "name": "ShareCafe",
+    "url": "https://www.sharecafe.com.au/2026/12/11/australian-shares-slide-following-wall-street-sell-off/"
+   },
+   {
+    "name": "Trading Economics",
+    "url": "https://tradingeconomics.com/australia/stock-market"
+   }
+  ]
+ },
+ {
+  "id": "20261211-myefo-13bn-savings",
+  "time": "2026-12-11 11:20",
+  "title": "澳洲年中预算（MYEFO）：净省钱132亿澳元，今年赤字251亿、比5月少65亿",
+  "what": "12月11日财长Chalmers公布年中经济财政展望：四年净节省132亿澳元（毛节省266亿），但2026-27年只省3亿，大头在2028年以后；2026-27年赤字251亿，比5月预算少65亿，之后几年赤字扩大。主要措施：基建项目推迟/取消省93亿（22个项目不再推进）、NDIS四年少付38亿、家用电池补贴砍32亿、托儿补贴44亿、国防20亿后移到2030-31。总债务到2030年左右达1.27万亿（GDP的36.2%），利息支出从301亿升到440亿。CPI预测从2026-27年3.5%降到下一年2.5%；增长转弱、失业率上升（具体数字待核）。",
+  "why": "通胀4%以上、澳储行9月和11月已加息，政府要表态不给通胀添火；收入上调部分全部留给预算。",
+  "impact": "今年真正减支很少，对压通胀帮助有限，澳储行加息压力不会因此减轻；基建推迟对建筑、工程、建材股偏利空；NDIS收紧对相关服务商不利。对A股、油价基本无影响。",
+  "tags": [
+   "宏观",
+   "澳股",
+   "央行"
+  ],
+  "sources": [
+   {
+    "name": "SBS",
+    "url": "https://www.sbs.com.au/news/article/treasurer-jim-chalmers-announces-savings-in-the-mid-year-economic-and-fiscal-outlook/m1dhowkqi"
+   },
+   {
+    "name": "The Conversation/MENAFN",
+    "url": "https://menafn.com/1112098300/Chalmers-Says-132-Billion-In-Net-Savings-In-Budget-Update-Targets-Infrastructure-Home-Batteries-And-NDIS"
+   },
+   {
+    "name": "ABC",
+    "url": "https://www.abc.net.au/news/2026-12-11/federal-politics-live-blog-myefo-mid-year-budget-update/107484682"
+   }
+  ]
+ },
+ {
   "id": "20261211-us-close-confirmed-worst-day",
   "time": "2026-12-11 09:20",
   "title": "美股周四收盘确认：道指-3.13%、标普-2.91%、纳指-3.03%，标普离纪录高点约-9.9%，差一点进修正区",
