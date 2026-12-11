@@ -1,5 +1,32 @@
 [
  {
+  "id": "20261211-asx-close-worst-since-march",
+  "time": "2026-12-11 17:20",
+  "title": "澳股收跌约2.4%至8,879点，创3月以来最大单日跌幅；矿业-3.9%领跌",
+  "what": "12月11日（周五）收盘：ASX 200 跌2.39%至8,879点（ABC；Investing.com 报-2.44%），成分股178跌、20涨；比上周五收盘9,161.9累计跌约3.1%。基础材料-3.9%、金融-2.8%最弱，只有公用事业（+0.3%）等防御股小涨。个股：Ingenia -25%（AVID表示不在关键期限前提交约束性报价），GQG -11%，Champion Iron -10%；Eagers Automotive +2.4%。收盘附近：金价约$3,655（-0.7%）、布伦特约$87.9（-2.5%）、铁矿约$91、澳元约64.8美分（-0.3%）。",
+  "why": "美股周四跌约3%（AI基建融资担忧、英伟达罚款风险、美联储明年再加息预期），金价、铜价大跌拖累矿业；年中预算上调失业和通胀预测；本周澳洲网络攻击接连不断（伍尔沃斯、Bunnings、Regional Australia Bank等）。",
+  "impact": "澳股：本周以大跌收尾，下周一开盘看美股周五表现；矿业、金矿、小盘成长股短期最弱，公用事业、必需消费相对抗跌。澳元跌破65美分对出口商有利。A股：外围情绪偏弱，下周一看中央经济工作会议后的政策落地能否托底。",
+  "tags": [
+   "澳股",
+   "黄金",
+   "汇率"
+  ],
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-11/asx-markets-business-news-live-updates-friday-11-december/107487372"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/australia-stocks-lower-at-close-of-trade-spasx-200-down-244-5081053"
+   },
+   {
+    "name": "Kalkine",
+    "url": "https://kalkinemedia.com/au/news/market-updates/asx-200-sinks-as-gold-and-mining-stocks-lead-a-broad-retreat-graincorp-and-ap-eagers-defy-the-slump"
+   }
+  ]
+ },
+ {
   "id": "20261211-asx-midday-deepens-myefo-forecasts",
   "time": "2026-12-11 15:15",
   "title": "澳股跌幅扩大到约2.1%–2.3%，跌到11天低点；年中预算上调失业和通胀预测",
