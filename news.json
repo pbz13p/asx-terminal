@@ -1,5 +1,34 @@
 [
  {
+  "id": "20261212-overnight",
+  "time": "2026-12-12 07:20",
+  "title": "隔夜市场：美股反弹（标普+0.4%、纳指+1.1%），美油跌约6%到77美元，8月以来最低",
+  "what": "12月11日（周五）美东下午3点（收盘前约1小时）：标普500 +0.41%到7,075，纳指+1.05%到23,579，道指-0.08%到49,110，罗素2000持平；英伟达+2.2%（早盘一度跌到2025年5月以来最低）；VIX -11.6%到23.2。标普本周约跌3%，连跌两周。美油1月合约约-5.9%到77.06美元，布伦特跌超5%到约83美元，都是8月以来最低；黄金约3,742美元（-0.1%）；美国10年期收益率4.89%。美国政府拨款今晚截止，参议院程序性投票已轻松通过，最终表决待定。",
+  "why": "油价大跌缓解通胀担忧，航空股涨8%–15%，芯片股反弹。以色列换总理、美众议院限制对伊朗动武，市场押中东降温，油价下跌。美联储周三加息25基点到4%–4.25%、点阵图示意2027年至少再加两次，主席沃什说“不太关注股市”，仍压制情绪；特朗普称美联储加息“疯狂”。银行指数较高点跌超21%。",
+  "impact": "澳股：周五-2.4%后，美股反弹偏利好，周一预计平开到小幅高开；能源股（WDS、STO）受油价拖累，航空（QAN）受益，小盘科技跟纳指。A股：下周一芯片链或随美股企稳，石油石化偏弱。原油：中东风险溢价继续退潮。美股收盘数字以最终收盘为准。",
+  "tags": [
+   "隔夜市场"
+  ],
+  "sources": [
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-11-dow-sp-500-nasdaq-091820304.html"
+   },
+   {
+    "name": "Unbiased Headlines",
+    "url": "https://unbiasedheadlines.com/article/stocks-steady-friday-after-thursday-rout-as-trump-blames-fed-analysts-point"
+   },
+   {
+    "name": "TL;DR Daily News",
+    "url": "https://tldrdailynews.com/news/business/business/us-stocks-rebound-friday-as-oil-plunges-to-four-month-low-riqz3vhrlk"
+   },
+   {
+    "name": "ABC News（停摆）",
+    "url": "https://abcnews.com/Politics/senate-tees-friday-test-vote-funding-bill-avoid/story?id=138836823"
+   }
+  ]
+ },
+ {
   "id": "20261211-israel-eisenkot-iran-oil-low",
   "time": "2026-12-11 23:20",
   "title": "以色列换总理（艾森科特取代内塔尼亚胡）+美众议院通过限制对伊朗动武决议，油价跌4%–5%到8月下旬以来最低",
