@@ -1,5 +1,42 @@
 [
  {
+  "id": "20261211-israel-eisenkot-iran-oil-low",
+  "time": "2026-12-11 23:20",
+  "title": "以色列换总理（艾森科特取代内塔尼亚胡）+美众议院通过限制对伊朗动武决议，油价跌4%–5%到8月下旬以来最低",
+  "what": "12月10日（周四）以色列议会以58比50（11人弃权）批准前国防军总参谋长加迪·艾森科特组阁，内塔尼亚胡下台；同日美国众议院以微弱多数通过马西提出的决议，要求未经国会授权不得对伊朗采取军事行动（共同决议，没有法律约束力）。12月11日（周五）布伦特2月合约跌约4%–5%到84–85美元左右，8月27日以来最低；美油1月合约跌约4.6%–4.9%到约78美元。美股期货：标普约-0.6%~-0.8%、纳指约-0.8%~-1%。",
+  "why": "市场押注伊朗冲突可能降温、海湾原油出口恢复（上月海湾出口只有战前约28%）；再加上供应过剩预期（IEA预计2027年过剩约250万桶/日）和全球股市避险抛售。分析师提醒：市场是在押“和平的可能”，不是和平本身，艾森科特暂未公开表态对伊朗政策。",
+  "impact": "原油：中东风险溢价在快速退潮，若伊朗局势真降温还会再跌，反之会反弹。澳股：下周一能源股（WDS、STO、BPT）承压，航空（QAN）、运输受益。A股：油服、石油石化偏弱，航空、化工下游受益。美股：低油价有助压通胀，但今天主线仍是AI抛售和明年加息预期；另外美国政府拨款今晚（美东周五24点）到期，参议院今天表决把拨款延到2027年3月19日，两党都预计会通过。",
+  "tags": [
+   "油价",
+   "宏观",
+   "美股",
+   "澳股",
+   "A股"
+  ],
+  "sources": [
+   {
+    "name": "ABC News",
+    "url": "https://abcnews.com/International/gadi-eisenkot-ousts-netanyahu-israeli-prime-minister/story?id=138810606"
+   },
+   {
+    "name": "GV Wire",
+    "url": "https://gvwire.com/2026/12/10/israels-knesset-approves-eisenkot-government-in-58-50-vote-ending-netanyahus-tenure/"
+   },
+   {
+    "name": "Invezz",
+    "url": "https://invezz.com/ca/news/2026/12/11/oil-price-falls-4percent-on-iran-peace-hopes-but-a-supply-crisis-is-far-from-over/"
+   },
+   {
+    "name": "Reuters/Investing.com",
+    "url": "https://www.investing.com/news/economy-news/us-stock-futures-inch-lower-after-ai-ratehike-bets-drive-selloff-5081520"
+   },
+   {
+    "name": "Reuters/Yahoo（拨款）",
+    "url": "https://www.yahoo.com/news/politics/articles/us-senate-poised-pass-spending-111213034.html"
+   }
+  ]
+ },
+ {
   "id": "20261211-europe-deepens-oil-4pct",
   "time": "2026-12-11 21:20",
   "title": "欧股跌幅扩大：德国DAX约-2.1%、斯托克600两周低点；美油跌约4.6%到78美元",
