@@ -1,5 +1,36 @@
 [
  {
+  "id": "20261211-europe-deepens-oil-4pct",
+  "time": "2026-12-11 21:20",
+  "title": "欧股跌幅扩大：德国DAX约-2.1%、斯托克600两周低点；美油跌约4.6%到78美元",
+  "what": "12月11日（周五）欧洲上午（约08:30–09:00 UTC，墨尔本19:30–20:00）：斯托克600约-1.6%到两周低点，DAX约-2.1%，富时100、法国CAC、西班牙IBEX各跌超1.3%；芯片股领跌（Soitec -5.3%、英飞凌-4.3%，ASML、意法半导体跌超3%）。美股期货：纳指约-1%、标普约-0.7%、道指约-0.5%。WTI约78.1美元（约-4.6%），布伦特约86.1美元（约-4.5%）。美10年期收益率约4.89%（两周低点，避险买债）。",
+  "why": "延续美股周四约3%的大跌：AI基建融资担忧（Nscale暂停数据中心）、英伟达出口合规调查、美联储点阵图示意明年再加息两次；油价受供应过剩和避险情绪拖累。",
+  "impact": "美股：今晚开盘大概率继续承压，标普离修正区（较高点跌10%）只差一点；另外美国政府拨款美东时间周五23:59到期（墨尔本周六下午），12月10日预测市场给的停摆概率约14%。澳股：下周一能源股（WDS、STO）受油价拖累，科技和小盘成长股偏弱。A股：下周一芯片、算力链继续承压。原油：短期偏弱。",
+  "tags": [
+   "美股",
+   "油价",
+   "宏观"
+  ],
+  "sources": [
+   {
+    "name": "Investing.com/Yahoo",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/european-shares-slide-2-week-084319250.html"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://www.investing.com/news/stock-market-news/european-chip-stocks-slide-as-fed-hike-fears-and-ai-funding-worries-bite-5081281"
+   },
+   {
+    "name": "IUX24",
+    "url": "https://www.iux24.com/news/global-stocks-fall-and-us-bond-yields-drop-as-ai-financing-fears-trigger-tech-share-selloff-20261211/"
+   },
+   {
+    "name": "Government Shutdown Tracker",
+    "url": "https://governmentshutdowntracker.com/"
+   }
+  ]
+ },
+ {
   "id": "20261211-asia-close-kospi-taiex-5pct-europe-oil",
   "time": "2026-12-11 19:20",
   "title": "亚洲股市收盘重挫：韩股台股跌超5%、日经-3.8%；欧股开盘跌超1%，布伦特跌约3.5%到87美元",
