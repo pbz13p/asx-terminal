@@ -1,5 +1,61 @@
 [
  {
+  "id": "20261211-asx-midday-deepens-myefo-forecasts",
+  "time": "2026-12-11 15:15",
+  "title": "澳股跌幅扩大到约2.1%–2.3%，跌到11天低点；年中预算上调失业和通胀预测",
+  "what": "12月11日（周五）午后：ASX 200 13:18左右跌2.1%至8,908点（11个交易日低点），之后盘中报价约-2.3%（各来源数字不一，收盘待核）；矿业、金矿领跌，公用事业抗跌；Ingenia约-23%。年中预算（MYEFO）预测：失业率2026-27年5.0%、2027-28年5.25%；GDP增长下调到1.5%和1.75%；通胀12月季度见顶约4.5%，到2027年6月仍约3.5%，比5月预算高约1个百分点。另：Wesfarmers 12月10日披露Bunnings网络事件，约7万条客户和供应商资料泄露。澳元约0.65。",
+  "why": "美股周四跌约3%（AI基建融资担忧、英伟达罚款风险、美联储明年再加息预期），金价、铜价大跌拖累矿业；年中预算“增长更弱、失业更高、通胀更久”；本周澳洲网络攻击接连不断（伍尔沃斯、Bunnings）。",
+  "impact": "澳股：本周大概率收跌，矿业、金矿、科技最弱，防御股相对抗跌；通胀预测上调让澳储行明年再加息的可能仍在（现金利率4.85%），对小盘成长股不利。澳元弱有利出口商。",
+  "tags": [
+   "澳股",
+   "宏观",
+   "央行",
+   "汇率",
+   "公司"
+  ],
+  "sources": [
+   {
+    "name": "Investing.com/Yahoo Finance",
+    "url": "https://finance.yahoo.com/economy/articles/australian-shares-fall-weak-economic-025834781.html"
+   },
+   {
+    "name": "Reuters/MarketScreener",
+    "url": "https://www.marketscreener.com/news/australian-stocks-sink-after-budget-outlook-paints-gloomy-picture-ce7850d8dd8af223"
+   },
+   {
+    "name": "Market Index",
+    "url": "https://www.marketindex.com.au/news/asx-200-live-today-friday-11th-december"
+   },
+   {
+    "name": "Kalkine（Bunnings）",
+    "url": "https://kalkine.com.au/news/announcements/wesfarmers-discloses-bunnings-cyber-incident-affecting-about-70000-customer-and-supplier-records"
+   }
+  ]
+ },
+ {
+  "id": "20261211-ashare-midday-star50-drop",
+  "time": "2026-12-11 15:15",
+  "title": "A股午盘：科创50半日跌3.63%，创业板-2.14%，芯片和贵金属领跌，大消费逆势走强",
+  "what": "12月11日（周五）午盘收盘：沪指-1.02%，深成指-1.91%，创业板指-2.14%，北证50 -2.76%，科创50 -3.63%；半日成交9,824亿元，比前一天缩量约1,164亿；约3,800–3,900只股票下跌。创业板算力ETF -5.2%，半导体、芯片ETF约-4.7%；贵金属（四川黄金-6%以上）大跌。大消费、电力逆势：西安饮食5连板，峨眉山A、青岛食品等涨停；家电、高股息ETF小涨。",
+  "why": "美股周四跌约3%、费城半导体指数-4.7%，AI基建融资担忧传到A股芯片链；金价一天跌约4%；资金转向消费（中央经济工作会议把扩内需放在明年第一位）和高股息。",
+  "impact": "A股：前两天涨多的半导体、算力链继续回吐，消费、高股息、电力相对抗跌；成交缩量说明没有恐慌性抛售。下午走势和收盘待核。",
+  "tags": [
+   "A股",
+   "中美",
+   "黄金"
+  ],
+  "sources": [
+   {
+    "name": "新浪财经/格隆汇",
+    "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-11/doc-inkctqzt5008136.shtml"
+   },
+   {
+    "name": "长桥/华尔街见闻",
+    "url": "https://longbridge.com/zh-HK/news/308422485"
+   }
+  ]
+ },
+ {
   "id": "20261211-asia-rout-kospi-sidecar-ashare",
   "time": "2026-12-11 13:20",
   "title": "亚洲股市跟跌：韩国Kospi跌约4%触发程序卖盘暂停，日经-3%、台股近-4%；A股低开超5100股下跌",
