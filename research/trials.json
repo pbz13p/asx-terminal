@@ -45,6 +45,15 @@
    "grid": "one global calibration factor c (no per-group factors); diagnostics by sector / price band / mcap / forecast-vol / vs naive",
    "main": "verdict 整体偏差 / 分组问题 / 噪声为主 on 5-day errors; c frozen, shadow hit_cal only on weeks after the fit",
    "controls": "simulated ceiling: perfect forecaster's hit rate under t4 and normal 5-day returns"
+  },
+  {
+   "round": 108,
+   "file": "study108.py",
+   "registered": "2026-12-11",
+   "trials": 1,
+   "grid": "descriptive: launch low of 5x/10x runs vs 3-year low (r3<=1.05 / <=1.20) and all-time low; thresholds fixed in docstring",
+   "main": "share of take-offs launched at/near 3-year low; base rate P(5x/10x in 250d) at low vs not",
+   "controls": "month-end snapshots not near the 3-year low"
   }
  ]
 }
