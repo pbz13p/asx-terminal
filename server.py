@@ -350,7 +350,10 @@ class Handler(SimpleHTTPRequestHandler):
             out.mkdir(exist_ok=True)
             name = re.sub(r"[^\w.-]", "", self.headers.get("X-Name") or "findings.json.enc")
             (out / name).write_bytes(sealed)
-            self.send_json({"ok": True, "data": {"saved": str(out / name), "bytes": len(sealed)}})
+            res = {"saved": str(out / name), "bytes": len(sealed)}
+            if self.headers.get("X-Return") == "1":   # encrypted bytes only, so Claude can commit them when the file bridge is offline
+                res["b64"] = base64.b64encode(sealed).decode()
+            self.send_json({"ok": True, "data": res})
             return
         if path == "/api/seal_dir":   # own-PC only: bundle sealed/<folder>/*.json (transcripts) into one encrypted file
             if self._users() or self.client_address[0] != "127.0.0.1":
@@ -736,6 +739,10 @@ class Handler(SimpleHTTPRequestHandler):
             return out
         if name == "where" and not self._users() and self.client_address[0] == "127.0.0.1":   # own PC: app folder path
             return str(ROOT)
+        if name == "conviction" and not self._users() and self.client_address[0] == "127.0.0.1":   # own PC: decrypted 押注卡 record
+            import securedata
+            f = ROOT / "research" / "track_conviction.json.enc"
+            return json.loads(securedata.decrypt(f.read_bytes())) if f.exists() else []
         if name == "quick":   # own-PC only: decrypted quick-study results, so Claude can read them without holding the key
             f = q.get("f", "")
             br = q.get("branch", "quick-results")
