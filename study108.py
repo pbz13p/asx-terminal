@@ -16,6 +16,10 @@ BASE   Reverse question (most lows never take off): month-end stock snapshots 20
        median $ traded (prev 60 days) >= $1,000: P(5x within 250 days) and P(10x) when at/near the 3-year low vs not.
        Same tradability rule at the peak.
 SPLIT  By era: 2008-2019, 2020-2021 (boom), 2022->. Labels only for months with 250 days of future data.
+ROBUST (added 2026-12-11 at Frank's request, after the first output: "price consolidation 要去掉"): round-80 fix only
+       rescales overnight jumps >= 3x with collapsing volume. Smaller (1-for-2) or volume-ambiguous consolidations could
+       still fake a "run". Strict version drops every run that contains ANY one-day close-to-close rise >= 2x between
+       the low and the peak, and drops base-rate snapshots whose next 250 days contain such a day. Reported alongside.
 Trials registered: 1 (descriptive; thresholds fixed above, no tuning).
 Public log prints only progress; results go to the encrypted file.
 """
@@ -84,7 +88,9 @@ def main():
             mult = c[j] / L
             if mult >= 5 and tradable_peak(val, j):
                 prev = c[i - H3:i]
-                runs.append({"code": code, "low_day": d[i], "peak_day": d[j], "mult": round(float(mult), 1),
+                seg = c[i:j + 1]
+                jump = float(np.max(seg[1:] / seg[:-1])) if len(seg) > 1 else 1.0
+                runs.append({"jump1d": round(jump, 2), "code": code, "low_day": d[i], "peak_day": d[j], "mult": round(float(mult), 1),
                              "r3": round(float(L / prev.min()), 3), "rall": round(float(L / runmin[i - 1]), 3),
                              "dd3": round(float(L / prev.max() - 1), 3), "era": era(d[i])})
                 i = j + 1
@@ -102,10 +108,15 @@ def main():
             j = int(np.argmax(fut)) + k + 1
             m = c[j] / c[k]
             ok = tradable_peak(val, j)
-            b = base.setdefault(era(d[k]) + "|" + state, [0, 0, 0])
-            b[0] += 1
-            b[1] += 1 if (m >= 5 and ok) else 0
-            b[2] += 1 if (m >= 10 and ok) else 0
+            seg = c[k:k + H12 + 1]
+            strict_ok = float(np.max(seg[1:] / seg[:-1])) < 2.0
+            for tag, use in (("", True), ("strict|", strict_ok)):
+                if not use:
+                    continue
+                b = base.setdefault(tag + era(d[k]) + "|" + state, [0, 0, 0])
+                b[0] += 1
+                b[1] += 1 if (m >= 5 and ok) else 0
+                b[2] += 1 if (m >= 10 and ok) else 0
         if n % 300 == 0:
             print("[108]", n, "/", len(files), flush=True)
 
@@ -125,10 +136,14 @@ def main():
            "runs_5x": summ(runs), "runs_10x": summ([r for r in runs if r["mult"] >= 10]),
            "by_era_5x": {e: summ([r for r in runs if r["era"] == e]) for e in ("2008-2019", "2020-2021", "2022+")},
            "base_rates": {k: {"n": v[0], "p5x_pct": pct(v[1], v[0]), "p10x_pct": pct(v[2], v[0])} for k, v in sorted(base.items())},
+           "strict_runs_5x": summ([r for r in runs if r["jump1d"] < 2.0]),
+           "strict_runs_10x": summ([r for r in runs if r["jump1d"] < 2.0 and r["mult"] >= 10]),
+           "runs_with_2x_day": sum(1 for r in runs if r["jump1d"] >= 2.0),
            "examples": sorted(runs, key=lambda r: -r["mult"])[:40]}
     pooled = {}
     for k, v in base.items():
-        s = k.split("|")[1]
+        parts = k.split("|")
+        s = ("strict|" if parts[0] == "strict" else "") + parts[-1]
         p = pooled.setdefault(s, [0, 0, 0])
         for t in range(3):
             p[t] += v[t]
