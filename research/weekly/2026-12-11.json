@@ -1,0 +1,47 @@
+{
+  "week_end": "2026-12-11",
+  "written": "2026-12-12",
+  "summary": "ASX 200 连涨 7 天后回吐，一周跌 3.13%（-287.1 点，收 8,874.8），周五单日跌 2.44%（当天 748 只跌、229 只涨）；小盘指数跌 1.80%（收 3,134.3），连续第三周跑赢大盘。12 个板块只有通信 +0.26% 上涨；黄金 -0.56%、公用事业 -0.72%、能源 -0.77% 跌得最少，金融 -4.77%、可选消费 -4.39%、地产信托 -4.38%、必需消费 -4.20% 跌得最多。大盘股 Nextdc（NXT）+22.86% 到 11.93 澳元（传 Goodman 与 Digital Realty 合资方扫货），WiseTech（WTC）-13.88% 到 52.91 澳元。RBA 12-08 维持 4.85% 不变（一致通过，称失业率会继续上升）；美联储 12-09 加息 25 个基点到 4.00–4.25%（12 票全赞成），点阵图 2027 年中位数 4.6%（约再加两次）。美国 11 月 CPI 年率 3.7%、核心 2.9%。波动率预测第 3 周：5 天预测 198 只，±25% 内 45.5%（上周 45.7%，持平略降），比简单法准 53.0%（上周 67.3%，变差），方向对 66.5%；影子命中率（乘校正系数 0.941）44.9%，校正没帮上忙。",
+  "sectors": [
+    {"name": "通信", "chg": 0.26}, {"name": "黄金", "chg": -0.56}, {"name": "公用事业", "chg": -0.72},
+    {"name": "能源", "chg": -0.77}, {"name": "科技", "chg": -1.45}, {"name": "医疗", "chg": -1.66},
+    {"name": "工业", "chg": -1.76}, {"name": "原材料", "chg": -2.09}, {"name": "必需消费", "chg": -4.20},
+    {"name": "地产信托", "chg": -4.38}, {"name": "可选消费", "chg": -4.39}, {"name": "金融", "chg": -4.77}
+  ],
+  "sectors_source": "smallcaps 周报（单一来源，Frank 电脑上「📅 周报」用 EODHD 现算的为准）",
+  "movers": [
+    {"code": "NXT", "chg": 22.86, "price": 11.93, "note": "大盘股涨幅第一；成交 7.6 倍平均；Goodman/Digital Realty 合资方可能扫货，尚未收到控股提议"},
+    {"code": "SMI", "chg": 42.62, "price": 0.87, "note": "小盘（周成交 ≥100 万澳元）；钻探扩大高品位矿体；成交 4.6 倍平均"},
+    {"code": "ANG", "chg": 35.29, "price": 0.23, "note": "小盘；订单增长、南美业务转正（未审计）"},
+    {"code": "WTC", "chg": -13.88, "price": 52.91, "note": "大盘股跌幅第一；创始人 RealWise 与麦格理做领口+借贷安排"},
+    {"code": "BBN", "chg": -30.60, "price": 0.805, "note": "下调 FY27 盈利、销售和毛利指引"}
+  ],
+  "movers_note": "名单来自 smallcaps（只列成交额 ≥100 万澳元的）；没核对合股/配股，发帖前在终端看 K 线",
+  "past": [
+    {"date": "2026-12-08", "region": "澳洲", "event": "RBA 议息", "result": "维持 4.85% 不变，一致通过；称通胀仍高且范围广，预计 2027 年底回到 2–3% 区间上沿、2027 年大部分时间高于 3%；失业率比预期升得多、预计继续升（RBA 原文 mr-26-33）。四大行预测首次降息在 2027 年 6–8 月（savings.com.au）"},
+    {"date": "2026-12-09", "region": "美国", "event": "美联储议息", "result": "加息 25 个基点到 4.00–4.25%，12-0 全票；点阵图 2027 年中位数 4.6%（9 月是 4.1%），18 人中 17 人认为明年更高（美联储原文 + 预测表）"},
+    {"date": "2026-12-10", "region": "美国", "event": "11 月 CPI", "result": "环比 -0.1%，同比 3.7%；核心环比 +0.2%、同比 2.9%；能源环比 -4.6%、同比 +13.9%（BLS 原文）"},
+    {"date": "本周", "region": "大宗", "event": "油价、金价、铜、澳元、利率", "result": "布伦特 -4.64% 到 88.02 美元；金价 +0.11% 到 3,651 美元/盎司；铜 -0.69% 到 5.41 美元/磅；澳元 -1.41% 到 0.6494；澳洲 10 年期 4.76%（约 -15.5 基点，截至周三）；美国 10 年期 4.93%（-15 基点）；纳指周跌 5.81%（截至周四）（smallcaps 周报）"},
+    {"date": "本周", "region": "澳洲", "event": "公司大事", "result": "Northern Star 拒绝 Gold Fields 提高后的收购方案；Peet 股东通过 Ingenia 收购（预计 12-16 最后交易日）；Megaport 调查网络安全事件；Strike Energy 以 0.095 澳元完成 4,800 万配售"}
+  ],
+  "next": [
+    {"date": "2026-12-15", "region": "美国", "event": "11 月 PPI（美东 8:30）", "note": "BLS 日程"},
+    {"date": "2026-12-17", "region": "澳洲", "event": "11 月就业数据（11:30 AEDT）", "note": "ABS 日程（可能变动）；10 月失业率 4.9%"},
+    {"date": "2026-12-17", "region": "澳洲", "event": "国民账户：金融与财富（11:30）", "note": "smallcaps 日历"},
+    {"date": "2026-12-22", "region": "澳洲", "event": "RBA 12 月会议纪要", "note": "smallcaps 日历；下一次议息约在 2027 年 2 月（日期待核）"},
+    {"date": "2027-01-13", "region": "美国", "event": "12 月 CPI", "note": "BLS 原文"}
+  ],
+  "vol_track": {"forecast_date": "2026-12-04", "horizon": "5 天", "n": 198, "hit_25pct": 45.5, "beat_naive": 53.0, "direction": 66.5, "hit_cal": 44.9, "prev_hit_25pct": 45.7, "prev_beat_naive": 67.3, "source": "GitHub Actions market-study run 48908426634（[track] 行，2026-12-12 01:05 UTC）"},
+  "sources": [
+    "https://smallcaps.com.au/article/asx-weekly-wrap-11-december-2026",
+    "https://www.finermarketpoints.com/post/asx-stocks-relative-strength-market-fall-2026-12-11",
+    "https://www.rba.gov.au/media-releases/2026/mr-26-33.html",
+    "https://www.savings.com.au/news/rba-holds-rates-at-final-meeting-of-2026",
+    "https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+    "https://www.federalreserve.gov/monetarypolicy/fomcprojtabl20261209.htm",
+    "https://www.bls.gov/news.release/cpi.htm",
+    "https://www.bls.gov/schedule/2026/12_sched_list.htm",
+    "https://www.abs.gov.au/release-calendar/future-releases/202612/rcc_labour",
+    "GitHub Actions market-study run 48908426634（[track] 行）"
+  ]
+}
