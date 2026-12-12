@@ -55,7 +55,7 @@ ANN = study.DATA / "ann"
 START = "2015-01-01"
 CAPS = (200e6, 500e6)
 MAXW = 0.15
-EXCLUDE = {"SRJ"}   # 2026-12-12 first look: engineering services to oil & gas, not an explorer/producer
+EXCLUDE = {"SRJ", "ALI"}   # 2026-12-12 first look: SRJ engineering services, ALI a listed investment company
 
 OG = re.compile(r"\b(oil|gas|petroleum|lng|hydrocarbons?|spud\w*|barrels?|bopd|boe\w*|mmscf\w*|bcf|tcf|condensate|"
                 r"(prospective|contingent) resources?|reservoirs?|(ep|pel|ppl|atp|pl|ep[ap]?)\s?-?\d{2,4}|wa-\d+|"
@@ -239,7 +239,8 @@ def main():
         s = info[c].get("shares")
         if s:
             try:
-                co[c]["obs"].append((today, int(float(s)), "asx"))
+                if int(float(s)) >= 1e6:   # ASX returned a negative / tiny share count for ALD (2026-12-12)
+                    co[c]["obs"].append((today, int(float(s)), "asx"))
             except ValueError:
                 pass
     print(f"[109] prices for {len(px)}, {len(live)} still trading, ASX info {time.time() - t0:.0f}s", flush=True)
@@ -295,7 +296,7 @@ def main():
                 diag[code] = f"ASX sector {info[code]['sector']}"
                 continue
             sh, src = shares_at(code, day)
-            if not sh:
+            if not sh or sh < 1e6:
                 if qi == now:
                     diag[code] = "no shares"
                 continue
