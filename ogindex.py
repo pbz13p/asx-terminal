@@ -15,7 +15,7 @@ _lock = threading.Lock()
 
 def load(fetch_result):
     with _lock:
-        if _cache["data"] is None or time.time() - _cache["t"] > 1800:
+        if _cache["data"] is None or time.time() - _cache["t"] > 600:
             _cache["data"] = fetch_result("study109_results.json", branch="quick-results")
             _cache["t"] = time.time()
         return _cache["data"]
