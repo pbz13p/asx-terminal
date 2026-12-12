@@ -12,6 +12,8 @@ WHO IS OIL & GAS   Per company and per quarter, from its own announcement headli
               "well" next to a number, e.g. "Musuma-1 well")
       other = headlines with another commodity word (gold, lithium, copper, nickel, uranium, coal, rare earth, graphite,
               iron ore, zinc, silver, vanadium, manganese, helium, hydrogen, assay, g/t, mineral resource, ore)
+    A headline with no keyword counts by its stored text: >= 3 oil/gas words and >= 2 x the other-commodity words
+    (first run used headlines only and missed CND / PCL, whose headlines rarely say "oil" or "gas").
     member when og >= 4 and og >= 2 x other. Company name containing Oil / Gas / Petroleum adds 3 to og.
     Coal seam gas counts as gas; helium and natural hydrogen do not (Frank asked for oil & gas).
     For companies still listed, ASX's own sector must also be Energy (drops the odd miner that mentions gas).
@@ -22,7 +24,8 @@ SIZE    Market cap = raw close x shares on issue. Shares on issue come from the 
     Between observations the last one carries forward; a consolidation detected in the raw price (round 80 rule)
     divides the carried shares by its ratio; before the first observation the first one is used (flagged).
     Two indices: cap < A$200m and cap < A$500m, 20-day average cap at the rebalance date.
-TRADABLE   raw close >= 0.2c, median $ traded over the previous 20 trading days >= A$10,000, >= 60 days of history.
+TRADABLE   raw close >= 0.2c, average $ traded over the previous 20 trading days >= A$5,000, >= 60 days of history.
+           (first run: median >= A$10,000 dropped thinly traded names like CND; changed before any index return was used)
 REBALANCE  Quarter ends (Mar/Jun/Sep/Dec); members fixed until the next quarter end, effective the next session.
 WEIGHTS    Equal (each member 1/n at the rebalance, then drifts) and cap-weighted (each member capped at 15%,
            excess spread pro rata). Delisted / suspended members keep their last price until the next rebalance.
@@ -118,8 +121,22 @@ def quarter_ends(cal):
     return out
 
 
+def item_flags(it, docs):
+    """(og, other) flags of one announcement: its headline, plus its stored text when there is one."""
+    h = it.get("headline", "")
+    g = bool(OG.search(h)) or bool(CSG.search(h))
+    o = bool(OTHER.search(h)) and not CSG.search(h) and not g
+    t = (docs.get(it.get("ids")) or {}).get("text", "")
+    if t and not g and not o:
+        t = t[:30000]
+        ng, no = len(OG.findall(t)), len(OTHER.findall(t))
+        g = ng >= 3 and ng >= 2 * no
+        o = no >= 3 and no > ng
+    return g, o
+
+
 def classify(listed, name, day):
-    """og / other counts from headlines in the 24 months up to `day` (listed is sorted by date)."""
+    """og / other counts over the 24 months up to `day` (listed is sorted by date and carries precomputed flags)."""
     lo = f"{int(day[:4]) - 2}{day[4:]}"
     og = other = 0
     for it in listed:
@@ -128,11 +145,8 @@ def classify(listed, name, day):
             continue
         if d > day:
             break
-        h = it.get("headline", "")
-        g = bool(OG.search(h)) or bool(CSG.search(h))
-        o = bool(OTHER.search(h)) and not CSG.search(h)
-        og += g
-        other += o and not g
+        og += it["_g"]
+        other += it["_o"]
     if NAME_OG.search(name or ""):
         og += 3
     return og, other
@@ -179,10 +193,12 @@ def main():
         if not listed:
             continue
         name = names.get(code, d.get("name", ""))
-        # quick screen: any oil/gas headline at all
-        if not NAME_OG.search(name) and sum(1 for it in listed if OG.search(it.get("headline", ""))) < 4:
-            continue
         docs = d.get("docs", {})
+        for it in listed:
+            it["_g"], it["_o"] = item_flags(it, docs)
+        # quick screen: some oil/gas announcements at all
+        if not NAME_OG.search(name) and sum(it["_g"] for it in listed) < 4:
+            continue
         obs = []
         for it in listed:
             t = (docs.get(it.get("ids")) or {}).get("text", "")
@@ -248,6 +264,7 @@ def main():
     # members per quarter
     members = {}   # qi -> {cap: [(code, mcap, src)]}; the last trading day too, for today's list (not used by the index)
     now = len(cal) - 1
+    diag = {}
     for qi in qe + ([now] if now not in qe else []):
         day = cal[qi]
         if day < "2014-12-01":
@@ -258,16 +275,26 @@ def main():
             i = bisect_right(p["d"], day) - 1
             if i < 60 or p["d"][i] < cal[max(0, qi - 5)]:
                 continue
-            if p["raw"][i] < 0.002 or np.median(p["val"][i - 19:i + 1]) < 10000:
-                continue
             og, oth = classify(c["listed"], c["name"], day)
-            if og < 4 or og < 2 * oth:
+            why = None
+            if p["raw"][i] < 0.002 or np.mean(p["val"][i - 19:i + 1]) < 5000:
+                why = "liquidity"
+            elif og < 4 or og < 2 * oth:
+                why = f"not oil/gas ({og} vs {oth})"
+            if qi == now:
+                diag[code] = why
+            if why:
                 continue
             if qi == now and code in info and info[code].get("sector") and "energy" not in str(info[code]["sector"]).lower():
+                diag[code] = f"ASX sector {info[code]['sector']}"
                 continue
             sh, src = shares_at(code, day)
             if not sh:
+                if qi == now:
+                    diag[code] = "no shares"
                 continue
+            if qi == now:
+                diag[code] = round(float(np.mean(p["raw"][i - 19:i + 1])) * sh / 1e6, 1)
             mcap = float(np.mean(p["raw"][i - 19:i + 1])) * sh
             rows.append((code, mcap, src, og, oth))
         members[qi] = {cap: [r for r in rows if r[1] < cap] for cap in CAPS}
@@ -374,6 +401,8 @@ def main():
                          "industry": (info.get(code) or {}).get("industry")})
         res["today_members"][str(int(cap / 1e6))] = rows
     res["quarter"] = cal[qe[-1]]
+    res["diag_today"] = {c: diag.get(c, "not trading / short history") for c in sorted(co)}
+    res["names"] = {c: co[c]["name"] for c in co}
     res["coverage"] = {"with_shares": sum(1 for c in co.values() if c["obs"]),
                        "first_obs_used": sum(1 for mm in members.values() for r in mm[500e6] if r[2] == "first-obs")}
     OUT.parent.mkdir(parents=True, exist_ok=True)

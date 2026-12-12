@@ -932,7 +932,19 @@ class Handler(SimpleHTTPRequestHandler):
             c = (q.get("code") or "CND").upper()
             return ibkr_link.status(c if CODE.match(c) else "CND")
         if name == "board":   # 行业页 (Frank 2026-11-21)
-            return provider.board()
+            b = provider.board()
+            try:   # 小盘油气指数 (round 109): our own index rows + today's member lists
+                import ogindex
+                b = dict(b, rows=list(b.get("rows") or []) + ogindex.board_rows(fetch_result), og=ogindex.members(fetch_result))
+            except Exception:
+                pass
+            return b
+        if name == "ogindex":   # 小盘油气指数成分股 (round 109)
+            import ogindex
+            try:
+                return ogindex.members(fetch_result)
+            except Exception:
+                raise DataUnavailable("小盘油气指数还没生成") from None
         if name == "weekly":   # 周报 (Saturday weekly report, 2026-11-21)
             return self.weekly()
         if name == "quotes":
@@ -950,6 +962,21 @@ class Handler(SimpleHTTPRequestHandler):
             from research import analyse
             years = max(3, min(30, int(q.get("years", "20"))))
             return analyse(code, provider.history(code, years))
+        import ogindex
+        if code in ogindex.CODES:   # 小盘油气指数 (round 109): our own index, charted like a stock
+            if name == "candles":
+                if q.get("tf") in ("1D", "5D"):
+                    raise DataUnavailable("自建指数只有日线")
+                try:
+                    return ogindex.candles(code, fetch_result)
+                except Exception:
+                    raise DataUnavailable("小盘油气指数还没生成") from None
+            if name in ("ann", "sales"):
+                return []
+            if name == "profile":
+                return {"code": code, "lists": [], "watch": None, "vol": None}
+            if name == "book":
+                raise DataUnavailable("指数没有买卖盘")
         if name == "candles":
             if q.get("tf") not in TF:
                 raise ValueError("周期不正确")
@@ -974,7 +1001,7 @@ class Handler(SimpleHTTPRequestHandler):
         raise ValueError("未知接口")
 
 
-CODE_FILES = ("server.py", "ibkr_trade.py", "ig_trade.py", "hl_trade.py", "providers/binance.py", "providers/eodhd_us.py", "ibkr_link.py", "providers/commodities.py", "aichat.py", "providers/eodhd_cn.py", "securedata.py", "annsvc.py", "study67.py", "insight.py", "research.py", "update.py", "providers/eodhd.py", "providers/base.py",
+CODE_FILES = ("server.py", "ogindex.py", "ibkr_trade.py", "ig_trade.py", "hl_trade.py", "providers/binance.py", "providers/eodhd_us.py", "ibkr_link.py", "providers/commodities.py", "aichat.py", "providers/eodhd_cn.py", "securedata.py", "annsvc.py", "study67.py", "insight.py", "research.py", "update.py", "providers/eodhd.py", "providers/base.py",
               "providers/ibkr.py", "providers/__init__.py", "company.py", "ibkr_link.py", "ibkr_watch.py", "depth_log.py")
 
 
