@@ -951,7 +951,18 @@ class Handler(SimpleHTTPRequestHandler):
             codes = [c for c in q.get("codes", "").upper().split(",") if c]
             if not codes or len(codes) > 40 or not all(CODE.match(c) for c in codes):
                 raise ValueError("股票代码不正确")
-            return provider.quotes(codes)
+            import ogindex
+            own = [c for c in codes if c in ogindex.CODES]   # 小盘油气指数 (round 109)
+            rest = [c for c in codes if c not in ogindex.CODES]
+            out = provider.quotes(rest) if rest else []
+            for c in own:
+                try:
+                    qd = ogindex.quote(c, fetch_result)
+                    if qd:
+                        out = list(out) + [qd]
+                except Exception:
+                    pass
+            return out
         code = q.get("code", "").upper()
         if not CODE.match(code):
             raise ValueError("股票代码不正确")

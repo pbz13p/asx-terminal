@@ -24,7 +24,21 @@ def load(fetch_result):
 def candles(code, fetch_result):
     key = CODES[code][0]
     rows = (load(fetch_result).get("series") or {}).get(key) or []
-    return [{"t": d, "o": v, "h": v, "l": v, "c": v, "v": 0} for d, v in rows]
+    out, prev = [], None
+    for d, v in rows:   # closes only: open = previous close, so each bar shows the day's move like an index candle
+        o = v if prev is None else prev
+        out.append({"t": d, "o": o, "h": max(o, v), "l": min(o, v), "c": v, "v": 0})
+        prev = v
+    return out
+
+
+def quote(code, fetch_result):
+    key = CODES[code][0]
+    rows = (load(fetch_result).get("series") or {}).get(key) or []
+    if len(rows) < 2:
+        return None
+    return {"code": code, "last": rows[-1][1], "prev": rows[-2][1], "open": rows[-2][1], "high": None, "low": None,
+            "volume": 0, "time": None, "spark": [v for _, v in rows[-40:]]}
 
 
 def board_rows(fetch_result):
