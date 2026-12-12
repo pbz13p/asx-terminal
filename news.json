@@ -1,5 +1,34 @@
 [
  {
+  "id": "20261213-overnight",
+  "time": "2026-12-13 07:15",
+  "title": "隔夜市场（周末版）：美股周五收盘标普+0.28%、纳指+1.09%，全周跌约3%；油价跌近6%到8月以来最低；美国政府停摆已避免",
+  "what": "12月11日（周五）美股最终收盘：标普500 +0.28%到7,066.17，纳指+1.09%到23,587.96，道指约-0.32%到约48,999，罗素2000 -0.26%到2,646。全周：道指-3.47%、标普-3.16%、纳指-2.48%、罗素2000 -4.57%（小盘最差）。费城半导体约+3.5%（博通、美光涨6%–9%），联合航空+10.8%；能源板块最弱，埃克森、雪佛龙跌超5%；CoreWeave、Nebius、IREN跌6%–9%。美油结算77.20美元（-5.75%），布伦特84.77美元（-6.00%），均为8月以来最低，连跌两周。美参议院周五晚以82比14通过临时拨款（到2027年3月19日），送特朗普签署，政府停摆风险解除。金价、澳元周五收盘数待核。",
+  "why": "油价大跌（以色列换总理、美众议院限制对伊朗动武，中东风险溢价退潮；2027年供应过剩担忧）缓解通胀压力，芯片股在周四暴跌后反弹；但AI基建融资担忧（Nscale暂停给Anthropic的数据中心）和美联储点阵图示意2027年再加息两次，全周仍跌约3%。",
+  "impact": "澳股：周五已跌2.4%，美股周五小涨偏利好，周一预计平开到小幅高开；能源股（WDS、STO、BPT）受油价跌约6%拖累，航空（QAN）受益；小盘股情绪仍弱（罗素2000全周-4.6%）。A股：周一芯片链或随美股费城半导体反弹企稳，石油石化偏弱。原油：风险溢价继续退潮，后续看伊朗谈判实际进展。周末没有查到其他会明显改变周一开盘的重大事件。",
+  "tags": [
+   "隔夜市场"
+  ],
+  "sources": [
+   {
+    "name": "investingLive",
+    "url": "https://investinglive.com/stocks/nasdaq-rebounds-but-u-s-stocks-fall-for-the-week/"
+   },
+   {
+    "name": "Reuters/Korea Times",
+    "url": "https://www.koreatimes.co.kr/world/20261212/wall-st-bounces-back-as-oil-price-slump-powers-ai-recovery"
+   },
+   {
+    "name": "The Circuitry（油价结算）",
+    "url": "https://thecircuitry.to/article/wti-settles-at-7720-and-brent-at-8477-the-lowest-since-august-mxji6cbt"
+   },
+   {
+    "name": "Roll Call（拨款）",
+    "url": "https://rollcall.com/2026/12/11/funding-extension-clears-senate-avoiding-risk-of-shutdown"
+   }
+  ]
+ },
+ {
   "id": "20261212-overnight",
   "time": "2026-12-12 07:20",
   "title": "隔夜市场：美股反弹（标普+0.4%、纳指+1.1%），美油跌约6%到77美元，8月以来最低",
