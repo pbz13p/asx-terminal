@@ -12,7 +12,7 @@ WHO IS OIL & GAS   Per company and per quarter, from its own announcement headli
               "well" next to a number, e.g. "Musuma-1 well")
       other = headlines with another commodity word (gold, lithium, copper, nickel, uranium, coal, rare earth, graphite,
               iron ore, zinc, silver, vanadium, manganese, helium, hydrogen, assay, g/t, mineral resource, ore)
-    A headline with no keyword counts by its stored text: >= 3 oil/gas words and >= 2 x the other-commodity words
+    A price-sensitive headline with no keyword counts by the first 4,000 characters of its stored text: >= 3 oil/gas words and >= 2 x the other-commodity words
     (first run used headlines only and missed CND / PCL, whose headlines rarely say "oil" or "gas").
     member when og >= 4 and og >= 2 x other. Company name containing Oil / Gas / Petroleum adds 3 to og.
     Coal seam gas counts as gas; helium and natural hydrogen do not (Frank asked for oil & gas).
@@ -126,9 +126,9 @@ def item_flags(it, docs):
     h = it.get("headline", "")
     g = bool(OG.search(h)) or bool(CSG.search(h))
     o = bool(OTHER.search(h)) and not CSG.search(h) and not g
-    t = (docs.get(it.get("ids")) or {}).get("text", "")
-    if t and not g and not o:
-        t = t[:30000]
+    t = (docs.get(it.get("ids")) or {}).get("text", "") if not g and not o and it.get("sensitive") else ""
+    if t:
+        t = t[:4000]   # the first page or two says what the company does; whole texts took > 20 minutes
         ng, no = len(OG.findall(t)), len(OTHER.findall(t))
         g = ng >= 3 and ng >= 2 * no
         o = no >= 3 and no > ng
