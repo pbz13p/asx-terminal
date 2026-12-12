@@ -17,7 +17,8 @@ WHO IS OIL & GAS   Per company and per quarter, from its own announcement headli
     (first run used headlines only and missed CND / PCL, whose headlines rarely say "oil" or "gas").
     member when og >= 4 and og >= 2 x other. Company name containing Oil / Gas / Petroleum adds 3 to og.
     Coal seam gas counts as gas; helium and natural hydrogen do not (Frank asked for oil & gas).
-    For companies still listed, ASX's own sector must also be Energy (drops the odd miner that mentions gas).
+    For companies still listed, ASX's own sector must also be Energy in every quarter (drops miners, power retailers
+    and drilling-services firms that mention gas; changed after the first look at the quarterly winners).
 SIZE    Market cap = raw close x shares on issue. Shares on issue come from the company's own documents:
       - top-20 holder tables in annual reports (total = sum of shares / sum of percent),
       - "shares on issue" / "ordinary shares quoted" lines in quarterlies, Appendix 2A/3B, reports (largest per doc),
@@ -290,7 +291,7 @@ def main():
                 diag[code] = why
             if why:
                 continue
-            if qi == now and code in info and info[code].get("sector") and "energy" not in str(info[code]["sector"]).lower():
+            if code in info and info[code].get("sector") and "energy" not in str(info[code]["sector"]).lower():
                 diag[code] = f"ASX sector {info[code]['sector']}"
                 continue
             sh, src = shares_at(code, day)
