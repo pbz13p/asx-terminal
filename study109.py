@@ -54,6 +54,7 @@ ANN = study.DATA / "ann"
 START = "2015-01-01"
 CAPS = (200e6, 500e6)
 MAXW = 0.15
+EXCLUDE = {"SRJ"}   # 2026-12-12 first look: engineering services to oil & gas, not an explorer/producer
 
 OG = re.compile(r"\b(oil|gas|petroleum|lng|hydrocarbons?|spud\w*|barrels?|bopd|boe\w*|mmscf\w*|bcf|tcf|condensate|"
                 r"(prospective|contingent) resources?|reservoirs?|(ep|pel|ppl|atp|pl|ep[ap]?)\s?-?\d{2,4}|wa-\d+|"
@@ -278,8 +279,10 @@ def main():
             if i < 60 or p["d"][i] < cal[max(0, qi - 5)]:
                 continue
             og, oth = classify(c["listed"], c["name"], day)
-            why = None
-            if p["raw"][i] < 0.002 or np.mean(p["val"][i - 19:i + 1]) < 5000:
+            why = "excluded (services, not an explorer/producer)" if code in EXCLUDE else None
+            if why:
+                pass
+            elif p["raw"][i] < 0.002 or np.mean(p["val"][i - 19:i + 1]) < 5000:
                 why = "liquidity"
             elif og < 4 or og < 2 * oth:
                 why = f"not oil/gas ({og} vs {oth})"
@@ -303,6 +306,7 @@ def main():
 
     # index levels
     out_series = {}
+    qdiag = {}
     for cap in CAPS:
         for wmode in ("eq", "cap"):
             lvl, dates = [], []
@@ -327,6 +331,16 @@ def main():
                         if (~over).sum() == 0 or w[~over].sum() <= 0:
                             break
                         w[~over] += ex * w[~over] / w[~over].sum()
+                if wmode == "eq" and cap == CAPS[0]:   # diagnostics: each member's return over the quarter
+                    qret = []
+                    for code, *_ in mem:
+                        p = px[code]
+                        i0 = bisect_right(p["d"], cal[qi]) - 1
+                        i1 = bisect_right(p["d"], cal[end]) - 1
+                        qret.append((code, round(float(p["c"][i1] / p["c"][i0] - 1) * 100, 1)))
+                    qret.sort(key=lambda x: -x[1])
+                    qdiag[cal[qi]] = {"n": len(mem), "best": qret[:3], "worst": qret[-2:],
+                                      "median": float(np.median([x[1] for x in qret]))}
                 base = []
                 for code, *_ in mem:
                     p = px[code]
@@ -403,6 +417,7 @@ def main():
                          "industry": (info.get(code) or {}).get("industry")})
         res["today_members"][str(int(cap / 1e6))] = rows
     res["quarter"] = cal[qe[-1]]
+    res["quarters"] = qdiag
     res["diag_today"] = {c: diag.get(c, "not trading / short history") for c in sorted(co)}
     res["names"] = {c: co[c]["name"] for c in co}
     res["coverage"] = {"with_shares": sum(1 for c in co.values() if c["obs"]),
