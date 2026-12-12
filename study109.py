@@ -12,7 +12,8 @@ WHO IS OIL & GAS   Per company and per quarter, from its own announcement headli
               "well" next to a number, e.g. "Musuma-1 well")
       other = headlines with another commodity word (gold, lithium, copper, nickel, uranium, coal, rare earth, graphite,
               iron ore, zinc, silver, vanadium, manganese, helium, hydrogen, assay, g/t, mineral resource, ore)
-    A price-sensitive headline with no keyword counts by the first 4,000 characters of its stored text: >= 3 oil/gas words and >= 2 x the other-commodity words
+    A report / update headline (quarterly, activities, annual or half-year report, presentation, update) with no keyword
+    counts by the first 4,000 characters of its stored text: >= 3 oil/gas words and >= 2 x the other-commodity words
     (first run used headlines only and missed CND / PCL, whose headlines rarely say "oil" or "gas").
     member when og >= 4 and og >= 2 x other. Company name containing Oil / Gas / Petroleum adds 3 to og.
     Coal seam gas counts as gas; helium and natural hydrogen do not (Frank asked for oil & gas).
@@ -60,6 +61,7 @@ OG = re.compile(r"\b(oil|gas|petroleum|lng|hydrocarbons?|spud\w*|barrels?|bopd|b
 OTHER = re.compile(r"\b(gold|lithium|copper|nickel|uranium|coal|rare earths?|ree|graphite|iron ore|zinc|silver|vanadium|"
                    r"manganese|helium|hydrogen|assays?|g/t|mineral resources?|ore|cobalt|tin|tungsten|mineral sands|potash|"
                    r"phosphate|antimony|bauxite|kaolin|platinum|pge|palladium)\b", re.I)
+REPORT = re.compile(r"quarterly|activities|annual report|half[- ]year|presentation|update", re.I)
 NAME_OG = re.compile(r"\b(oil|gas|petroleum)\b", re.I)
 CSG = re.compile(r"coal seam gas|csg", re.I)
 SH1 = re.compile(r"(?:shares|securities)\s+(?:currently\s+)?on\s+issue\D{0,60}?(\d{1,3}(?:,\d{3}){2,}|\d{7,11})", re.I)
@@ -126,7 +128,7 @@ def item_flags(it, docs):
     h = it.get("headline", "")
     g = bool(OG.search(h)) or bool(CSG.search(h))
     o = bool(OTHER.search(h)) and not CSG.search(h) and not g
-    t = (docs.get(it.get("ids")) or {}).get("text", "") if not g and not o and it.get("sensitive") else ""
+    t = (docs.get(it.get("ids")) or {}).get("text", "") if not g and not o and REPORT.search(h) else ""
     if t:
         t = t[:4000]   # the first page or two says what the company does; whole texts took > 20 minutes
         ng, no = len(OG.findall(t)), len(OTHER.findall(t))

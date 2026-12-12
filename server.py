@@ -1064,6 +1064,7 @@ def do_update():
 
 
 SERVER = None
+RESTARTING = False
 
 
 def restart():
@@ -1071,21 +1072,27 @@ def restart():
     so free the port, launch a new process (it retries the port for a minute) and exit."""
     import subprocess
     import sys
+    global RESTARTING
     print("Program updated, restarting...")
     env = {**os.environ, "ASX_DESK_RESTART": "1"}
+    flags = getattr(subprocess, "CREATE_NEW_CONSOLE", 0) if os.name == "nt" else 0
+    RESTARTING = True
+    # 2026-12-12: closing the socket first made serve_forever raise WinError 10038 in the main thread, which ended the
+    # process before the new copy was launched (terminal down until Frank restarted it). Launch first; the new copy
+    # waits up to a minute for the port, then this one closes its socket and exits.
+    try:
+        (ROOT / "local").mkdir(exist_ok=True)   # 2026-11-26: a restarted copy died silently once; keep its errors
+        err = open(ROOT / "local" / "restart_err.log", "a", encoding="utf-8")
+        err.write(f"--- restart {time.strftime('%Y-%m-%d %H:%M:%S')}\n"); err.flush()
+        subprocess.Popen([sys.executable] + sys.argv, cwd=str(ROOT), env={**env, "ASX_DESK_NO_KILL": "1"},
+                         creationflags=flags, stderr=err)
+    except Exception:
+        os.execve(sys.executable, [sys.executable] + sys.argv, env)
     try:
         if SERVER is not None:
             SERVER.server_close()
     except Exception:
         pass
-    flags = getattr(subprocess, "CREATE_NEW_CONSOLE", 0) if os.name == "nt" else 0
-    try:
-        (ROOT / "local").mkdir(exist_ok=True)   # 2026-11-26: a restarted copy died silently once; keep its errors
-        err = open(ROOT / "local" / "restart_err.log", "a", encoding="utf-8")
-        err.write(f"--- restart {time.strftime('%Y-%m-%d %H:%M:%S')}\n"); err.flush()
-        subprocess.Popen([sys.executable] + sys.argv, cwd=str(ROOT), env=env, creationflags=flags, stderr=err)
-    except Exception:
-        os.execve(sys.executable, [sys.executable] + sys.argv, env)
     os._exit(0)
 
 
@@ -1166,7 +1173,8 @@ def main():
     port = int(os.environ.get("PORT", "8765"))
     host = os.environ.get("HOST", "127.0.0.1")  # the hosted copy listens behind Caddy on 127.0.0.1 too
     global SERVER
-    free_port(port)
+    if not os.environ.get("ASX_DESK_NO_KILL"):   # a restarted copy waits for its parent to let the port go instead
+        free_port(port)
     for _ in range(60):   # after a restart the old copy may still hold the port for a moment
         try:
             server = Server((host, port), Handler)
@@ -1180,7 +1188,12 @@ def main():
     if os.environ.get("NO_BROWSER") != "1":
         if not os.environ.get("ASX_DESK_RESTART"):
             webbrowser.open(f"http://127.0.0.1:{port}")
-    server.serve_forever()
+    try:
+        server.serve_forever()
+    except OSError:
+        if not RESTARTING:
+            raise
+        time.sleep(60)   # restart() is launching the new copy and will end this process
 
 
 if __name__ == "__main__":
