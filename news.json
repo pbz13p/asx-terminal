@@ -1,5 +1,74 @@
 [
  {
+  "id": "20261214-iran-hormuz-mine-claims",
+  "time": "2026-12-14 07:30",
+  "title": "伊朗革命卫队称24小时内5艘油轮在霍尔木兹海峡触雷起火，美军中央司令部称“不实”；今早10点油价期货开盘是关键",
+  "what": "12月13日（周日）伊朗革命卫队先称周六晚以来3艘油轮在霍尔木兹海峡触雷起火，随后改口为24小时内共5艘；未公布船名、船东，目前没有英国海事贸易行动办公室（UKMTO）等独立方面证实。美军中央司令部当天（约UTC 19:40前）回应：说法“不实”，国际航道从没有船触雷，主航道今年早些时候已被美军清完水雷、现在仍然畅通。同日美国财长贝森特称禁运已“实际切断伊朗对中国的石油出口”。纽约原油期货墨尔本时间今天（周一）上午10点开盘。",
+  "why": "上周以色列换总理、美众议院投票限制对伊朗动武，油价一周跌约7%（布伦特84.77、美油77.20，8月以来最低），市场在押中东降温；伊朗石油收入被美国封锁掐断、国内能源短缺，革命卫队放出触雷消息，等于对“和平押注”的直接挑战。",
+  "impact": "原油：今早开盘可能先跳涨，幅度取决于有没有独立证实；若只是伊朗单方说法、美方否认站得住，涨幅可能很快回吐。澳股：能源股（WDS、STO）可能高开，航空（QAN）回吐上周涨幅。A股：石油石化、油运偏强，航空偏弱。消息真假待核，以开盘价和UKMTO公告为准。",
+  "tags": [
+   "油价",
+   "宏观",
+   "澳股",
+   "A股"
+  ],
+  "sources": [
+   {
+    "name": "Al Jazeera 直播",
+    "url": "https://www.aljazeera.com/news/liveblog/2026/12/13/iran-war-live-tehran-says-air-defences-rebuilt-israel-kills-9-in-gaza"
+   },
+   {
+    "name": "Defcon Level（中央司令部回应）",
+    "url": "https://www.defconlevel.com/alert/2026-12-13-u-s-central-command-denies-claim-that-five-commercial-vessels-struck-naval-mines-in-strait-of-hormuz"
+   },
+   {
+    "name": "Iran International 直播",
+    "url": "https://www.iranintl.com/en/liveblog/202612126297"
+   },
+   {
+    "name": "Al Jazeera（贝森特）",
+    "url": "https://www.aljazeera.com/economy/2026/12/13/irans-authorities-defiant-as-us-eyes-squeezed-chinese-oil-exports"
+   }
+  ]
+ },
+ {
+  "id": "20261214-overnight",
+  "time": "2026-12-14 07:30",
+  "title": "隔夜市场（周一版）：周末伊朗称油轮触雷、美方否认，油价今早10点开盘或跳涨；本周G20川习晚宴+日欧英央行",
+  "what": "周末美股休市，上周五收盘：标普500 +0.28%到7,066.17，纳指+1.09%到23,587.96，道指-0.31%到48,993.88；全周标普-3.2%、纳指-2.5%、道指-3.5%、罗素2000 -4.6%。美油结算77.20美元（-5.75%）、布伦特84.77（-6.0%），一周跌约7%；黄金2月合约3,743.70美元（-0.06%）；美10年期4.88%；美元指数连涨7周；澳元周五跌到0.65附近。澳股ASX 200周五-2.44%，全周-3.13%。",
+  "why": "周日伊朗革命卫队称5艘油轮在霍尔木兹海峡触雷，美军否认，独立证实缺失；美联储上周加息到4%–4.25%并示意2027年再加两次，压着股市。",
+  "impact": "澳股：今早10点原油期货开盘会定能源股方向，可能先高开；大盘在美股小涨和上周大跌后预计平开附近，小盘股情绪仍弱。本周看点：G20迈阿密峰会（14–15日），川习周二晚（墨尔本周三中午前后）晚宴谈延长1月10日到期的贸易休战，A股出口链和澳洲矿业最关注；周三瑞典央行，周四欧央行、英央行，周五日本央行（预期加息）；甲骨文、美光本周财报牵动AI股。",
+  "tags": [
+   "隔夜市场"
+  ],
+  "sources": [
+   {
+    "name": "La Nacion/AP（收盘）",
+    "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12112026-nid11122026/"
+   },
+   {
+    "name": "Investrade（油金债）",
+    "url": "https://investrade.com/market-review-december-11-2026/"
+   },
+   {
+    "name": "Journal Arta（ASX）",
+    "url": "https://journalarta.com/en/2026/12/11/sp-asx-200-falls-2-44-as-budget-outlook-and-tech-selloff-weigh/"
+   },
+   {
+    "name": "FXStreet（澳元）",
+    "url": "https://fxstreet.com/news/aud-usd-price-forecast-downfall-extends-below-06500-as-us-dollar-extends-rally-202612110628"
+   },
+   {
+    "name": "The Edge Briefing（本周央行）",
+    "url": "https://jonathanmaxwell.substack.com/p/the-edge-briefing-weekend-edition-929"
+   },
+   {
+    "name": "Defcon Level（中央司令部回应）",
+    "url": "https://www.defconlevel.com/alert/2026-12-13-u-s-central-command-denies-claim-that-five-commercial-vessels-struck-naval-mines-in-strait-of-hormuz"
+   }
+  ]
+ },
+ {
   "id": "20261213-trump-xi-g20-dinner-truce",
   "time": "2026-12-13 11:20",
   "title": "白宫确认：川习周二在迈阿密G20结束时共进晚宴，将谈延长1月10日到期的中美贸易休战",
