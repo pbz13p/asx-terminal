@@ -1,0 +1,21 @@
+name: api-check
+# Check the Anthropic key in secrets works (one tiny Haiku call, ~US$0.0001). Run by hand after rotating the key.
+on:
+  workflow_dispatch:
+  push:
+    paths: [".github/api-check"]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - name: One tiny call
+        env:
+          KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+        run: |
+          code=$(curl -s -o out.json -w "%{http_code}" https://api.anthropic.com/v1/messages \
+            -H "x-api-key: $KEY" -H "anthropic-version: 2023-06-01" -H "content-type: application/json" \
+            -d '{"model":"claude-haiku-4-5","max_tokens":5,"messages":[{"role":"user","content":"Say OK"}]}')
+          echo "HTTP $code"
+          python3 -c "import json;d=json.load(open('out.json'));print(d.get('type'), d.get('model'), d.get('usage') or d.get('error'))"
+          [ "$code" = "200" ]
