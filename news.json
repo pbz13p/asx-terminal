@@ -1,5 +1,42 @@
 [
  {
+  "id": "20261215-overnight",
+  "time": "2026-12-15 07:16",
+  "title": "隔夜市场（周二版）：美股周一高开后转跌（尾盘前标普约-0.4%），金价跌约1.5%，油价小反弹约1.5%；甲骨文盘后出财报",
+  "what": "12月14日（周一）美股：开盘芯片和大型科技股反弹（美东10:17标普+0.66%、纳指+1.07%，特斯拉+4.5%、美光+6%），午后转跌，美东约13:47 标普-0.4%、纳指-0.2%、道指-0.5%（墨尔本今早8点收盘，最终收盘数待核）。百时美施贵宝-8.3%（抗凝药三期失败），波音约-5%。原油小幅反弹：布伦特约86.01美元（+1.5%）、美油约78.32（+1.4%）。现货金约3,674美元（-1.5%），白银-3.4%。澳元约0.65（待核）。昨天澳股ASX 200 -0.10%到8,865.7（能源股跌、科技和关键矿产涨，Woolworths因网络攻击影响销售承压）；A股沪指+0.10%、深成指+0.60%、创业板+0.25%，成交1.50万亿元。",
+  "why": "美联储上周加息并示意2027年再加两次，借贷成本上升继续压AI股估值，早盘反弹没守住；Anthropic上市后首批锁定股开始解禁也在消化。油价反弹来自胡塞武装称袭击沙特吉达港和东西输油管泵站（沙特未证实）、伊朗称油轮触雷（美军否认），但都没独立证实，涨幅有限。",
+  "impact": "澳股：美股小跌，今天预计平开到小幅低开；能源股（WDS、STO）受油价反弹小幅支撑，金矿股受金价跌约1.5%拖累。A股：芯片链情绪一般，油运、石油石化偏强。关键时间点：甲骨文今早8点后（美东周一盘后）出财报，会定今天AI相关股方向；川习周二晚迈阿密G20晚宴谈延长1月10日到期的贸易休战，结果约在墨尔本周三中午前后。",
+  "tags": [
+   "隔夜市场"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via GV Wire（早盘）",
+    "url": "https://gvwire.com/2026/12/14/wall-street-up-as-megacaps-chip-stocks-recoup-losses/"
+   },
+   {
+    "name": "Eurasia Business News（午后、油金）",
+    "url": "https://eurasiabusinessnews.com/2026/12/14/stock-market-today-december-14-2026-wall-street-slips-as-oracle-earnings-and-anthropic-lockup-loom/"
+   },
+   {
+    "name": "Yahoo Finance 直播",
+    "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-14-dow-sp-500-nasdaq-ai-trade-151411918.html"
+   },
+   {
+    "name": "The National（胡塞、油价）",
+    "url": "https://www.thenationalnews.com/business/energy/2026/12/14/oil-prices-today-hormuz-attacks/"
+   },
+   {
+    "name": "Swingfolio（ASX收盘）",
+    "url": "https://swingfolio.com/daily/2026-12-14/afternoon"
+   },
+   {
+    "name": "新浪/中新经纬（A股收评）",
+    "url": "https://k.sina.cn/article_1893892941_70e2834d020025jdm.html"
+   }
+  ]
+ },
+ {
   "id": "20261214-iran-hormuz-mine-claims",
   "time": "2026-12-14 07:30",
   "title": "伊朗革命卫队称24小时内5艘油轮在霍尔木兹海峡触雷起火，美军中央司令部称“不实”；今早10点油价期货开盘是关键",
