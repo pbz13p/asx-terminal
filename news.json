@@ -1,5 +1,40 @@
 [
  {
+  "id": "20261215-us-close-correction-oracle",
+  "time": "2026-12-15 09:20",
+  "title": "美股周一收跌约1.2%，标普重回修正区（离高点-10.7%）；甲骨文财报超预期、盘后涨约3%–4%",
+  "what": "12月14日（周一）美股高开后跳水：标普500 -1.15%到6,984.58，纳指-1.18%到23,308.75，道指-1.01%到48,499.55，罗素2000 -0.73%；标普比10月6日纪录收盘低10.7%，再次进入修正区。VIX升到约24。美10年期跌到4.86%。布伦特84.78美元基本持平，黄金2月期货约3,683美元（-1.6%）。甲骨文盘后公布财季Q2：调整后每股2.04美元（预期1.89），营收约221亿美元（预期213亿、同比+38%），云基础设施OCI首超100亿美元（+146%），剩余履约义务6,380亿美元（环比少约260亿）；盘后股价一度+4.4%到约103美元，后回到约+2.8%。",
+  "why": "担心高利率拖慢经济，银行股领跌（摩根大通-2.9%，离8月纪录约-19%）；百时美施贵宝抗凝药试验失败大跌（约-8%至-10%，各家数字不一）；AI股早盘涨幅全吐。甲骨文业绩和指引都好于预期，但积压订单下降、靠借钱和发股撑资本开支（单季约310亿美元）仍是隐忧。",
+  "impact": "澳股：今天预计低开，银行（CBA、WBC等）和科技股承压，金矿股受金价跌拖累；甲骨文超预期对数据中心概念（NXT等）略有支撑。A股：AI算力链情绪可能好于美股收盘，但整体偏谨慎。今晚（墨尔本周三中午前后）川习迈阿密晚宴，白宫说不预期发布成果。",
+  "tags": [
+   "美股",
+   "公司",
+   "澳股"
+  ],
+  "sources": [
+   {
+    "name": "AP via WPTF",
+    "url": "https://www.wptf.com/2026/12/14/the-closing-bell-us-stocks-sink-after-an-early-gain-quickly-evaporates/"
+   },
+   {
+    "name": "The Company Chronicle",
+    "url": "https://thecompanychronicle.com/story/stocks-close-sp500-back-in-correction-banks-slide-oracle-december-14-2026"
+   },
+   {
+    "name": "Benzinga",
+    "url": "https://www.benzinga.com/markets/earnings/26/12/64145572/oracle-tops-q2-estimates-as-cloud-revenue-jumps-80"
+   },
+   {
+    "name": "investingLive",
+    "url": "https://investinglive.com/stocks/four-things-oracle-s-results-tell-markets-about-a-bruised-ai-trade/"
+   },
+   {
+    "name": "Yahoo Finance",
+    "url": "https://finance.yahoo.com/markets/stocks/article/oracle-beats-on-earnings-and-revenue-210729373.html"
+   }
+  ]
+ },
+ {
   "id": "20261215-overnight",
   "time": "2026-12-15 07:16",
   "title": "隔夜市场（周二版）：美股周一高开后转跌（尾盘前标普约-0.4%），金价跌约1.5%，油价小反弹约1.5%；甲骨文盘后出财报",
