@@ -1,5 +1,37 @@
 [
  {
+  "id": "20261216-us-close-dow-negative-2026",
+  "time": "2026-12-16 09:20",
+  "title": "美股收盘跌幅扩大：道指-1.62%（-786点），抹掉2026年全部涨幅；英伟达-3.6%，收盘创一年多新低",
+  "what": "12月15日（周二）收盘：道指-1.62%到47,713.51，连跌5天；标普-1.30%到6,893.46；纳指-0.87%到23,106.43；罗素2000 -1.34%。道指、纳指今年转为亏损（-0.7%、-0.6%），标普今年只剩+0.7%。标普11个板块全跌，能源-2.3%、材料-2.2%最弱。英伟达-3.6%到119.22美元；甲骨文+9.9%到108.32美元。VIX约25.4，美10年期4.84%（-2个基点）。比今早7点快讯时（道指约-1.3%、标普约-0.8%）跌得更深。",
+  "why": "美国11月核心PPI环比+0.4%，是预期的两倍；纽约联储主席威廉姆斯说通胀“高得太多”，明年可能还要再收紧。英伟达暂停部分对华芯片发货的消息，加重了对AI盈利的担心。",
+  "impact": "澳股：期货指向连续第4天下跌，能源、矿业偏弱，金矿股相对抗跌（2月黄金期货约3,730美元，+1.1%）（个股方向为推断）。A股：AI算力链、英伟达链情绪承压（推断）。油价：布伦特约83美元，仍在四个月低位。川习晚宴原定墨尔本今早9:30左右开始，目前没有结果；今晚美国公布11月零售销售。",
+  "tags": [
+   "美股",
+   "公司",
+   "央行",
+   "澳股"
+  ],
+  "sources": [
+   {
+    "name": "AP via Yahoo Finance（收盘数）",
+    "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-211621873.html"
+   },
+   {
+    "name": "The Company Chronicle（板块、个股、威廉姆斯）",
+    "url": "https://thecompanychronicle.com/story/stocks-close-dow-nasdaq-negative-for-2026-december-15-2026"
+   },
+   {
+    "name": "Kalkine（澳股盘前）",
+    "url": "https://kalkinemedia.com/au/news/morning-wrap/asx-morning-wrap-16-dec-2026-asx-200-to-fall-as-sp-500-wobbles-and-dow-flips-negative-for-the-year"
+   },
+   {
+    "name": "ABC News（川习晚宴前瞻）",
+    "url": "https://abcnews.com/Politics/trump-xi-bilateral-dinner-planned-2nd-day-g20/story?id=138940363"
+   }
+  ]
+ },
+ {
   "id": "20261216-overnight",
   "time": "2026-12-16 07:22",
   "title": "隔夜市场（周三版）：美国核心PPI超预期一倍，道指盘中约-1.3%，英伟达创今年新低；油价、铜价走低，澳股料低开",
