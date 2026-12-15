@@ -1,5 +1,50 @@
 [
  {
+  "id": "20261216-overnight",
+  "time": "2026-12-16 07:22",
+  "title": "隔夜市场（周三版）：美国核心PPI超预期一倍，道指盘中约-1.3%，英伟达创今年新低；油价、铜价走低，澳股料低开",
+  "what": "12月15日（周二）美股，截至墨尔本今早7:05（未收盘，8:00收盘，收盘数待核）：道指约-1.3%（-643点）、标普约-0.8%、纳指约-0.3%；英伟达约-2%，创今年新低；甲骨文财报超预期，约+10%。布伦特结算83.17美元（-1.9%）、美油76.08美元（-1.9%），都在四个月低位。现货金约3,700美元（约+1%，PPI公布后报价）。伦铜本周最低约11,501美元/吨，一年新低。澳元约0.644，接近13个月低点。昨天澳股ASX 200收8,838.3点（-0.31%）。",
+  "why": "今早0:30公布的美国11月PPI：整体环比-0.1%、同比5.7%，但核心环比+0.4%，是预期+0.2%的两倍。市场押注美联储1月加息的概率从83%升到85%。油价下跌：需求担忧、明年供应过剩预期和美元走强，盖过了中东航运风险。",
+  "impact": "澳股：预计低开（推断，没查到今早期货数），能源、铜矿股偏弱，金矿股相对抗跌。A股：芯片链看英伟达脸色，情绪偏谨慎（推断）。看点：川习晚宴定在美东17:30（墨尔本今早9:30左右），谈1月10日到期的贸易休战；特朗普说过会延长，中方没有确认，白宫说不预期有宣布。",
+  "tags": [
+   "隔夜市场"
+  ],
+  "sources": [
+   {
+    "name": "FXEmpire（尾盘前）",
+    "url": "https://www.fxempire.com/forecasts/article/nasdaq-100-and-sp500-nvidia-hits-new-low-as-hot-core-ppi-pressures-stocks-1652502"
+   },
+   {
+    "name": "TheStreet Pro（PPI、加息概率、晚宴时间）",
+    "url": "https://pro.thestreet.com/stock-market-today/2026-12-15"
+   },
+   {
+    "name": "Global Eye 24（油价结算）",
+    "url": "https://globaleye24.com/news/oil-settles-lower-as-brent-drops-to-83-17-5565"
+   },
+   {
+    "name": "Reuters via KELO（油价原因）",
+    "url": "https://kelo.com/2026/12/15/oil-prices-fall-to-four-month-low-as-demand-worries-outweigh-shipping-threats/"
+   },
+   {
+    "name": "Eastern Herald（金价）",
+    "url": "https://easternherald.com/market/gold-price-today-december-15-2026/"
+   },
+   {
+    "name": "首尔经济（铜价）",
+    "url": "https://en.sedaily.com/world/2026/12/15/copper-falls-to-one-year-low-on-ai-doubts-stronger-dollar"
+   },
+   {
+    "name": "Trading Economics（澳元）",
+    "url": "https://tradingeconomics.com/australia/currency"
+   },
+   {
+    "name": "NewsCord（川习晚宴）",
+    "url": "https://newscord.org/article/trump-to-host-xi-for-g20-dinner-as-china-trade-truce-extension-remains-unconfirm--Story_20261215_TrumpXitakecentrestad2f06dce"
+   }
+  ]
+ },
+ {
   "id": "20261215-nvidia-halts-china-compliant-chips",
   "time": "2026-12-15 19:16",
   "title": "路透独家：英伟达暂停向中国发运多款合规AI芯片，并取消12月的RTX Pro 5500小批量发货",
