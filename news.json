@@ -1,5 +1,49 @@
 [
  {
+  "id": "20261215-kospi-4900-taiex-asx-close",
+  "time": "2026-12-15 17:33",
+  "title": "韩股跌幅扩大：Kospi盘中最多跌4.5%、失守4,900点，三星市值跌破1,000万亿韩元；台股收跌2.5%，澳股只跌0.31%",
+  "what": "12月15日（今天）韩国Kospi盘中最低4,899.99点（-4.51%），首尔14:04（墨尔本16:04）报4,938.20点、-3.76%；收盘数待核。外资当天净卖已超2.6万亿韩元，连卖8天。三星电子约-3.1%，市值跌到约994万亿韩元；SK海力士约-5.3%。台股收盘36,102.06点，跌926点（约-2.5%），台积电收2,000元（约-2.4%）。日经14:50（日本时间）跌361点（约-0.6%）。澳股ASX 200收跌0.31%至8,838.30点，金融-1.53%、公用事业-2.70%、房地产+1.98%。",
+  "why": "外资继续抛芯片大盘股：市场怀疑AI投资能不能回本，又担心美联储再加息，隔夜美股三大指数都跌1%以上。",
+  "impact": "A股：没跟跌，午后北京时间13:19三大指数全部翻红，科创50涨近1%；收盘数待核。澳股：整体抗跌；APA跌8%到10.60澳元，是因为自己增发约12亿澳元，和芯片无关。美股：今晚先看英伟达、美光等芯片股会不会跟跌（推断），墨尔本时间23:30公布11月PPI，数字偏高会加重加息担忧。",
+  "tags": [
+   "宏观",
+   "A股",
+   "澳股",
+   "美股"
+  ],
+  "sources": [
+   {
+    "name": "Financial News（韩，14:04盘况）",
+    "url": "https://www.fnnews.com/news/202612151420091537"
+   },
+   {
+    "name": "首尔经济（三星市值）",
+    "url": "https://m.sedaily.com/article/20126871"
+   },
+   {
+    "name": "中时新闻网（台股收盘）",
+    "url": "https://www.chinatimes.com/realtimenews/20261215002768-260410"
+   },
+   {
+    "name": "ABC News（澳股收盘）",
+    "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+   },
+   {
+    "name": "中新网（A股午后）",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748905.shtml"
+   },
+   {
+    "name": "Zaikei（日经）",
+    "url": "https://www.zaikei.co.jp/article/20261215/882431.html"
+   },
+   {
+    "name": "Investing.com（APA增发）",
+    "url": "https://ng.investing.com/news/stock-market-news/australias-apa-group-shares-fall-after-744-mln-equity-raising-2860752"
+   }
+  ]
+ },
+ {
   "id": "20261215-kospi-below-5000",
   "time": "2026-12-15 15:25",
   "title": "韩国Kospi盘中跌超3%、跌破5,000点，SK海力士跌约4%–5%；外资连卖8天",
