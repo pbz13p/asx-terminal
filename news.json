@@ -1,5 +1,87 @@
 [
  {
+  "id": "20261215-nvidia-halts-china-compliant-chips",
+  "time": "2026-12-15 19:16",
+  "title": "路透独家：英伟达暂停向中国发运多款合规AI芯片，并取消12月的RTX Pro 5500小批量发货",
+  "what": "12月15日（今天）墨尔本16:09左右，路透援引两名匿名知情人士：英伟达已通知中国客户，暂停发运4款符合美国出口管制的AI芯片（包括L20、RTX Pro 5000、RTX Pro 6000D），并取消原定12月的RTX Pro 5500小批量发货。字节、阿里、腾讯此前已订超300万张RTX Pro 5500，标价合计超350亿美元（路透10月报道）。英伟达截至10月25日一季来自中国和香港客户的收入为110.5亿美元，去年同期29.7亿。英伟达暂未回应。",
+  "why": "知情人士没说暂停的原因，也没说停多久。背景是黄仁勋和Megaspeed一事后，美国对芯片转运中国的审查收紧；美国商务部长卢特尼克周四将就英伟达和出口管制作证。",
+  "impact": "美股：英伟达中国收入有风险，今晚可能拖累芯片股（推断）。A股：国产AI芯片（寒武纪、昇腾链）偏利好，依赖英伟达卡的云和算力租赁偏利空（推断）；今天科创50收涨0.80%，半导体偏强，但不能说就是这条消息推动的。澳股：直接影响小，数据中心和科技股看美股脸色。",
+  "tags": [
+   "公司",
+   "中美",
+   "美股",
+   "A股"
+  ],
+  "sources": [
+   {
+    "name": "Reuters via Yahoo Finance",
+    "url": "https://finance.yahoo.com/technology/ai/articles/exclusive-nvidia-halts-china-shipments-050918960.html"
+   },
+   {
+    "name": "ZeroHedge（卢特尼克作证）",
+    "url": "https://www.zerohedge.com/markets/nasdaq-futures-flip-red-washington-comes-nvidias-china-licenses-dollar-hits-2026-high-ahead"
+   }
+  ]
+ },
+ {
+  "id": "20261215-kospi-close-5010-ashare-close",
+  "time": "2026-12-15 19:16",
+  "title": "亚洲收盘：韩股尾盘收回一半跌幅，收跌2.36%、守住5,000点；A股抗跌，科创50涨0.80%",
+  "what": "12月15日（今天）Kospi收5,010.04点，-2.36%（盘中最低4,899.99、-4.51%）。三星收171,700韩元（-2.17%），市值回到约1,004万亿韩元；SK海力士收1,155,000韩元（-3.02%）。外资净卖约2.8万亿至3.1万亿韩元（两家韩媒口径不同）。A股：沪指-0.14%收3,627.56，创业板+0.28%收2,329.16，科创50 +0.80%收1,343.80；两市成交约1.35万亿元，比前一天少约1,385亿元，约2,000只涨、3,000只跌。",
+  "why": "韩股下跌：隔夜费城半导体指数跌超3%，市场担心AI投资回报，SK海力士约20万亿韩元回购接近结束。尾盘回升的原因，韩媒没有说明。A股：电机、电池、半导体撑住指数，旅游、乳业、保险领跌。",
+  "impact": "韩股没有失控，对今晚美股的拖累比下午看起来小（推断）。A股没跟跌，但在缩量，多数股票仍在跌，反弹底气不足。下一个看点：墨尔本23:30美国11月PPI。",
+  "tags": [
+   "宏观",
+   "A股",
+   "美股"
+  ],
+  "sources": [
+   {
+    "name": "Financial News（韩，收盘）",
+    "url": "https://www.fnnews.com/news/202612151606265065"
+   },
+   {
+    "name": "eToday（韩，个股收盘）",
+    "url": "https://www.etoday.co.kr/news/view/2661215"
+   },
+   {
+    "name": "21经济网（A股收评）",
+    "url": "https://www.21jingji.com/article/20261215/herald/689105ad9bf65363ba8dd82f632d41ad.html"
+   },
+   {
+    "name": "新浪财经（成交额）",
+    "url": "https://k.sina.cn/article_7857201856_1d45362c001908x935.html"
+   }
+  ]
+ },
+ {
+  "id": "20261215-rba-sold-36t-gold",
+  "time": "2026-12-15 19:16",
+  "title": "澳储行披露：已卖掉约36吨黄金，接近持仓的一半，套现72亿澳元",
+  "what": "12月15日（今天）澳储行助理行长Kent在悉尼演讲披露：从9月底开始卖出约36吨黄金，均价约4,140美元/盎司，得款72亿澳元，11月中旬市场大波动前已卖完。此前持仓自1997年以来一直是80吨，按此算还剩约44吨。现货金今天在3,700美元附近。",
+  "why": "金价大涨后黄金在外汇储备里占比过高，澳储行把目标降到未对冲组合的10%。Kent强调这不代表对金价的看法，钱仍留在外汇里。",
+  "impact": "卖盘已经结束，量也不大，对金价直接冲击有限。但“央行只买不卖”的说法被打了折扣，对澳股金矿股（NST、EVN等）情绪略偏空（推断）。对澳元没有直接影响，因为得款没换回澳元。",
+  "tags": [
+   "黄金",
+   "央行",
+   "澳股"
+  ],
+  "sources": [
+   {
+    "name": "澳储行演讲原文",
+    "url": "https://www.rba.gov.au/speeches/2026/sp-ag-2026-12-15.html"
+   },
+   {
+    "name": "investingLive",
+    "url": "https://investinglive.com/commodities/rba-sells-36-tonnes-of-gold-almost-half-its-stockpile-to-rein-in-a-swelling-position/"
+   },
+   {
+    "name": "Newsquawk（金价）",
+    "url": "https://www.newsquawk.com/headlines/newsquawk-daily-european-opening-news---15th-december-2026"
+   }
+  ]
+ },
+ {
   "id": "20261215-kospi-4900-taiex-asx-close",
   "time": "2026-12-15 17:33",
   "title": "韩股跌幅扩大：Kospi盘中最多跌4.5%、失守4,900点，三星市值跌破1,000万亿韩元；台股收跌2.5%，澳股只跌0.31%",
