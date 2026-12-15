@@ -1,5 +1,64 @@
 [
  {
+  "id": "20261215-kospi-below-5000",
+  "time": "2026-12-15 15:25",
+  "title": "韩国Kospi盘中跌超3%、跌破5,000点，SK海力士跌约4%–5%；外资连卖8天",
+  "what": "12月15日（今天）墨尔本12:58（首尔10:58），韩国Kospi报4,960点，跌3.3%，12个交易日来首次跌破5,000点，比12月3日收盘低约10%。SK海力士跌约4.4%（早盘一度约-5%），三星电子约-2%。外资当天已净卖超1.3万亿韩元，连卖8天、累计约9.1万亿。台股约-2.1%、台积电-2.3%，日经约-0.7%，恒指约-1.1%。以上都是盘中数，收盘数待核。",
+  "why": "隔夜费城半导体指数-3.1%；市场担心AI投资的钱从哪来、能不能回本：甲骨文营收超预期，但单季自由现金流为负约244亿美元，积压订单环比下降。SK海力士回购已完成约99%，托盘的买家快没了。",
+  "impact": "A股：暂时没被带崩，午盘沪指-0.17%、创业板-0.57%，科创50反而+0.63%；算力链偏弱，机器人、半导体偏强。澳股：早盘约跌0.3%，科技和数据中心股情绪承压（推断）。美股：期货亚洲时段小涨。看点：今晚23:30美国11月PPI；美光财报电话会在墨尔本周五8:30。",
+  "tags": [
+   "宏观",
+   "美股",
+   "A股",
+   "公司"
+  ],
+  "sources": [
+   {
+    "name": "Topstar News（韩）",
+    "url": "https://www.topstarnews.net/news/articleView.html?idxno=16301209"
+   },
+   {
+    "name": "Special Times（韩）",
+    "url": "https://www.specialtimes.co.kr/news/articleView.html?idxno=498499"
+   },
+   {
+    "name": "Investing.com",
+    "url": "https://ng.investing.com/news/stock-market-news/asia-stocks-fall-as-chipmakers-slide-ai-concerns-outweigh-oracle-beat-2860485"
+   },
+   {
+    "name": "AFP via Gulf News",
+    "url": "https://gulfnews.com/business/markets/asian-stocks-track-wall-st-losses-on-persistent-ai-worries-1.500784006"
+   },
+   {
+    "name": "新浪财经（A股午盘）",
+    "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908x8rf.html"
+   }
+  ]
+ },
+ {
+  "id": "20261215-us-india-interim-trade-deal",
+  "time": "2026-12-15 15:25",
+  "title": "美印在G20签临时贸易协议：印度5年拟买5,000亿美元美国货，但还没生效",
+  "what": "美国时间12月14日（周一），美印在迈阿密G20场边签署临时贸易协议的联合声明。印度5年内拟买5,000亿美元美国能源、飞机、GPU等科技产品和煤炭。印方称1,850多类商品（约160亿美元出口）免加征关税；税率各家说法不一：NewsDrum称未豁免商品17%，莫迪称18%。没有生效日期，要等最终文本签署、走完国内程序。",
+  "why": "美国11月25日提出对印度商品加征25%，有协议则降到17%，印度要赶在新关税落地前锁定较低税率。美方说印度“承诺”购买，印方只说“打算”购买，并附带供应和商业条件。",
+  "impact": "短期对大盘影响有限。澳股：印度是澳洲焦煤大买家，若真多买美国煤，对焦煤股（WHC、SMR等）是中期利空（推断）。美股：飞机、能源、AI芯片出口商偏利好。A股：纺织、鞋服、珠宝出口面临印度竞争（推断）。更大的看点是川习晚宴，墨尔本周三中午前后。",
+  "tags": [
+   "宏观",
+   "美股",
+   "澳股"
+  ],
+  "sources": [
+   {
+    "name": "Al Jazeera / Reuters",
+    "url": "https://www.aljazeera.com/economy/2026/12/14/us-and-india-announce-trade-deal-at-g20-summit"
+   },
+   {
+    "name": "NewsDrum",
+    "url": "https://www.newsdrum.in/business/india-us-interim-trade-deal-signed-in-miami-what-india-gets-what-it-protects-12909844"
+   }
+  ]
+ },
+ {
   "id": "20261215-china-nov-data-miss",
   "time": "2026-12-15 13:20",
   "title": "中国11月经济数据全面不及预期：工业+4.6%、社零+0.5%，前11月固定资产投资-8.9%、跌幅扩大",
