@@ -1,5 +1,93 @@
 [
  {
+  "id": "20261215-china-nov-data-miss",
+  "time": "2026-12-15 13:35",
+  "title": "中国11月经济数据全面不及预期：工业+4.6%、社零+0.5%，前11月固定资产投资-8.9%、跌幅扩大",
+  "what": "12月15日（今天）北京时间10点、墨尔本13点，国家统计局公布：11月规模以上工业增加值同比+4.6%（预期约+5.0%，10月+4.8%）；社会消费品零售总额+0.5%（路透调查预期+0.7%，10月+0.4%）；1–11月固定资产投资-8.9%（预期-8.3%，1–10月-8.1%）；1–11月房地产开发投资-22.1%（investingLive 快讯）。实物量也弱：钢材产量-2.8%、水泥-11.9%、汽车-12.7%（新能源车+12.2%）。",
+  "why": "投资和地产继续收缩、消费几乎不增长，靠出口撑着：11月工业出口交货值同比+18.6%，内需明显偏弱。",
+  "impact": "A股：地产链、建材、钢铁、消费偏空，但弱数据会抬高市场对降准降息的期待；证监会昨晚也重申“国家队”和汇金类平准基金稳市。今早数据公布前沪指低开0.47%、创业板低开0.64%，公布后的走势待核。澳股：对铁矿、铜矿股（BHP、RIO、FMG）和澳元偏空。",
+  "tags": [
+   "宏观",
+   "A股",
+   "澳股"
+  ],
+  "sources": [
+   {
+    "name": "中新网（工业增加值）",
+    "url": "https://www.chinanews.com.cn/cj/2026/12-15/10748778.shtml"
+   },
+   {
+    "name": "SCMP",
+    "url": "https://www.scmp.com/economy/economic-indicators/article/3378081/chinas-retail-sales-edge-05-november-economy-shows-continued-signs-strain"
+   },
+   {
+    "name": "IUX24（预期对比）",
+    "url": "https://www.iux24.com/news/china-factory-output-slows-in-november-while-retail-sales-rise-slightly-20261215/"
+   },
+   {
+    "name": "investingLive（地产投资）",
+    "url": "https://investinglive.com/news/economic-and-event-calendar-in-asia-15-december-2026-china-data-preview/"
+   },
+   {
+    "name": "证监会",
+    "url": "https://www.csrc.gov.cn/csrc/c100028/c7677230/content.shtml"
+   }
+  ]
+ },
+ {
+  "id": "20261215-aud-13-month-low",
+  "time": "2026-12-15 13:35",
+  "title": "澳元跌破65美分，创13个月新低（约0.645），单日跌约1.1%",
+  "what": "12月14日（周一）夜里澳元兑美元跌破0.65，最低到约0.6450，是2025年11月以来最低，单日约-1.1%，一个月跌超4%；美元指数升到约105.9。今早报价仍在0.645附近。",
+  "why": "美联储在加息，澳储行12月8日按兵不动（利率4.85%），市场猜它已加完、明年可能降息（5月前降息概率约60%），资金流向美元；工业金属价格走低也拖累澳元。",
+  "impact": "澳股：美元收入多的公司（矿业、CSL等）账面受益，但外资可能流出；进口商、零售成本上升，进口通胀压力变大。美元计价的资产折成澳元更值钱。看点：周四11:30澳洲11月就业（预期+2.5万，失业率4.9%），偏弱会继续压澳元。",
+  "tags": [
+   "汇率",
+   "央行",
+   "澳股"
+  ],
+  "sources": [
+   {
+    "name": "FXStreet",
+    "url": "https://www.fxstreet.com/news/australian-dollar-goes-through-065-to-a-13-month-low-202612142218"
+   },
+   {
+    "name": "ABC News",
+    "url": "https://www.abc.net.au/news/2026-12-15/asx-markets-business-live-news/107164290"
+   },
+   {
+    "name": "Trading Economics",
+    "url": "https://tradingeconomics.com/australia/currency"
+   }
+  ]
+ },
+ {
+  "id": "20261215-china-consumption-tax-reform",
+  "time": "2026-12-15 13:35",
+  "title": "中国消费税改革落地：明年1月1日起汽车、珠宝等改在零售环节征税，部分珠宝税率从10%降到5%",
+  "what": "12月14日财政部、海关总署、税务总局联合公告（2026年第31号），2027年1月1日起实施：小汽车、摩托车、游艇、其他贵重首饰和珠宝玉石的消费税，从生产（进口）环节后移到零售环节；烟花爆竹改为生产+批发双环节。小汽车税率不变；其他贵重首饰和珠宝玉石由10%降到5%，金银、铂金、钻石首饰维持5%；人工合成宝石不再征税。",
+  "why": "官方说原来征税过度集中在生产环节、税源分布不均，按三中全会要求分步改革。改革初期收入仍归中央，整体税负基本不变。",
+  "impact": "A股：珠宝、培育钻石概念受益（今早竞价培育钻石板块领涨，约+2.1%）；车企生产环节少垫税款，现金流可能改善，但经销商要在零售端缴税，资金和合规压力可能上升。对大盘影响有限，对澳股基本没有直接影响。",
+  "tags": [
+   "宏观",
+   "A股"
+  ],
+  "sources": [
+   {
+    "name": "京报网（公告全文）",
+    "url": "https://news.bjd.com.cn/2026/12/15/12067672.shtml"
+   },
+   {
+    "name": "新浪财经",
+    "url": "https://finance.sina.com.cn/wm/2026-12-14/doc-inkecckf2958868.shtml"
+   },
+   {
+    "name": "21经济网（今早开盘）",
+    "url": "https://www.21jingji.com/article/20261215/herald/cd0654e1474089317b6c60d8bb034f31.html"
+   }
+  ]
+ },
+ {
   "id": "20261215-us-close-correction-oracle",
   "time": "2026-12-15 09:20",
   "title": "美股周一收跌约1.2%，标普重回修正区（离高点-10.7%）；甲骨文财报超预期、盘后涨约3%–4%",
