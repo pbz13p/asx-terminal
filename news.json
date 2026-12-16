@@ -1,5 +1,68 @@
 [
  {
+  "id": "20261216-au-flash-pmi-42",
+  "time": "2026-12-16 13:20",
+  "title": "澳洲12月综合PMI初值暴跌到42.4，2020年5月以来最差",
+  "what": "今早公布的标普全球澳洲12月综合PMI初值42.4，11月是46.3，连续3个月低于50（50以下代表收缩）。服务业42.4（前值46.3），制造业45.7（前值49.1）。裁员速度是2020年9月以来最快。市场预期值没查到。",
+  "why": "新订单大幅减少，企业归因于消费者谨慎、物价高、利率高。澳储行今年已加息5次，现金利率4.85%；10月通胀仍有4.9%。",
+  "impact": "澳股：银行、零售等内需股承压。央行：经济变差但通胀还高，标普经济学家认为澳储行可能更久按兵不动，短期别指望降息救市。澳元约64.3美分，仍在13个月低位附近。明天（周四）公布澳洲11月就业，下次议息2月9日。",
+  "tags": [
+   "宏观",
+   "澳股",
+   "央行",
+   "汇率"
+  ],
+  "sources": [
+   {
+    "name": "investingLive（PMI、澳储行）",
+    "url": "https://investinglive.com/news/australian-business-activity-falls-at-fastest-pace-since-may-2020-as-flash-pmi-hits-42-4/"
+   },
+   {
+    "name": "Market Index（澳股盘中）",
+    "url": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+   },
+   {
+    "name": "AAP via Michael West（澳股中午）",
+    "url": "https://michaelwest.com.au/australian-shares-extend-decline-banks-tumble-aap"
+   }
+  ]
+ },
+ {
+  "id": "20261216-asx-midday-banks-westpac",
+  "time": "2026-12-16 13:20",
+  "title": "澳股中午跌1.4%、今年涨幅基本抹平；西太银行预警坏账上升，银行股跌2.5%",
+  "what": "截至今天中午，ASX 200跌123.8点（-1.4%）到8,714.5，连跌第4天，基本回到去年底收盘的8,714点。银行指数约-2.5%，8个交易日累计跌近10%；联邦银行（CBA）约-3.2%到159.47澳元，西太银行（WBC）约-3.0%到33.66澳元。Viva Energy（VEA）跌超16%。以上是盘中数，收盘待核。",
+  "why": "西太银行预计本财年坏账费用上升，因为房贷压力加大，并预计失业率升向5.5%。Viva称季度炼油业务将亏损，11月Geelong炼油毛利环比腰斩到10.9美元/桶。再加上昨晚美股大跌、今早PMI很差。",
+  "impact": "澳股：银行权重大，继续跌会拖住大盘，小盘股的风险偏好也会受压（推断）。A股：开盘相对抗跌，沪指-0.53%、创业板-0.86%；恒指开盘-1.44%、跌破22,000点。美股期货小跌约0.1%（墨尔本11:43）。",
+  "tags": [
+   "澳股",
+   "公司",
+   "A股"
+  ],
+  "sources": [
+   {
+    "name": "AAP via Michael West（澳股中午）",
+    "url": "https://michaelwest.com.au/australian-shares-extend-decline-banks-tumble-aap"
+   },
+   {
+    "name": "Market Index（澳股盘中）",
+    "url": "https://www.marketindex.com.au/news/asx-200-live-today-wednesday-16th-december"
+   },
+   {
+    "name": "Reuters via KFGO（银行、西太预警）",
+    "url": "https://kfgo.com/2026/12/15/australian-shares-slide-to-3-week-low-as-westpac-warning-rattles-banks/"
+   },
+   {
+    "name": "新浪（A股、港股开盘）",
+    "url": "https://k.sina.cn/article_7857201856_1d45362c001908xawr.html"
+   },
+   {
+    "name": "Yahoo/Investing.com（美股期货）",
+    "url": "https://finance.yahoo.com/markets/stocks/articles/u-stock-futures-fall-rate-014553537.html"
+   }
+  ]
+ },
+ {
   "id": "20261216-kospi-open-4883-nikkei",
   "time": "2026-12-16 11:22",
   "title": "韩股今早开盘跌2.53%、跌穿4,900点；日经跌幅扩大到约1.8%",
