@@ -1,5 +1,36 @@
 [
   {
+    "id": "20261216-nvidia-half-from-peak-huang",
+    "time": "2026-12-16 21:25",
+    "title": "英伟达市值较10月高点腰斩；《纽约时报》称黄仁勋在国会闭门作证时承认更多外籍关系，CEO去留再受质疑",
+    "what": "英伟达周二（12月15日）收跌3.6%到约119.2美元，较10月6日纪录收盘239.24美元跌约50%，市值约2.86万亿美元，是2025年5月以来最低，蒸发约2.9万亿。收盘后《纽约时报》报道，黄仁勋在国会闭门听证中承认还与其他外籍女性有过关系；盘后股价约-1%。但今天已反弹，Yahoo墨尔本20:36的页面显示约+1.8%，纳指期货约+1.2%。英伟达公司没有公开回应。",
+    "why": "市场担心两点：国家安全调查会不会让出口管制更严、黄仁勋能不能留任。他11月已离任过一次、11天后复职。黄仁勋发言人说，他此前关于2023年之后没有其他此类关系的证词“仍然准确”。分析师Dan Ives说，他留任的现实机会每天都在下降（个人看法）。",
+    "impact": "美股：英伟达权重大，今晚若反弹站不住会拖累纳指；估值已不到预期盈利的8倍，也有基金经理说“太便宜，不该卖”。A股：今天没受影响，创业板收+1.29%，中际旭创+6.4%；明天看英伟达今晚脸色（推断）。澳股：直接影响小，主要看整体风险情绪。接下来看今晚美国11月零售销售，以及美国商务部长周四（美东）就英伟达和出口管制作证。",
+    "tags": [
+      "公司",
+      "美股",
+      "A股"
+    ],
+    "sources": [
+      {
+        "name": "Bloomberg via The National",
+        "url": "https://www.thenationalnews.com/business/markets/2026/12/16/nvidia-sinks-50-from-peak-as-questions-on-jensen-huangs-future-spooks-investors/"
+      },
+      {
+        "name": "Euronews via Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-shares-down-50-peak-080636829.html"
+      },
+      {
+        "name": "Yahoo Finance（期货）",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-wednesday-december-16-dow-sp-500-nasdaq-093640971.html"
+      },
+      {
+        "name": "21财经（A股收盘）",
+        "url": "https://www.21jingji.com/article/20261216/herald/bdec934c63ab9b0e59c691891ea0ea0f.html"
+      }
+    ]
+  },
+  {
     "id": "20261216-trump-xi-more-chips-xinhua",
     "time": "2026-12-16 17:17",
     "title": "新华社：特朗普对习近平说“美国愿向中国出口更多芯片”；白宫还没证实，休战延期没提",
