@@ -54,6 +54,15 @@
    "grid": "descriptive: launch low of 5x/10x runs vs 3-year low (r3<=1.05 / <=1.20) and all-time low; thresholds fixed in docstring",
    "main": "share of take-offs launched at/near 3-year low; base rate P(5x/10x in 250d) at low vs not",
    "controls": "month-end snapshots not near the 3-year low"
+  },
+  {
+   "round": 110,
+   "file": "study110.py",
+   "registered": "2026-12-16",
+   "trials": 20,
+   "grid": "director on-market purchase x (4 distance-from-52w-high + 3 prior-month + 3 volatility buckets) x hold 21/5 sessions",
+   "main": "four distance buckets, 21 sessions, A$100k-5M/day traded; |t|>=3 both periods, same sign, n>=100, net>0",
+   "controls": "same entry date + same bucket + same liquidity tier stocks without a director purchase in the last 63 sessions"
   }
  ]
 }
