@@ -1,5 +1,60 @@
 [
   {
+    "id": "20261217-us-close-sox-6pct",
+    "time": "2026-12-17 09:18",
+    "title": "美股尾盘拉升收高：费城半导体指数涨约6%、纳指+1.48%；贝森特称H200及以下芯片可以卖给中国",
+    "what": "12月16日（周三）收盘：纳指+1.48%到23,448.50，标普+1.17%到6,974.08，道指+0.43%到47,916.42，费城半导体指数+5.99%到约9,370；英伟达+3.4%到123.28美元，美光+7.9%到801.79美元，AMD+9.3%。比今早7:25快讯时（三大指数基本持平）强很多。另外多家媒体报道，美国财长贝森特表示支持向中国出售H200及更低档的AI芯片，更高档的仍禁售（场合没查到，未见官方文字稿）。油价结算：布伦特86.18美元（+3.62%）、美油78.34美元（+2.97%）。2月期金结算3,638.80美元（-2.66%），美10年期收益率约4.90%。",
+    "why": "苹果与美光签约，约85亿美元，在美国弗吉尼亚生产存储芯片（预计2028年投产）；中方通报称特朗普愿向中国出口更多芯片；捷普（Jabil）上调业绩预期。注意：贝森特说的H200是现有政策，他11月20日就说过不变，不是新放行；英伟达也已停止向中国卖H200。油价涨因：美国原油库存意外下降210万桶，海湾油轮遇袭；英国海事机构UKMTO报告一艘油轮被不明抛射物击中、机舱起火，伊朗说的霍尔木兹4艘起火仍未证实。",
+    "impact": "澳股：期货指向大致平开，科技、能源股偏利好，金矿股承压（推断）；昨天ASX 200收8,721.8（-1.32%）。A股：利好算力、半导体情绪，但H200口径没有放宽，别当成新利好（推断）；中国金龙指数反而收跌0.55%。美股：期货市场押注美联储1月加息的概率约83%，收益率上升仍是压力。接下来看：今早11:30澳洲11月就业、今晚欧央行（预期加息）、美国周四盘后美光财报。",
+    "tags": [
+      "美股",
+      "公司",
+      "中美",
+      "油价",
+      "黄金",
+      "澳股",
+      "A股"
+    ],
+    "sources": [
+      {
+        "name": "The Company Chronicle（美股收盘、费半、个股）",
+        "url": "https://thecompanychronicle.com/story/stocks-close-chips-jump-6-percent-10-year-4-90-december-16-2026"
+      },
+      {
+        "name": "FX168（收盘、AMD）",
+        "url": "https://www.fx168news.com/article/1127032"
+      },
+      {
+        "name": "FX168快讯（中国金龙指数）",
+        "url": "https://www.fx168news.com/express/fastnews/1487581"
+      },
+      {
+        "name": "Invezz（1月加息概率）",
+        "url": "https://invezz.com/news/2026/12/16/nasdaq-closes-1-4-higher-as-chipmakers-rally-micron-jumps-on-apple-deal/"
+      },
+      {
+        "name": "Investrade（期金结算、贝森特、日程）",
+        "url": "https://investrade.com/market-review-december-16-2026/"
+      },
+      {
+        "name": "EconoTimes（贝森特H200）",
+        "url": "https://econotimes.com/Bessent-Defends-H200-China-Sales-As-U-S-Blocks-More-Advanced-Chips-1787435"
+      },
+      {
+        "name": "Reuters via AOL（油价结算、UKMTO）",
+        "url": "https://www.aol.com/articles/oil-prices-edge-higher-us-015956000.html"
+      },
+      {
+        "name": "Kalkine（澳股期货）",
+        "url": "https://kalkinemedia.com/au/news/morning-wrap/asx-morning-wrap-17-dec-2026-asx-200-futures-flat-as-chipmakers-lift-sp-500-woolies-outage-drags-on"
+      },
+      {
+        "name": "Market Index（昨日ASX收盘）",
+        "url": "https://www.marketindex.com.au/news/evening-wrap-asx-200-slumps-as-bank-shares-tumble-westpac-dives-5-on-ballooning"
+      }
+    ]
+  },
+  {
     "id": "20261217-overnight",
     "time": "2026-12-17 07:25",
     "title": "隔夜市场（周四版）：美股反弹乏力，午盘三大指数基本持平；油价涨超3%，金价跌约2.4%，澳元跌到18个月低点",
