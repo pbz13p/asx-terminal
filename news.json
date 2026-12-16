@@ -1,5 +1,72 @@
 [
  {
+  "id": "20261216-kospi-open-4883-nikkei",
+  "time": "2026-12-16 11:22",
+  "title": "韩股今早开盘跌2.53%、跌穿4,900点；日经跌幅扩大到约1.8%",
+  "what": "12月16日（周三）墨尔本11:00，韩国Kospi开盘4,883.31点，-126.73点（-2.53%），低于昨天盘中低点4,899.99；昨天收5,010.04点（-2.36%）。三星-2.68%到167,100韩元，SK海力士-4.50%到1,103,000韩元，市值前15大股票开盘全跌。日经225开盘57,486.67点，-711.54点（约-1.2%），到11:05跌幅扩大到1,061点（约-1.8%，按昨收折算）。以上是开盘数，收盘待核。",
+  "why": "昨晚美股三大指数齐跌、英伟达-3.6%，市场担心AI投资前景；美国11月核心PPI环比+0.4%，是预期的两倍；外资昨天净卖韩股约2.8万亿韩元，连卖8天；日本央行本周议息，买盘观望。",
+  "impact": "A股：墨尔本12:30开盘，芯片、算力链情绪承压（推断）。澳股：ABC报“大幅低开”，具体点数没查到。美股：期货数没查到。",
+  "tags": [
+   "宏观",
+   "A股",
+   "澳股",
+   "美股"
+  ],
+  "sources": [
+   {
+    "name": "国际新闻（韩国）",
+    "url": "https://www.gukjenews.com/news/articleView.html?idxno=3783360"
+   },
+   {
+    "name": "OBC（韩国，外资卖出）",
+    "url": "https://www.theonetv.kr/news/articleView.html?idxno=257674"
+   },
+   {
+    "name": "ZAi FX/Fisco（日经开盘）",
+    "url": "https://zai.diamond.jp/articles/-/500844"
+   },
+   {
+    "name": "财经新闻/Fisco（日经跌幅扩大）",
+    "url": "https://www.zaikei.co.jp/article/20261216/882546.html"
+   },
+   {
+    "name": "ABC（澳股）",
+    "url": "https://www.abc.net.au/news/2026-12-16/asx-markets-business-live/107504176"
+   }
+  ]
+ },
+ {
+  "id": "20261216-trump-xi-dinner-no-announcement",
+  "time": "2026-12-16 11:22",
+  "title": "川习迈阿密晚宴已举行，目前没有宣布延长贸易休战",
+  "what": "美东12月15日晚（原定17:30，墨尔本16日早9:30），习近平与特朗普在迈阿密会晤并共进晚宴。新华社只发一句话确认会晤，没提成果；星岛引美联社称，双方没有就主要问题达成正式协议。贸易休战2027年1月10日到期。截至墨尔本11:22没查到完整会谈通报。",
+  "why": "白宫事先说晚宴是社交性质、不预期有宣布。美国贸易代表格里尔对路透说，美中贸易关系在正确轨道上，他倾向较短的延长，没说具体多久。",
+  "impact": "A股出口链、稀土、芯片和澳洲矿业暂时等不到利好（推断）。特朗普12月10日说过会延长，目前不能算谈崩，有正式说法再推。",
+  "tags": [
+   "中美",
+   "A股",
+   "澳股"
+  ],
+  "sources": [
+   {
+    "name": "中新网/新华社",
+    "url": "https://www.chinanews.com.cn/gn/2026/12-16/10749424.shtml"
+   },
+   {
+    "name": "星岛日报/美联社",
+    "url": "https://singtaousa.com/2026/12/15/news/world/trump-gives-xi-the-vip-treatment-at-g20-but-little-substance-followed-their-meetings"
+   },
+   {
+    "name": "民视/路透（格里尔）",
+    "url": "https://ftvnews.com.tw/news/detail/2026C16W0058"
+   },
+   {
+    "name": "GSM Global News（白宫预期）",
+    "url": "https://gsmglobalnews.com/article/d20261215-trumpwatch-pressconf1.html"
+   }
+  ]
+ },
+ {
   "id": "20261216-us-close-dow-negative-2026",
   "time": "2026-12-16 09:20",
   "title": "美股收盘跌幅扩大：道指-1.62%（-786点），抹掉2026年全部涨幅；英伟达-3.6%，收盘创一年多新低",
