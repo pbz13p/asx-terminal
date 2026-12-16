@@ -1,5 +1,70 @@
 [
   {
+    "id": "20261217-overnight",
+    "time": "2026-12-17 07:25",
+    "title": "隔夜市场（周四版）：美股反弹乏力，午盘三大指数基本持平；油价涨超3%，金价跌约2.4%，澳元跌到18个月低点",
+    "what": "12月16日（周三）美股，截至墨尔本今早4:53左右（盘中数，8:00收盘，收盘待核）：道指约47,712（持平）、标普6,905.70（+0.18%）、纳指23,122.42（+0.07%，开盘时曾涨约1%）。英伟达开盘涨约3%，午盘转为约-0.2%；美光涨超5%。布伦特86.23美元（+3.7%）、美油78.46美元（+3.1%）（墨尔本4:55，非结算价）。现货金约3,618美元（-2.4%）。澳元约0.638（-0.8%），2025年6月以来最低；美元指数约106.5，21个月高点。",
+    "why": "芯片股反弹，苹果向美光下了85亿美元订单，但加息担忧压住涨幅：美国11月零售销售整体环比持平、符合预期，控制组（剔除波动大的项目）+0.7%，高于预期的+0.4%。期货市场押注美联储1月再加息的概率约83%，10年期美债收益率约4.87%。",
+    "impact": "澳股：没查到今早期货数。能源股有支撑，金矿股承压，大盘方向看美股收盘和就业数据（推断）。昨天ASX 200收跌1.32%。今早11:30公布澳洲11月就业，预期新增约2.5万人、失业率4.9%；数据若弱，澳元可能再跌（推断）。A股：美股芯片反弹不稳，情绪中性（推断）。",
+    "tags": [
+      "隔夜市场"
+    ],
+    "sources": [
+      {
+        "name": "Reuters via GV Wire（美股、金价、加息概率）",
+        "url": "https://gvwire.com/2026/12/16/us-stocks-inch-higher-with-tech-longer-dated-us-treasury-yields-up"
+      },
+      {
+        "name": "Reuters via Korea Times（油价）",
+        "url": "https://www.koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks"
+      },
+      {
+        "name": "FXStreet（澳元）",
+        "url": "https://www.fxstreet.com/news/australian-dollar-slides-to-18-month-low-ahead-of-employment-data-202612161555"
+      },
+      {
+        "name": "FXBrokerTrust（零售销售）",
+        "url": "https://www.fxbrokertrust.com/insights/us-retail-sales-flat-in-november-fed-hike-bets-hold"
+      },
+      {
+        "name": "HDFC SKY（美股开盘）",
+        "url": "https://hdfcsky.com/news/nasdaq-jumps-1-04percent-as-nvidia-rebounds-3-16percent-but-dow-slips-98-85-points-on-mixed-retail-sales-data"
+      },
+      {
+        "name": "investingLive（澳洲就业预期）",
+        "url": "https://investinglive.com/news/australia-jobs-preview-employment-seen-rebounding-unemployment-tipped-at-4-9/"
+      }
+    ]
+  },
+  {
+    "id": "20261217-hormuz-four-tankers-oil-3pct",
+    "time": "2026-12-17 07:25",
+    "title": "油价涨超3%：美国库存意外下降、海湾油轮接连遇袭；伊朗称4艘油轮在霍尔木兹起火（未证实）",
+    "what": "布伦特涨3.06美元到86.23美元（+3.7%），美油涨2.38美元到78.46美元（+3.1%）（墨尔本今早4:55，盘中数，结算价待核）。伊朗革命卫队海军称，4艘油轮在霍尔木兹海峡起火：两艘在海峡东段船对船转运时爆炸，两艘在西段触雷；并宣布海峡进入“新的管理阶段”。路透说无法独立核实，船名、伤亡没公布。另外，伊拉克石油部确认，周二有油轮在巴士拉附近遭无人机袭击，袭击者不明。",
+    "why": "美国上周原油库存减少210万桶，市场原本预期增加86万桶；再加上海湾油轮遇袭。油价周二刚跌到四个月低点，容易反弹（推断）。美军中央司令部周日说主要航道已扫清水雷。",
+    "impact": "澳股：WDS、STO等能源股偏利好，航空股偏利空（推断）。A股：油气、油运偏利好（推断）。美股：油价再涨会加重通胀和加息担忧（推断）。涨幅有上限：需求偏弱，国际能源署预计明年仍每天过剩250万桶。此前伊朗多次说油轮触雷，都没得到独立证实。接下来看英国海事机构、美军是否证实这4艘。",
+    "tags": [
+      "油价",
+      "宏观",
+      "澳股",
+      "A股"
+    ],
+    "sources": [
+      {
+        "name": "Reuters via Korea Times（油价、库存）",
+        "url": "https://www.koreatimes.co.kr/world/20261217/oil-climbs-over-3-on-surprise-us-crude-draw-middle-east-tanker-attacks"
+      },
+      {
+        "name": "Reuters via Yahoo News UK（伊朗说法）",
+        "url": "https://uk.news.yahoo.com/iran-says-oil-tankers-fire-182239338.html"
+      },
+      {
+        "name": "Reuters via Business Recorder（巴士拉）",
+        "url": "https://www.brecorder.com/news/40453873/oil-prices-rise-almost-3-on-middle-east-tanker-attacks"
+      }
+    ]
+  },
+  {
     "id": "20261216-nvidia-half-from-peak-huang",
     "time": "2026-12-16 21:25",
     "title": "英伟达市值较10月高点腰斩；《纽约时报》称黄仁勋在国会闭门作证时承认更多外籍关系，CEO去留再受质疑",
