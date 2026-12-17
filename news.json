@@ -1,5 +1,106 @@
 [
   {
+    "id": "20261218-overnight",
+    "time": "2026-12-18 07:25",
+    "title": "隔夜市场（周五版）：美股大涨，纳指盘中+4.2%；布油涨4%到89.66美元，澳股期货指向高开约0.7%",
+    "what": "12月17日（周四）美股，截至墨尔本今早7:06（盘中数，8:00收盘，收盘待核）：道指48,945（+2.15%）、标普7,194（+3.15%）、纳指24,424（+4.16%）。布伦特结算89.66美元（+4.04%），美油81.51美元（+4.05%）。期金约3,730美元（+2.5%）。澳元约0.6439（+0.8%，墨尔本00:10的数，最新待核）。美10年期收益率约4.97%，美元指数约106.2（-0.4%）。",
+    "why": "美国商务部长卢特尼克听证会没给英伟达添新麻烦，芯片股领涨；周初请失业金18.1万，低于预期的19.5万。油价因海湾油轮遇袭。欧央行加息25个基点，存款利率到2.75%，今年第三次。",
+    "impact": "澳股：期货指向高开约0.7%（墨尔本6:07报道），科技、能源、金矿股偏利好（推断）。A股：半导体、算力情绪偏利好（推断）。风险：10年期收益率接近5%。接下来看：今早8点后美光财报；今天约14:00日本央行决议，市场预期加息到1.50%，一个期货模型给的概率约67%。",
+    "tags": [
+      "隔夜市场"
+    ],
+    "sources": [
+      {
+        "name": "Yahoo Finance（美股盘中、黄金、收益率）",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+      },
+      {
+        "name": "Reuters via Investing.com（油价结算）",
+        "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414"
+      },
+      {
+        "name": "TheStreet Pro（美元、欧央行、初请）",
+        "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+      },
+      {
+        "name": "The Bottom Line（澳股期货）",
+        "url": "https://www.thebottomline.co.nz/nvidia-surges-as-lutnick-defends-chip-export-curbs-wall-street-rallies/"
+      },
+      {
+        "name": "钜亨网（澳元）",
+        "url": "https://news.cnyes.com/news/id/6697230"
+      },
+      {
+        "name": "欧洲央行（决议）",
+        "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html"
+      },
+      {
+        "name": "WatchTower（日央行概率）",
+        "url": "https://watchtowerterminal.com/boj-preview-december-2026/"
+      }
+    ]
+  },
+  {
+    "id": "20261218-nvidia-12pct-lutnick",
+    "time": "2026-12-18 07:25",
+    "title": "英伟达盘中暴涨约12%，费城半导体两天涨约12%：卢特尼克听证会说黄仁勋没有危害国家安全",
+    "what": "12月17日（周四）美国参议院银行委员会听证。截至墨尔本今早7:05，英伟达138.37美元（+12.2%），美光+5.3%；费城半导体指数早盘涨5.9%，加上周三约+6%，两天约+12%。以上都是盘中数，收盘待核。卢特尼克说，英伟达芯片“不太可能”由公司直接流到中国；但他承认走私确实存在，Megaspeed的芯片有一部分流到了中国，并预计该公司前高管Alice Huang很快会被起诉。",
+    "why": "市场原来担心听证会让黄仁勋处境更糟，结果压力减轻；英伟达此前较10月高点跌了约48%，反弹空间大。另有彭博报道称Anthropic正洽谈融资约170亿美元买英伟达芯片，美光宣布在纽约投资250亿美元。",
+    "impact": "美股：芯片股情绪修复，今早8点后美光财报是下一关。澳股：科技、数据中心股偏利好（推断）。A股：算力、半导体情绪偏利好，但听证会没有放宽对华芯片的新政策；路透标题称，他认为H200是被中国边境拦下的（推断：别当成放行）。风险：明年1月新一届国会可能推更严的出口管制法。",
+    "tags": [
+      "美股",
+      "公司",
+      "中美",
+      "A股"
+    ],
+    "sources": [
+      {
+        "name": "Yahoo Finance（股价）",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-17-dow-sp-500-nasdaq-lutnick-hearing-micron-earnings-on-deck-091548221.html"
+      },
+      {
+        "name": "Finwire 转 NBC（证词、涨因）",
+        "url": "https://finwire.io/news/world-news/tech-stocks-gain-15-trillion-in-value-after-lutnick-says-unlikely-nvidia-chips-went-directly-to-chin"
+      },
+      {
+        "name": "Nacionale（证词原话）",
+        "url": "https://www.nacionale.com/en/articles/why-is-the-stock-market-up-today-december-17-nvidia-lutnick-hearing-chip-rally"
+      },
+      {
+        "name": "Reuters via MarketScreener（H200，只看到标题）",
+        "url": "https://www.marketscreener.com/news/nvidia-shares-jump-as-lutnick-defends-china-chip-controls-ce7850ddda8bf023"
+      },
+      {
+        "name": "TheStreet Pro（费半）",
+        "url": "https://pro.thestreet.com/stock-market-today/2026-12-17"
+      }
+    ]
+  },
+  {
+    "id": "20261218-brent-8966-eight-tankers",
+    "time": "2026-12-18 07:25",
+    "title": "布伦特结算涨4%到89.66美元：路透称24小时内至少8艘油轮遇袭，开战以来单日最多",
+    "what": "12月17日（周四）布伦特结算89.66美元（+3.48美元，+4.04%），美油81.51美元（+4.05%）；布伦特前一天已涨3.6%。路透引述海事安全消息人士：伊朗24小时内袭击至少8艘油轮，其中6艘载原油，是2月开战以来单日最多。伊朗革命卫队称霍尔木兹有4艘油轮起火，路透无法独立核实。",
+    "why": "袭击范围扩大，供应担忧升温，引发空头回补，运费也可能维持高位。",
+    "impact": "澳股：能源股（WDS、STO）偏利好，航空、运输成本承压。A股：油气、油运偏利好，航空、化工承压。美股：油价推高通胀和加息压力，10年期收益率已到约4.97%。海湾出口仍有战前的约80%–90%，没有断供；袭击若停，涨幅可能回吐。（板块影响是推断）",
+    "tags": [
+      "油价",
+      "宏观",
+      "澳股",
+      "A股"
+    ],
+    "sources": [
+      {
+        "name": "Reuters via Investing.com（结算价、遇袭数）",
+        "url": "https://www.investing.com/news/commodities-news/oil-prices-rise-as-middle-east-tanker-attacks-revive-supply-concerns-5091414"
+      },
+      {
+        "name": "Reuters via Business Recorder（出口水平）",
+        "url": "https://www.brecorder.com/news/40454053/oil-prices-up-more-than-3-as-middle-east-tanker-attacks-fan-supply-concerns"
+      }
+    ]
+  },
+  {
     "id": "20261217-boe-surprise-hold",
     "time": "2026-12-17 23:20",
     "title": "英国央行意外不加息：5比4维持4%，市场原来押加息的概率约七八成",
