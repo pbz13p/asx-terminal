@@ -1,5 +1,73 @@
 [
   {
+    "id": "20261217-au-jobs-nov",
+    "time": "2026-12-17 13:16",
+    "title": "澳洲11月就业表面好、里子弱：失业率降到4.8%，但全职岗位少了4.18万",
+    "what": "澳洲统计局今早11:30公布：11月新增就业1.79万人，低于预期的约2.5万（10月是减少4.39万）；全职-4.18万、兼职+5.97万。失业率4.8%，低于预期和前值的4.9%。参与率66.5%不变，就业不足率升到6.3%，总工时-0.2%。澳元从约0.6392小涨到约0.6405美元，仍在17个月低点附近。",
+    "why": "新增岗位全部来自兼职，全职和工时都在减少，所以失业率下降不代表就业市场变强。",
+    "impact": "澳股：数据没有改变降息预期，期货市场押注澳储行5月前降息25个基点的概率约64%、6月完全计入（现利率4.85%）；也有不同看法，凯投宏观认为要到明年四季度才降。澳元仍弱，利好美元收入的出口商，不利进口商（推断）。接下来看12月22日澳储行会议纪要。",
+    "tags": [
+      "宏观",
+      "央行",
+      "汇率",
+      "澳股"
+    ],
+    "sources": [
+      {
+        "name": "Reuters via Investing.com",
+        "url": "https://au.investing.com/news/economy-news/australia-unemployment-dips-in-november-market-still-seeks-rate-cuts-4839573"
+      },
+      {
+        "name": "ABC",
+        "url": "https://www.abc.net.au/news/2026-12-17/unemployment-rate-australia-november-2026/107510572"
+      },
+      {
+        "name": "investingLive（澳元、预期）",
+        "url": "https://investinglive.com/news/australian-unemployment-falls-to-4-8-but-42-000-full-time-jobs-disappear/"
+      }
+    ]
+  },
+  {
+    "id": "20261217-asia-chip-rebound",
+    "time": "2026-12-17 13:16",
+    "title": "亚洲芯片股跟涨：韩股早盘涨约2%，外资仍在卖；A股小幅高开，沪深交易所表态加强逆周期调节",
+    "what": "韩国Kospi开盘+3.03%到5,192.30，随后涨幅收窄，墨尔本时间11:53报5,148.94（+2.17%）；SK海力士+4.25%、三星+2.3%，外资净卖出1,709亿韩元。日经225早盘涨约1.3%到58,762（具体时刻没标）。A股开盘：沪指+0.15%、深成指+0.44%、创业板指+0.67%，半导体、光刻机领涨；午盘数据还没查到。另外，沪深交易所近日开会，提出“加强IPO、再融资、融资融券等逆周期调节”，推动中长期资金入市（上交所12月16日下午发布）。",
+    "why": "隔夜费城半导体指数涨约6%，苹果与美光签约约85亿美元，加上市场期待美国放宽对华芯片出口。交易所表态是落实中央经济工作会议等要求。",
+    "impact": "A股：半导体、算力情绪偏好；交易所表态偏稳市场，但没有公布具体措施（没说暂停IPO，也没给额度）。韩股高开后回落、外资继续卖，反弹还不牢（推断）。澳股：今天科技、能源股早盘偏强，锂矿、金矿偏弱。接下来看美国周四盘后的美光财报，它会决定芯片股反弹能不能延续（推断）。",
+    "tags": [
+      "A股",
+      "公司",
+      "中美",
+      "宏观"
+    ],
+    "sources": [
+      {
+        "name": "亚洲经济（韩股9:53）",
+        "url": "https://view.asiae.co.kr/article/2026121710021585949"
+      },
+      {
+        "name": "首尔经济（韩股开盘）",
+        "url": "https://en.sedaily.com/market/2026/12/17/kospi-opens-3-percent-higher-as-chip-stocks-rally-nears-5200"
+      },
+      {
+        "name": "TradingKey（日经）",
+        "url": "https://www.tradingkey.com/analysis/stocks/more/262351913-japan-south-korea-stocks-kospi-nikkei-softbank-sk-hynix-samsung-kioxia-tradingkey"
+      },
+      {
+        "name": "21经济网（A股开盘）",
+        "url": "https://www.21jingji.com/article/20261217/herald/102b268c2f2ae7ef9625b4d77a924117.html"
+      },
+      {
+        "name": "上海证券报 via 新浪（交易所表态）",
+        "url": "https://finance.sina.com.cn/stock/bxjj/2026-12-17/doc-inkekszw6582887.shtml"
+      },
+      {
+        "name": "Market Index（澳股早盘）",
+        "url": "https://www.marketindex.com.au/news/asx-200-live-today-thursday-17th-december"
+      }
+    ]
+  },
+  {
     "id": "20261217-us-close-sox-6pct",
     "time": "2026-12-17 09:18",
     "title": "美股尾盘拉升收高：费城半导体指数涨约6%、纳指+1.48%；贝森特称H200及以下芯片可以卖给中国",
