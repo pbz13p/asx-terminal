@@ -1,5 +1,78 @@
 [
   {
+    "id": "20261217-trump-reuters-non-elite-chips",
+    "time": "2026-12-17 17:17",
+    "title": "特朗普亲口确认：非顶级芯片“很愿意”卖给中国；但政策还没改，贸易休战延期仍没说法",
+    "what": "特朗普12月16日接受路透采访时说：“非顶级芯片，我们很愿意这样做（卖给中国）。”这是对昨天新华社通报的更新：之前只有中方说法，现在他本人确认了，但范围缩小到非顶级芯片。没有公布型号、许可条件和时间表，也没有新规则。他说和习近平谈了贸易，没给细节；休战2027年1月10日到期，能否延长仍不清楚。",
+    "why": "路透报道称，芯片和伊朗是川习三小时晚宴的主要话题。阻力也在：美国政府上月刚说要进一步限制中国获得先进AI芯片；哥伦比亚广播公司（CBS）称，美国内部文件警告约12亿美元AI芯片和设备经台湾走私到中国。商务部长卢特尼克预计今天（美国周四）在参议院被追问此事。",
+    "impact": "美股：利好英伟达、AMD情绪，但没有新规则前，收入不会马上增加（推断）。A股：对买英伟达芯片的算力链偏利好，对国产替代芯片偏利空（推断）；今天反应平淡，半日沪指-0.12%、创业板指+0.20%、科创50-0.44%，全天收盘待核。接下来看：卢特尼克听证、1月10日休战到期。",
+    "tags": [
+      "中美",
+      "美股",
+      "A股",
+      "公司"
+    ],
+    "sources": [
+      {
+        "name": "Reuters via TBS",
+        "url": "https://www.tbsnews.net/worldbiz/usa/trump-tells-reuters-he-open-ai-safeguards-if-china-agrees-trade-truce-uncertain-1635541"
+      },
+      {
+        "name": "Reuters via WTBX",
+        "url": "https://wtbx.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails/"
+      },
+      {
+        "name": "俄罗斯卫星通讯社（引CBS，走私）",
+        "url": "https://sputniknews.cn/20261217/1074698101.html"
+      },
+      {
+        "name": "21财经（A股午盘）",
+        "url": "https://m.21jingji.com/article/20261217/herald/018f9e2c973caf590ba9e801213e4766.html"
+      }
+    ]
+  },
+  {
+    "id": "20261217-taiex-close-tsmc-texas",
+    "time": "2026-12-17 17:17",
+    "title": "台股收涨3.8%、重回3.8万点；台积电确认投资226亿美元在得州建2纳米厂",
+    "what": "台股加权指数收38,267.23点，+1,400.71点（+3.80%）；台积电收2,090元新台币（+3.47%），日月光投控+8.54%。台积电周四确认在美国得州布拉索斯县建2纳米厂，投资226亿美元，投产时间没公布。日经225午后约59,600（+2.7%，墨尔本15:31前后，非收盘），铠侠涨超10%、软银约+9%。韩股涨幅收窄到约+1.7%，外资连续第10个交易日卖出（盘中数，收盘待核）。",
+    "why": "隔夜费城半导体指数+5.99%，苹果给美光约85亿美元订单，加上特朗普对华芯片表态，缓解了市场对AI投资的担心。台积电说建厂是为了满足客户的强劲需求。",
+    "impact": "美股：利好芯片和设备股情绪，真正的考验是今晚美股收盘后的美光财报（墨尔本明早）。A股：没跟上，半日基本持平。澳股：全天几乎没动，Investing.com标题称ASX 200收涨0.03%（正文没打开，待核）。风险：期货市场仍预期美联储下月加息；油价亚洲时段又涨约2%，布伦特约88美元（墨尔本14:39）。",
+    "tags": [
+      "公司",
+      "美股",
+      "A股",
+      "澳股",
+      "油价"
+    ],
+    "sources": [
+      {
+        "name": "中央社（台股收盘）",
+        "url": "https://www.cna.com.tw/news/afe/202612170138.aspx"
+      },
+      {
+        "name": "经济日报/联合新闻网（原因）",
+        "url": "https://udn.com/news/story/7252/9946081"
+      },
+      {
+        "name": "Reuters via KELO（台积电得州）",
+        "url": "https://kelo.com/2026/12/16/tsmc-confirms-new-22-6-billion-factory-in-texas/"
+      },
+      {
+        "name": "investingLive（日韩股市）",
+        "url": "https://investinglive.com/news/investinglive-asia-pacific-market-news-chip-shares-rebound/"
+      },
+      {
+        "name": "Reuters via Business Recorder（油价）",
+        "url": "https://www.brecorder.com/news/40454053/oil-prices-extend-gains-as-middle-east-tanker-attacks-fan-supply-concerns"
+      },
+      {
+        "name": "Investing.com（澳股标题）",
+        "url": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-003-5091658"
+      }
+    ]
+  },
+  {
     "id": "20261217-au-jobs-nov",
     "time": "2026-12-17 13:16",
     "title": "澳洲11月就业表面好、里子弱：失业率降到4.8%，但全职岗位少了4.18万",
