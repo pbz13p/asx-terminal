@@ -1,5 +1,80 @@
 [
   {
+    "id": "20261217-mofcom-truce-extension",
+    "time": "2026-12-17 19:20",
+    "title": "中国商务部：中美贸易休战将“进一步延期”；没给新的到期日，美方还没确认",
+    "what": "商务部发言人黄玲今天在例行发布会上（新华社墨尔本18:18发布）被问到关税休战是否已延长，回答说双方将“落实吉隆坡经贸磋商联合安排进一步延期，为中美双方企业提供稳定预期和良好环境”。这是川习迈阿密会面后中方首次公开说会延期。没有公布延多久，也没有文件；现行休战2027年1月10日到期。目前没查到美方确认。",
+    "why": "商务部说，这是以两国元首的重要共识为引领。美国贸易代表格里尔12月15日说，照目前势头“没有理由不能延长”，但他倾向每次延得短一些。",
+    "impact": "A股：消息在收盘后才出（今天沪指-0.17%到3,616.04，创业板+0.31%到2,366.47，成交约1.35万亿元），反应要看明天；如果美方确认，对出口链、消费电子情绪偏利好。澳股：降低关税重新升级的风险，对铁矿、铜等资源股情绪偏正面。美股：对中国业务多的芯片、消费股偏正面。风险：中方没提芯片和稀土，延期时长未定，美方正式文件出来前不算落地。",
+    "tags": [
+      "中美",
+      "宏观",
+      "A股",
+      "澳股",
+      "美股"
+    ],
+    "sources": [
+      {
+        "name": "新华社 via 中新网",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-17/10750340.shtml"
+      },
+      {
+        "name": "南华早报",
+        "url": "https://www.scmp.com/economy/global-economy/article/3378449/beijing-confirms-further-extension-us-china-trade-truce"
+      },
+      {
+        "name": "Newsquawk（到期日）",
+        "url": "https://newsquawk.com/headlines/chinas-mofcom-says-china-and-the-us-will-implement-a-further-trade-truce"
+      },
+      {
+        "name": "roic.ai（格里尔12月15日讲话）",
+        "url": "https://www.roic.ai/news/us-china-on-right-trajectory-to-extend-trade-truce-ustr-greer-says-12-15-2026"
+      },
+      {
+        "name": "21财经（A股收盘）",
+        "url": "https://www.21jingji.com/article/20261217/herald/5e6a34124e256dce1e5cbe750e0c48d0.html"
+      }
+    ]
+  },
+  {
+    "id": "20261217-woolworths-online-2027",
+    "time": "2026-12-17 19:20",
+    "title": "伍尔沃斯（WOW）网购要到2027年才恢复，6天已损失约1.8亿澳元销售，今天再跌3.9%",
+    "what": "伍尔沃斯周三（12月16日）收盘后公告：网购要到新年才分阶段恢复，原因是网络攻击（12月8日起停摆）。12月8日至13日损失销售约1.8亿澳元。股价周三收37.20澳元，今天再跌约3.9%。ASX 200今天几乎收平，+2.6点到8,724.4，盘中一度涨0.7%。",
+    "why": "公司说确认安全后才会恢复；攻击者身份还没查明。CEO对媒体说恢复网购要几周，但对员工说全面恢复运营要很多个月。",
+    "impact": "澳股：必需消费板块今天最弱；停摆跨过圣诞旺季，公司盈利预测可能继续下调（瑞银周一已把2027财年盈利预测下调12.2%）。竞争对手可能受益，Metcash今天下午约+4%。对美股、A股、油价基本没影响。",
+    "tags": [
+      "公司",
+      "澳股"
+    ],
+    "sources": [
+      {
+        "name": "新华社英文",
+        "url": "https://english.news.cn/20261217/1e9e9a30953947bb84c77aab1f48c5b9/c.html"
+      },
+      {
+        "name": "ABC（员工会）",
+        "url": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074"
+      },
+      {
+        "name": "Reuters via Business Recorder（澳股收盘）",
+        "url": "https://www.brecorder.com/news/40454076/australian-shares-surrender-early-gains-as-jobs-data-clouds-rate-cut-outlook"
+      },
+      {
+        "name": "ACS Information Age",
+        "url": "https://ia.acs.org.au/article/2026/woolies-offline-until-2027-as-hack-fallout-continues.html"
+      },
+      {
+        "name": "Kalkine（板块和个股）",
+        "url": "https://kalkinemedia.com/au/news/evening-wrap/evening-wrap-17-dec-asx-200-flat-as-woolworths-asxwow-rattled-by-cyber-woes"
+      },
+      {
+        "name": "Newsy Today（瑞银下调）",
+        "url": "https://www.newsy-today.com/asx-200-rises-on-tech-rebound-woolworths-slumps-on-outage/"
+      }
+    ]
+  },
+  {
     "id": "20261217-trump-reuters-non-elite-chips",
     "time": "2026-12-17 17:17",
     "title": "特朗普亲口确认：非顶级芯片“很愿意”卖给中国；但政策还没改，贸易休战延期仍没说法",
