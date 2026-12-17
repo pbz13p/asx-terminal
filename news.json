@@ -1,5 +1,67 @@
 [
   {
+    "id": "20261218-micron-q1-fy27-guide",
+    "time": "2026-12-18 09:20",
+    "title": "美光业绩创纪录、指引也超平均预期，但盘后仍跌约4%–5%：涨太多，指引没到最乐观预期",
+    "what": "墨尔本今早8点后，美光公布截至12月3日的财季：营收636.1亿美元（同比+366%，预期约621.6亿），调整后每股收益39.93美元（预期约38.4美元），调整后毛利率87%。下季营收指引680亿美元上下15亿，高于分析师平均预期约673亿–676亿美元。股价盘后跌4.3%（墨尔本8:15）到4.9%（8:17前后），之后的价格待核；周四正常时段它刚涨约7.2%。",
+    "why": "公布前一周股价已涨近18%，好消息基本提前反映；部分分析师原来期待下季营收超过700亿美元。公司还说，出口管制许可、数据中心规定和融资、消费市场偏弱已影响需求展望，但供应会紧到2028年，2027年的高带宽内存（HBM）已全部卖完。",
+    "impact": "美股：今晚芯片股可能有获利回吐。澳股：影响有限，科技股开盘情绪可能打点折扣。A股和韩股：需求和价格数据利好存储链，但盘后下跌会压短线情绪；看今早SK海力士、三星怎么反应。油价：没有直接影响。（以上是推断）",
+    "tags": [
+      "美股",
+      "公司",
+      "A股"
+    ],
+    "sources": [
+      {
+        "name": "美光财报原文（StockTitan）",
+        "url": "https://www.stocktitan.net/news/MU/micron-technology-inc-reports-record-results-for-the-first-quarter-qjlfmydl3gzl.html"
+      },
+      {
+        "name": "StockAnalysis（预期、盘后、展望）",
+        "url": "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/"
+      },
+      {
+        "name": "CoinDesk（盘后-4.9%、一周涨幅）",
+        "url": "https://www.coindesk.com/tech/2026/12/17/live-updates-bitcoin-reclaims-usd45-000-as-dollar-eases-and-tech-stocks-rally"
+      },
+      {
+        "name": "金十（指引与最乐观预期）",
+        "url": "https://shishixinwen.news/news/jin10/20261218052757463800"
+      }
+    ]
+  },
+  {
+    "id": "20261218-us-close-nasdaq-414",
+    "time": "2026-12-18 09:20",
+    "title": "美股收盘确认大涨：纳指+4.14%、标普+3.19%，费半约+8.6%；澳股期货指向高开0.8%",
+    "what": "12月17日（周四）收盘：道指48,973.79（+2.21%，+1,057点），标普7,196.60（+3.19%，今年第二大单日涨幅），纳指24,420.18（+4.14%）；费城半导体指数约+8.6%，两天约+15%。英伟达收137.77美元（+11.75%）。澳股期货涨71点到8,793（+0.81%，墨尔本8:28报道），澳元反弹约1%。",
+    "why": "卢特尼克在听证会上替英伟达和黄仁勋说话，市场对芯片走私调查的担忧减轻；前期跌得深，反弹也猛。不过有分析师认为涨幅和证词没有直接关系。",
+    "impact": "澳股：料高开，科技股偏利好。A股：算力、半导体情绪偏利好，但对华芯片政策没变。美股：标普仍比10月纪录低约8%，且等权重标普ETF只涨1.73%，说明涨幅集中在大型科技股。油价：没有直接影响。接下来看今天约14:00日本央行决议，市场预期加息到1.50%。（板块影响是推断）",
+    "tags": [
+      "美股",
+      "澳股",
+      "A股"
+    ],
+    "sources": [
+      {
+        "name": "TipRanks（三大指数收盘涨幅）",
+        "url": "https://www.tipranks.com/news/u-s-stocks-surge-into-the-close-as-nasdaq-rises-nearly-1000-points"
+      },
+      {
+        "name": "The Company Chronicle（收盘点位、英伟达、等权重）",
+        "url": "https://thecompanychronicle.com/story/stocks-close-sp500-up-3-2-percent-nasdaq-4-1-percent-chips-december-17-2026"
+      },
+      {
+        "name": "Invezz（两天涨幅、分析师看法）",
+        "url": "https://invezz.com/news/2026/12/17/nasdaq-jumps-4-1-as-nvidia-leads-wall-street-rally-chip-stocks-surge/"
+      },
+      {
+        "name": "FNN（澳股期货、澳元）",
+        "url": "https://www.finnewsnetwork.com.au/archives/finance_news_network6393411.html"
+      }
+    ]
+  },
+  {
     "id": "20261218-overnight",
     "time": "2026-12-18 07:25",
     "title": "隔夜市场（周五版）：美股大涨，纳指盘中+4.2%；布油涨4%到89.66美元，澳股期货指向高开约0.7%",
