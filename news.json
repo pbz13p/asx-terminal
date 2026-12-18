@@ -1,5 +1,67 @@
 [
   {
+    "id": "20261218-us-banks-ai-cyberattacks",
+    "time": "2026-12-18 17:20",
+    "title": "华尔街日报：美国大银行正遭AI驱动的网络攻击潮，银行怀疑背后有中国等国家；目前没有银行因此受损的确认",
+    "what": "《华尔街日报》12月17日（周四）引述知情人士：美国多家最大的银行遭到AI驱动的网络攻击，银行内部评估认为，中国等国家背景的黑客很可能参与其中，俄罗斯、朝鲜也被提到。攻击用到开源AI工具Artex。已确认的只有美国财政部下属的金融犯罪执法网（FinCEN）11月被入侵，它说入侵者已清除，没说是谁干的。摩根大通说，没有证据显示它最近的故障与网络攻击有关。",
+    "why": "AI工具让攻击更快、更密集。银行判断对方主要在搜集美国金融系统的情报，也可能为将来冲突时搞破坏做准备。以上来自匿名人士和银行内部评估，没有公开证据；中国使馆说不了解具体情况，中国不鼓励、不支持黑客行为，指控要有确凿证据。",
+    "impact": "美股：银行安全开支上升、压利润，Evercore ISI估计，若使2027年开支增速多2个百分点，每股收益可能少3%；网络安全股偏利好，今晚看银行股反应。澳股：银行和零售本来就因近期网络攻击受关注，情绪偏谨慎。A股：若美方正式点名，中美关系和科技股情绪会受压，目前没有。油价：无直接影响。（除Evercore估算外是推断）",
+    "tags": [
+      "美股",
+      "公司",
+      "中美"
+    ],
+    "sources": [
+      {
+        "name": "Yahoo / Newsmax 转述华尔街日报",
+        "url": "https://www.yahoo.com/news/us/articles/ai-fueled-cyberattacks-put-us-012240802.html"
+      },
+      {
+        "name": "Implicator（Evercore估算、FinCEN）",
+        "url": "https://www.implicator.ai/banks-suspect-china-ai-fueled-cyberattacks/"
+      },
+      {
+        "name": "Gizmodo",
+        "url": "https://gizmodo.com/u-s-bankers-rattled-by-wave-of-ai-agent-powered-self-directing-cyberattacks-2000854089"
+      }
+    ]
+  },
+  {
+    "id": "20261218-us-congress-china-car-ban",
+    "time": "2026-12-18 17:20",
+    "title": "补报：美国国会通过禁售中国汽车法案，至少禁到2042年，已送特朗普；他签不签还没说",
+    "what": "美国众议院12月17日（周四）以405比7通过《2026年联网汽车安全法》，参议院前一天已一致通过。法案禁止进口、生产、销售带有中国相关联网软硬件的汽车，至少到2042年，商务部可以再延长；2032年起扩大到重型卡车和客车。白宫没有立即表态是否签署，签了才生效。",
+    "why": "国会的理由是国家安全。中国商务部表示“严重关切、坚决反对”，外交部要求美方停止泛化国家安全概念。",
+    "impact": "A股/港股：参议院通过后，周四长城汽车A股-2.67%、上汽-1.28%、吉利港股-2.51%。中国车企在美国本来就几乎卖不了车（约100%关税加2025年的限制），直接损失有限，主要压情绪；有中资股份的海外品牌（沃尔沃、极星）更受影响。美股：本土车企少了潜在对手，偏利好。澳股、油价：直接影响小。要留意会不会影响中美贸易休战延期。（股价以外是推断）",
+    "tags": [
+      "中美",
+      "A股",
+      "公司"
+    ],
+    "sources": [
+      {
+        "name": "Reuters via AJOT（票数、范围、白宫）",
+        "url": "https://www.ajot.com/news/us-house-votes-to-approve-chinese-car-ban-sends-to-trump"
+      },
+      {
+        "name": "CBS News",
+        "url": "https://www.cbsnews.com/news/congress-chinese-car-ban-connected-vehicle-security-act/"
+      },
+      {
+        "name": "美国之音中文（中国商务部回应）",
+        "url": "https://www.voachinese.com/a/bill-banning-imports-of-chinese-autos-cruises-through-both-congressional-chambers-20261217/8237278.html"
+      },
+      {
+        "name": "21财经（外交部回应）",
+        "url": "https://m.21jingji.com/article/20261217/herald/d795821417bae5b77095fbf6ed9dd71a.html"
+      },
+      {
+        "name": "Investing.com 香港（周四汽车股）",
+        "url": "https://hk.investing.com/news/stock-market-news/article-1809455"
+      }
+    ]
+  },
+  {
     "id": "20261218-boj-hike-150",
     "time": "2026-12-18 15:25",
     "title": "日本央行加息到1.5%，31年最高；今年第三次，并说还会继续加。结果在预期内，市场反应平静",
