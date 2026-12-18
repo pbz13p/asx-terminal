@@ -1,5 +1,45 @@
 [
   {
+    "id": "20261219-us-close-nasdaq-192",
+    "time": "2026-12-19 09:21",
+    "title": "美股收盘确认三连涨：纳指+1.92%、标普+1.46%，一周涨5.5%和3.3%；布油结算90美元，周涨约6%",
+    "what": "12月18日（周五）收盘：道指49,574.63（+1.23%），标普7,301.33（+1.46%），纳指24,888.18（+1.92%）。全周标普+3.33%、纳指+5.51%。费城半导体指数仅+0.1%；美光-6.2%，英伟达+2.5%，特斯拉+4.6%，Anthropic+12.8%。恐慌指数VIX收17.39，11月4日以来最低收盘。布伦特结算约90.02美元（当天+0.4%，全周约+6.2%），WTI 81.25美元（当天-0.3%，全周+5.25%），两个月来最大周涨幅。期金结算3,677.90美元（-1.5%）。美国10年期约4.98%。",
+    "why": "路透：前两个月跌得深，超跌反弹，年底为抵税而卖股的压力也在减弱；当天有创纪录的期权到期，可能放大波动。芯片股停下来，是因为美光提醒出口管制、中国需求偏弱和数据中心规定会拖累需求。油价一周上涨，来自海湾油轮接连遇袭和美国原油库存下降。",
+    "impact": "澳股：周一开盘偏利好，能源股有支撑，金矿股可能偏弱；周一的澳股期货报价没查到。A股：大盘情绪偏暖，但美光下跌对存储芯片股偏空。美股：涨势从芯片扩散到其他板块，但10年期收益率接近5%，市场仍预期明年继续加息，是主要压力。油价：周末若再有油轮遇袭，周一可能跳涨。（以上是推断）",
+    "tags": [
+      "美股",
+      "油价",
+      "澳股",
+      "A股"
+    ],
+    "sources": [
+      {
+        "name": "Reuters（WTAQ 转载，收盘、原因）",
+        "url": "https://wtaq.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/"
+      },
+      {
+        "name": "The Company Chronicle（周涨幅、10年期）",
+        "url": "https://thecompanychronicle.com/story/stocks-close-nasdaq-up-1-9-percent-sp500-3-3-percent-week-micron-falls-6-2-percent-december-18-2026"
+      },
+      {
+        "name": "FX168（个股）",
+        "url": "https://www.fx168news.com/express/fastnews/1489113"
+      },
+      {
+        "name": "Rigzone / Bloomberg（油价结算）",
+        "url": "https://www.rigzone.com/news/oil_posts_biggest_weekly_gain_in_two_months-18-dec-2026-185357-article"
+      },
+      {
+        "name": "EnergyNow（油价周涨幅、库存）",
+        "url": "https://energynow.com/2026/12/oil-prices-rebound-more-than-5-this-week-as-middle-east-tanker-attacks-renew-supply-concerns-wti-closes-at-81-25-brent-at-90-01/"
+      },
+      {
+        "name": "Investrade（黄金结算）",
+        "url": "https://investrade.com/market-review-december-18-2026/"
+      }
+    ]
+  },
+  {
     "id": "20261219-overnight",
     "time": "2026-12-19 07:20",
     "title": "隔夜市场（周六版）：美股第三天上涨，标普盘中约+1.5%；美光跌6%–10%，布油约90美元，金价跌逾1%",
