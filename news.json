@@ -1,5 +1,42 @@
 [
   {
+    "id": "20261219-overnight",
+    "time": "2026-12-19 07:20",
+    "title": "隔夜市场（周六版）：美股第三天上涨，标普盘中约+1.5%；美光跌6%–10%，布油约90美元，金价跌逾1%",
+    "what": "美股周五盘中（墨尔本周六早6:10左右，收盘前约2小时，不是收盘价）：标普约+1.5%到7,304点，道指约+1.5%到49,689点；纳指午间（早4:10）约+1.5%。费城半导体午间-0.1%，美光早盘最多跌约10%，后收窄到约-6.4%。布伦特期货约90.2美元（+0.6%），WTI约80.8美元（-0.1%），结算价待核；现货金约3,655美元（-1.1%）；美国10年期约4.97%。澳元64.65美分（墨尔本周五16:30）。ASX 200周五收8,788点，+0.7%。A股周五：沪指+0.10%到3,619.74，深成指-0.84%，创业板-1.19%。",
+    "why": "涨势从芯片扩散到全市场：午间标普约92%的成分股上涨，消费和能源领涨；当天有创纪录的约7.6万亿美元期权到期，会放大波动。美光给的下季收入指引680亿美元高于平均预期，但没到部分人期待的700亿以上。金价受美元走强和加息预期压制：纽约联储主席威廉姆斯说利率还要“再高一些”。油价守在90美元附近，因为周四至少8艘油轮遇袭，市场还在担心供应。",
+    "impact": "澳股：今天周六休市，周一才开盘；若美股涨幅守到收盘，周一大盘偏高开，能源股有支撑，金矿股可能偏弱（周五已领跌）。美股：尾盘有期权到期和指数调仓，收盘可能和盘中差不少。A股：周五没跟上美股，美光下跌对存储芯片股偏空。油价：周末若再有油轮遇袭，周一可能跳涨。（以上是推断；没查到周一的澳股期货报价）",
+    "tags": [
+      "隔夜市场"
+    ],
+    "sources": [
+      {
+        "name": "Investing.com（约6:10行情）",
+        "url": "https://www.investing.com/news/stock-market-news/spy-and-triple-witching-how-to-navigate-the-final-hour-of-expiry-93CH-5095493"
+      },
+      {
+        "name": "TheStreet Pro（午间、威廉姆斯）",
+        "url": "https://pro.thestreet.com/stock-market-today/2026-12-18"
+      },
+      {
+        "name": "Yahoo Finance（美光）",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-friday-december-18-dow-sp-500-nasdaq-micron-141321197.html"
+      },
+      {
+        "name": "CNBC Africa（油价）",
+        "url": "https://www.cnbcafrica.com/2026/brent-oil-holds-near-90-as-iranian-tanker-attacks-spread-beyond-strait-of-hormuz"
+      },
+      {
+        "name": "ABC（澳股、澳元）",
+        "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
+      },
+      {
+        "name": "新浪（A股）",
+        "url": "https://k.sina.com.cn/article_7857201856_1d45362c001908xgtv.html"
+      }
+    ]
+  },
+  {
     "id": "20261218-us-banks-ai-cyberattacks",
     "time": "2026-12-18 17:20",
     "title": "华尔街日报：美国大银行正遭AI驱动的网络攻击潮，银行怀疑背后有中国等国家；目前没有银行因此受损的确认",
