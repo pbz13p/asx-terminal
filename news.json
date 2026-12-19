@@ -1,5 +1,37 @@
 [
   {
+    "id": "20261219-us-entity-list-47",
+    "time": "2026-12-19 11:22",
+    "title": "美国把47家实体列入出口黑名单，堵AI芯片转运中国；其中3家列在中国名下（香港地址），新加坡13家、台湾12家",
+    "what": "12月18日（周五），美国商务部把47家公司和个人加入实体清单，当天生效。按联邦公报原文：新加坡13、台湾12、马来西亚9、阿联酋4、中国3、日本3，其余在印尼、韩国等地（4家跨两地重复计）。中国名下是Alprotek Technology、Global Chip、Wild Bidder，都是香港地址；另有Megaspeed印尼公司、Aolani Cloud、Ubitus等。以后向它们出口受美国管制的货品都要许可证，原则上不批；12月18日已在运输途中的货，最晚1月19日前可按原规定交付。",
+    "why": "美方说，这些实体大多有把先进AI芯片和服务器转给未授权用户的重大风险，包括让受关注的用户远程租用算力。前一天商务部长卢特尼克刚在参议院听证会上被批执法太慢。",
+    "impact": "美股：英伟达没有被点名，消息公布后周五仍收涨2.5%，说明市场没当成大利空；但东南亚和台湾的转口需求可能减少。A股：靠转口芯片或海外租算力的公司偏利空，国产算力和芯片替代偏利好，周一看反应。台股：部分渠道商和物流商受影响。澳股、油价：直接影响小。要留意会不会影响中美贸易休战（1月10日到期）延期；目前没查到中国政府对这份名单的回应，也没查到名单里有上市公司。（影响部分是推断）",
+    "tags": [
+      "中美",
+      "美股",
+      "A股",
+      "公司"
+    ],
+    "sources": [
+      {
+        "name": "美国联邦公报原文（名单、生效日）",
+        "url": "https://public-inspection.federalregister.gov/2026-26009.pdf"
+      },
+      {
+        "name": "Reuters（WHTC 转载）",
+        "url": "https://whtc.com/2026/12/18/us-adds-47-entities-including-megaspeed-indonesia-to-trade-blacklist/"
+      },
+      {
+        "name": "Axios（听证会背景）",
+        "url": "https://www.axios.com/2026/12/18/commerce-department-entity-list-nvidia-howard-lutnick"
+      },
+      {
+        "name": "共同社 via Daily Star（休战到期日）",
+        "url": "https://thedailystar.net/news/world/news/trump-suggests-us-china-trade-truce-will-be-extended-past-january-deadline-4363961"
+      }
+    ]
+  },
+  {
     "id": "20261219-us-close-nasdaq-192",
     "time": "2026-12-19 09:21",
     "title": "美股收盘确认三连涨：纳指+1.92%、标普+1.46%，一周涨5.5%和3.3%；布油结算90美元，周涨约6%",
