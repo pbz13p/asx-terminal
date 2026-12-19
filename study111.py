@@ -18,7 +18,7 @@ from pathlib import Path
 
 import study
 import voltrack
-from providers.eodhd import EODHDProvider
+from providers.eodhd import EodhdProvider
 
 SECTOR = {"通信": "XTJ", "公用事业": "XUJ", "能源": "XEJ", "科技": "XIJ", "医疗": "XHJ", "工业": "XNJ", "原材料": "XMJ",
           "必需消费": "XSJ", "地产信托": "XPJ", "可选消费": "XDJ", "金融": "XFJ"}
@@ -40,7 +40,7 @@ def compare(said, real, tol):
 
 
 def main():
-    P = EODHDProvider()
+    P = EodhdProvider()
     start = (date.today() - timedelta(days=60)).isoformat()
 
     def bars(sym):
