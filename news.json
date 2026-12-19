@@ -1,5 +1,82 @@
 [
   {
+    "id": "20261220-houthi-saudi-redsea-ports",
+    "time": "2026-12-20 07:23",
+    "title": "胡塞威胁打击沙特红海港口并要求立即撤离；伊朗称周六又有4艘油轮在霍尔木兹起火（未证实）",
+    "what": "12月19日（周六）：①沙特联军在也门拉斯伊萨港对3艘船采取行动，称它们走私物资；胡塞随后威胁打击沙特红海港口，要求人员和船只“立即”撤离（路透，墨尔本周日早6:47）。路透没有点名港口，另有报道说点了吉达港；没查到港口已遭袭或出口中断。胡塞还称又打了吉赞3座电站，沙特此前只确认周五有一座配电站起火、少数用户短暂停电。②伊朗革命卫队称4艘油轮周六在霍尔木兹爆炸起火，路透说无法核实。③伊朗霍尔木兹甘省以大风巨浪为由，下令海峡停航到周日早上。",
+    "why": "胡塞说是报复联军在拉斯伊萨港的行动。类似威胁以前有过：12月11日胡塞也曾要求撤离吉达港。油轮起火，伊朗方面说是违规过驳和走未经批准的航线触雷。华盛顿邮报称，伊朗突破不了美国海上封锁，正在扩大袭击，上周日以来已击中14艘船。",
+    "impact": "油价：周末休市，还没有价格反应；布伦特周五结算90.02美元。沙特靠红海港口绕开霍尔木兹出口，港口若真遭袭，周一油价可能跳涨；若只是口头威胁、海峡周日恢复通航，影响有限。澳股：周一能源股偏利好，航空偏空。A股：油气、油运偏利好，化工、航空成本上升。美股：油价再涨会加重通胀和加息担忧。（以上是推断）",
+    "tags": [
+      "油价",
+      "宏观",
+      "澳股",
+      "A股"
+    ],
+    "sources": [
+      {
+        "name": "Reuters（Yahoo 转载，胡塞威胁港口）",
+        "url": "https://www.yahoo.com/news/world/articles/yemens-houthis-threaten-saudi-ports-194718906.html"
+      },
+      {
+        "name": "Al Jazeera（电站、沙特回应）",
+        "url": "https://aljazeera.com/news/2026/12/19/houthis-claim-strikes-on-saudi-power-stations-urge-port-evacuations"
+      },
+      {
+        "name": "Reuters（Al Arabiya 转载，4艘油轮）",
+        "url": "https://english.alarabiya.net/News/middle-east/2026/12/19/four-tankers-on-fire-in-strait-of-hormuz-after-explosions-iran-state-media-says"
+      },
+      {
+        "name": "Reuters（Dawn 转载，海峡停航）",
+        "url": "https://www.dawn.com/news/2052370/iran-bans-traffic-in-strait-of-hormuz-until-sunday-due-to-strong-winds-state-media"
+      },
+      {
+        "name": "Washington Post（Yahoo 转载，14艘船）",
+        "url": "https://www.yahoo.com/news/us/articles/little-progress-breaking-u-blockade-143257907.html"
+      },
+      {
+        "name": "Daily Beirut（点名吉达港）",
+        "url": "https://dailybeirut.com/en/world/houthi-warns-shipping-companies-and-workers-to-evacuate-saudi-ports-in-the-red-s"
+      },
+      {
+        "name": "Reuters（Baird Maritime 转载，12月11日威胁）",
+        "url": "https://www.bairdmaritime.com/security/incidents/acts-of-war/houthis-warn-of-attacks-on-saudi-port-of-jeddah-urge-immediate-evacuation"
+      }
+    ]
+  },
+  {
+    "id": "20261220-overnight",
+    "time": "2026-12-20 07:23",
+    "title": "隔夜市场（周日版）：周末休市，美股周五三连涨；布油90美元，周一重点看海湾局势会不会推高油价",
+    "what": "周末没有新行情，以下是周五收盘。美股：道指49,574.63（+1.2%，全周+1.2%），标普7,301.33（+1.5%，全周+3.3%），纳指24,888.18（+1.9%，全周+5.5%）。布伦特90.02美元（+0.4%），WTI 81.25美元（-0.3%）；现货金约3,654美元（-1.1%）；澳元约64.6美分；美国10年期约4.98%。ASX 200周五收8,788点（+0.7%），沪指3,619.74（+0.10%）。",
+    "why": "美股：跌深后反弹，涨势从芯片扩散到其他板块，但美光周五跌约6%。油价：海湾油轮接连遇袭，布伦特全周涨约6%。金价：受美元走强和加息预期压制。",
+    "impact": "澳股今天休市，周一（12月21日）开盘。美股周五收高偏利好，能源股有支撑，金矿股可能偏弱；没查到周一的澳股期货报价。A股：证监会主席吴清开座谈会听取意见，与会专家建议完善稳市机制、鼓励分红回购，目前没有新政策落地。下周看点：周一中国LPR，周三美国11月PCE通胀，周五圣诞节多地休市。（开盘方向是推断）",
+    "tags": [
+      "隔夜市场"
+    ],
+    "sources": [
+      {
+        "name": "AP（myMotherLode 转载，美股收盘和周涨幅）",
+        "url": "https://mymotherlode.com/news/national/11401032/how-major-us-stock-indexes-fared-friday-12-18-2026.html"
+      },
+      {
+        "name": "Trading Economics（澳元、油、金）",
+        "url": "https://tradingeconomics.com/australia/currency"
+      },
+      {
+        "name": "ABC（澳股周五收盘）",
+        "url": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924"
+      },
+      {
+        "name": "21经济网（证监会座谈会）",
+        "url": "https://www.21jingji.com/article/20261219/herald/4ee6445bfe1187359cadc6fb4860b148.html"
+      },
+      {
+        "name": "note.com 市场日报（10年期、下周日程）",
+        "url": "https://note.com/hirokimiyano/n/n7d3831f7140b?hl=en"
+      }
+    ]
+  },
+  {
     "id": "20261219-trump-fire-fed-cook",
     "time": "2026-12-19 23:17",
     "title": "补报：特朗普说想撤掉美联储理事库克，白宫报告“很快”交给他定夺；目前还没撤",
