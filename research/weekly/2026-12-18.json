@@ -1,27 +1,260 @@
 {
   "week_end": "2026-12-18",
   "written": "2026-12-19",
-  "summary": "ASX 200 一周跌 0.97%（-86.5 点，收 8,788.3），连跌第二周；周五反弹 0.73% 收回一部分。小盘指数反而涨 2.40%（收 3,209.5），连续第四周跑赢大盘。科技 +7.95%、医疗 +3.30%、地产信托 +2.63% 领涨，公用事业 -6.35%、金融 -4.81%、能源 -3.21% 领跌：银行（CBA -6.35%、WBC -7.84%）拖了大盘。澳洲 11 月失业率 4.8%（10 月 4.9%），就业 +17,900，但全职 -41,800。美国 11 月 PPI 环比 -0.1%、同比 5.7%。",
+  "summary": "ASX 200 一周跌 0.97%（-86.5 点，收 8,788.3），连跌第二周；周五反弹 0.73% 收回一部分。小盘指数反而涨 2.40%（收 3,209.5），连续第四周跑赢大盘。科技 +7.95%、医疗 +3.30%、地产信托 +2.63% 领涨，公用事业 -6.35%、金融 -4.81%、能源 -3.21% 领跌：银行（CBA -6.35%、WBC -7.84%）拖了大盘。澳洲 11 月失业率 4.8%（10 月 4.9%），就业 +17,900，但全职 -41,800。美国 11 月 PPI 环比 -0.1%、同比 5.7%。 波动率预测第 4 周：5 天预测 198 只，±25% 内 28.3%（上周 45.5%，明显变差），比简单法准 35.9%（上周 53.0%），方向对 44.2%；一半以上的股票预测偏高，中位数高出约 55%（重拉 EODHD 日线复算为 28.8%，不是数据问题）。第一个 20 天结果（11-20 预测，194 只）：±25% 内 34.0%，比简单法准 52.6%。",
   "indices": [
-    {"name": "ASX 200", "code": "XJO", "chg": -0.97, "last": 8788.3},
-    {"name": "小盘指数", "code": "XSO", "chg": 2.40, "last": 3209.5}
+    {
+      "name": "ASX 200",
+      "code": "XJO",
+      "chg": -0.97,
+      "last": 8788.3
+    },
+    {
+      "name": "小盘指数",
+      "code": "XSO",
+      "chg": 2.4,
+      "last": 3209.5
+    }
   ],
   "sectors": [
-    {"name": "科技", "chg": 7.95}, {"name": "医疗", "chg": 3.30}, {"name": "地产信托", "chg": 2.63},
-    {"name": "原材料", "chg": 1.29}, {"name": "工业", "chg": 0.99}, {"name": "可选消费", "chg": 0.48},
-    {"name": "通信", "chg": -0.05}, {"name": "黄金", "chg": -1.64}, {"name": "必需消费", "chg": -2.64},
-    {"name": "能源", "chg": -3.21}, {"name": "金融", "chg": -4.81}, {"name": "公用事业", "chg": -6.35}
+    {
+      "name": "科技",
+      "chg": 7.95
+    },
+    {
+      "name": "医疗",
+      "chg": 3.3
+    },
+    {
+      "name": "地产信托",
+      "chg": 2.63
+    },
+    {
+      "name": "原材料",
+      "chg": 1.29
+    },
+    {
+      "name": "工业",
+      "chg": 0.99
+    },
+    {
+      "name": "可选消费",
+      "chg": 0.48
+    },
+    {
+      "name": "通信",
+      "chg": -0.05
+    },
+    {
+      "name": "黄金",
+      "chg": -1.64
+    },
+    {
+      "name": "必需消费",
+      "chg": -2.64
+    },
+    {
+      "name": "能源",
+      "chg": -3.21
+    },
+    {
+      "name": "金融",
+      "chg": -4.81
+    },
+    {
+      "name": "公用事业",
+      "chg": -6.35
+    }
   ],
   "movers": [
-    {"code": "MAQ", "chg": 33.55, "price": 68.79, "note": "Macquarie Technology：与 Anthropic 签 15 年数据中心合同；成交 12 倍平均"},
-    {"code": "AEU", "chg": 50.72, "price": 0.52, "note": "小盘铀矿；加密钻探见高品位"},
-    {"code": "EL8", "chg": 39.53, "price": 0.30, "note": "小盘铀矿；Marenica 资源量增加 11%"},
-    {"code": "MP1", "chg": 21.47, "price": 15.50, "note": "Megaport：完成收购 Aryaka"},
-    {"code": "SVL", "chg": -76.15, "price": 0.031, "note": "Silver Mines：新州规划委员会否决 Bowdens 银矿"},
-    {"code": "CUV", "chg": -36.77, "price": 5.28, "note": "Clinuvel：三期试验没有达到显著效果"},
-    {"code": "BC8", "chg": -21.05, "price": 0.525, "note": "Black Cat：0.55 澳元配售 3,000 万澳元"},
-    {"code": "WOW", "chg": -8.88, "price": 35.69, "note": "Woolworths：网络安全事件影响经营"},
-    {"code": "WBC", "chg": -7.84, "price": 32.80, "note": "Westpac"},
-    {"code": "CBA", "chg": -6.35, "price": 156.58, "note": "Commonwealth Bank"}
+    {
+      "code": "MAQ",
+      "chg": 33.55,
+      "price": 68.79,
+      "note": "Macquarie Technology：与 Anthropic 签 15 年数据中心合同；成交 12 倍平均"
+    },
+    {
+      "code": "AEU",
+      "chg": 50.72,
+      "price": 0.52,
+      "note": "小盘铀矿；加密钻探见高品位"
+    },
+    {
+      "code": "EL8",
+      "chg": 39.53,
+      "price": 0.3,
+      "note": "小盘铀矿；Marenica 资源量增加 11%"
+    },
+    {
+      "code": "MP1",
+      "chg": 21.47,
+      "price": 15.5,
+      "note": "Megaport：完成收购 Aryaka"
+    },
+    {
+      "code": "SVL",
+      "chg": -76.15,
+      "price": 0.031,
+      "note": "Silver Mines：新州规划委员会否决 Bowdens 银矿"
+    },
+    {
+      "code": "CUV",
+      "chg": -36.77,
+      "price": 5.28,
+      "note": "Clinuvel：三期试验没有达到显著效果"
+    },
+    {
+      "code": "BC8",
+      "chg": -21.05,
+      "price": 0.525,
+      "note": "Black Cat：0.55 澳元配售 3,000 万澳元"
+    },
+    {
+      "code": "WOW",
+      "chg": -8.88,
+      "price": 35.69,
+      "note": "Woolworths：网络安全事件影响经营"
+    },
+    {
+      "code": "WBC",
+      "chg": -7.84,
+      "price": 32.8,
+      "note": "Westpac"
+    },
+    {
+      "code": "CBA",
+      "chg": -6.35,
+      "price": 156.58,
+      "note": "Commonwealth Bank"
+    }
+  ],
+  "sectors_source": "smallcaps 周报；除黄金外 11 个板块已用 EODHD 行业指数核对一致（第 111 轮），黄金只有一个来源",
+  "movers_note": "名单来自 smallcaps（只列周成交额 ≥100 万澳元的）；10 只的涨跌幅和收盘价已用 EODHD 核对一致，近 60 天没有合股/拆股记录，日成交额中位数都在 20 万澳元以上。各板块最强 3 只由终端「📅 周报」用 EODHD 现算",
+  "past": [
+    {
+      "date": "2026-12-15",
+      "region": "美国",
+      "event": "11 月 PPI",
+      "result": "环比 -0.1%，同比 +5.7%；核心（去掉食品、能源、贸易服务）环比 +0.4%、同比 +4.9%（BLS 原文）"
+    },
+    {
+      "date": "2026-12-17",
+      "region": "澳洲",
+      "event": "11 月就业",
+      "result": "失业率 4.8%（10 月 4.9%），就业 +17,900；全职 -41,800、兼职 +59,700；参与率 66.5%（ABS 原文）"
+    },
+    {
+      "date": "2026-12-18",
+      "region": "日本",
+      "event": "日本央行议息",
+      "result": "加息到 1.5%，7 比 2 通过（ABC 直播）"
+    },
+    {
+      "date": "本周",
+      "region": "美国",
+      "event": "美股和加息预期",
+      "result": "周四标普 500 涨约 3.2%；纳指截至周四一周 +4.65%；CME FedWatch 显示 1 月再加息概率 84%（smallcaps、ABC）"
+    },
+    {
+      "date": "本周",
+      "region": "大宗",
+      "event": "油价、金价、铜、澳元",
+      "result": "布伦特 +1.46% 到 89.31 美元；金价 +0.57% 到 3,671.95 美元/盎司；铜 -0.55% 到 5.38 美元/磅；澳元 -0.38% 到 0.6469（smallcaps 周报）"
+    },
+    {
+      "date": "本周",
+      "region": "澳洲",
+      "event": "公司大事",
+      "result": "APA 12 亿澳元融资；Peet 被 Ingenia 收购转为无条件，预计 2027-01-04 完成；Maas 独立委员会初步认为 4.25 澳元的收购提议偏低（smallcaps）"
+    }
+  ],
+  "next": [
+    {
+      "date": "2026-12-22",
+      "region": "澳洲",
+      "event": "RBA 12 月会议纪要（11:30 AEDT）",
+      "note": "RBA 日历"
+    },
+    {
+      "date": "2026-12-23",
+      "region": "美国",
+      "event": "三季度 GDP 终值、11 月 PCE（美东 8:30，墨尔本 24 日 00:30）",
+      "note": "LiteFinance、Newsquawk；GDP 上次估计 +4.3%"
+    },
+    {
+      "date": "2026-12-24",
+      "region": "澳洲",
+      "event": "平安夜，ASX 提前到 14:10 收盘",
+      "note": "ASX 交易日历"
+    },
+    {
+      "date": "2026-12-25",
+      "region": "澳洲",
+      "event": "圣诞休市；12-28（周一）也休市",
+      "note": "ASX 交易日历"
+    },
+    {
+      "date": "2026-12-31",
+      "region": "澳洲",
+      "event": "ASX 提前到 14:10 收盘；2027-01-01 休市",
+      "note": "ASX 交易日历"
+    },
+    {
+      "date": "2027-01-13",
+      "region": "美国",
+      "event": "12 月 CPI",
+      "note": "BLS（上期周报核过）"
+    },
+    {
+      "date": "2027-01-21",
+      "region": "澳洲",
+      "event": "12 月就业数据",
+      "note": "ABS 原文"
+    },
+    {
+      "date": "2027-01-27",
+      "region": "美国",
+      "event": "美联储议息",
+      "note": "Newsquawk"
+    },
+    {
+      "date": "2027-02-09",
+      "region": "澳洲",
+      "event": "RBA 议息（14:30 AEDT）",
+      "note": "RBA 日历"
+    }
+  ],
+  "vol_track": {
+    "forecast_date": "2026-12-11",
+    "horizon": "5 天",
+    "n": 198,
+    "hit_25pct": 28.3,
+    "beat_naive": 35.9,
+    "direction": 44.2,
+    "hit_cal": 32.8,
+    "prev_hit_25pct": 45.5,
+    "prev_beat_naive": 53.0,
+    "median_forecast_over_realised": 1.55,
+    "recheck_hit_25pct": 28.8,
+    "h20": {
+      "forecast_date": "2026-11-20",
+      "n": 194,
+      "hit_25pct": 34.0,
+      "beat_naive": 52.6,
+      "direction": 64.4,
+      "median_forecast_over_realised": 1.31
+    },
+    "source": "GitHub Actions market-study run 50314361794（[track] 行）；复核 run 50445253850（第 111 轮）"
+  },
+  "sources": [
+    "https://smallcaps.com.au/article/weekly-wrap-bank-selling-leaves-asx-200-down-0-97-for-week-as-small-caps-rise",
+    "https://sharetrader.com.au/news/2026-12-18-tech-rally-lifts-asx-200-on-friday-trimming-weekly-loss-to-1-per-cent",
+    "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
+    "https://www.abs.gov.au/media-centre/media-releases/unemployment-rate-falls-48",
+    "https://www.bls.gov/news.release/ppi.nr0.htm",
+    "https://www.rba.gov.au/schedules-events/calendar/",
+    "https://www.asx.com.au/markets/market-resources/trading-hours-calendar/cash-market-trading-hours/trading-calendar",
+    "https://www.newsquawk.com/headlines/week-in-focus--21st-24th-december-2026-highlights-include-us-pce-chinese-lpr-tokyo-cpi-minutes-from-rba-and-boc",
+    "https://www.litefinance.org/blog/analysts-opinions/weekly-economic-calendar-for-21122026-27122026/"
   ]
 }
