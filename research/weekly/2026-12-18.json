@@ -1,0 +1,27 @@
+{
+  "week_end": "2026-12-18",
+  "written": "2026-12-19",
+  "summary": "ASX 200 一周跌 0.97%（-86.5 点，收 8,788.3），连跌第二周；周五反弹 0.73% 收回一部分。小盘指数反而涨 2.40%（收 3,209.5），连续第四周跑赢大盘。科技 +7.95%、医疗 +3.30%、地产信托 +2.63% 领涨，公用事业 -6.35%、金融 -4.81%、能源 -3.21% 领跌：银行（CBA -6.35%、WBC -7.84%）拖了大盘。澳洲 11 月失业率 4.8%（10 月 4.9%），就业 +17,900，但全职 -41,800。美国 11 月 PPI 环比 -0.1%、同比 5.7%。",
+  "indices": [
+    {"name": "ASX 200", "code": "XJO", "chg": -0.97, "last": 8788.3},
+    {"name": "小盘指数", "code": "XSO", "chg": 2.40, "last": 3209.5}
+  ],
+  "sectors": [
+    {"name": "科技", "chg": 7.95}, {"name": "医疗", "chg": 3.30}, {"name": "地产信托", "chg": 2.63},
+    {"name": "原材料", "chg": 1.29}, {"name": "工业", "chg": 0.99}, {"name": "可选消费", "chg": 0.48},
+    {"name": "通信", "chg": -0.05}, {"name": "黄金", "chg": -1.64}, {"name": "必需消费", "chg": -2.64},
+    {"name": "能源", "chg": -3.21}, {"name": "金融", "chg": -4.81}, {"name": "公用事业", "chg": -6.35}
+  ],
+  "movers": [
+    {"code": "MAQ", "chg": 33.55, "price": 68.79, "note": "Macquarie Technology：与 Anthropic 签 15 年数据中心合同；成交 12 倍平均"},
+    {"code": "AEU", "chg": 50.72, "price": 0.52, "note": "小盘铀矿；加密钻探见高品位"},
+    {"code": "EL8", "chg": 39.53, "price": 0.30, "note": "小盘铀矿；Marenica 资源量增加 11%"},
+    {"code": "MP1", "chg": 21.47, "price": 15.50, "note": "Megaport：完成收购 Aryaka"},
+    {"code": "SVL", "chg": -76.15, "price": 0.031, "note": "Silver Mines：新州规划委员会否决 Bowdens 银矿"},
+    {"code": "CUV", "chg": -36.77, "price": 5.28, "note": "Clinuvel：三期试验没有达到显著效果"},
+    {"code": "BC8", "chg": -21.05, "price": 0.525, "note": "Black Cat：0.55 澳元配售 3,000 万澳元"},
+    {"code": "WOW", "chg": -8.88, "price": 35.69, "note": "Woolworths：网络安全事件影响经营"},
+    {"code": "WBC", "chg": -7.84, "price": 32.80, "note": "Westpac"},
+    {"code": "CBA", "chg": -6.35, "price": 156.58, "note": "Commonwealth Bank"}
+  ]
+}
