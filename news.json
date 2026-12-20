@@ -1,5 +1,62 @@
 [
   {
+    "id": "20261221-overnight",
+    "time": "2026-12-21 07:13",
+    "title": "隔夜市场（周一版）：周末休市，美股周五三连涨；周日巴士拉油轮遭无人机袭击、暂停泵油，今天看油价和能源股",
+    "what": "周末美股休市。上周五（12-18）收盘：道指 49,574.63（+1.23%），标普 7,301.33（+1.46%），纳指 24,888.18（+1.92%）；一周标普+3.3%、纳指+5.5%。WTI 1月合约结算81.5美元，周涨4.5%；布伦特约90美元；黄金期货3,714.3美元（周五-1.7%）。澳元上周跌到18个月低点附近（0.64下方）。",
+    "why": "周五：密歇根消费者信心终值56.4好于预期、四巫日、网络安全股大涨；美光指引不及最乐观预期跌6%。金价跌因克利夫兰联储哈马克说明年可能还要加息。周末海湾局势继续升级。",
+    "impact": "澳股：美股强、油价高，周一大概率小幅高开，能源股（WDS、STO）受支撑，黄金股承压；具体开盘点数还没查到可靠期货数据。原油亚洲开盘后可能因巴士拉事件上冲。A股：看能源和芯片链情绪。",
+    "tags": [
+      "隔夜市场",
+      "美股",
+      "澳股",
+      "油价",
+      "黄金"
+    ],
+    "sources": [
+      {
+        "name": "La Nacion（AP）",
+        "url": "https://www.lanacion.com.ar/usa/how-major-us-stock-indexes-fared-friday-12182026-nid18122026/"
+      },
+      {
+        "name": "The Star（新华社）",
+        "url": "https://www.thestar.com.my/news/world/2026/12/19/us-stocks-close-higher-extending-rebound-for-3rd-session"
+      },
+      {
+        "name": "Finviz",
+        "url": "https://finviz.com/news/435352/dow-adds-600-points-as-stocks-secure-weekly-wins"
+      }
+    ]
+  },
+  {
+    "id": "20261221-basra-drone-pumping-halt",
+    "time": "2026-12-21 07:13",
+    "title": "伊拉克巴士拉油轮遭无人机袭击，原油泵送临时暂停；伊朗革命卫队又称2艘油轮在霍尔木兹触雷（未证实）",
+    "what": "周日（12-20）一架无人机击中巴士拉海域过驳区的马绍尔群岛籍油轮 SHT2，船员无伤；巴士拉石油公司人士说出于预防暂停泵送原油，停多久、影响多大还不清楚。同日伊朗革命卫队称2艘油轮在霍尔木兹触雷起火，未经独立证实（美方此前多次否认触雷说法）。没人认领无人机袭击。",
+    "why": "海湾油轮袭击持续扩大，巴士拉12月15、16日已经被打过；伊拉克是欧佩克第二大产油国，南部出口几乎全走巴士拉。",
+    "impact": "油价：周一亚洲开盘可能再涨，布伦特已在90美元左右；若停泵超过一两天，冲击更大。澳股能源股受益、航空（QAN）承压；A股看油气、航运板块；高油价也加重通胀和加息担忧，对美股科技股不利。",
+    "tags": [
+      "油价",
+      "宏观",
+      "澳股",
+      "A股"
+    ],
+    "sources": [
+      {
+        "name": "Euronews（Yahoo）",
+        "url": "https://sg.news.yahoo.com/drone-strike-halts-oil-pumping-180432338.html"
+      },
+      {
+        "name": "Iraqi News",
+        "url": "https://www.iraqinews.com/iraq/oil-tanker-targeted-by-drone-in-iraqi-waters-in-the-arabian-gulf/"
+      },
+      {
+        "name": "Business Recorder",
+        "url": "https://www.brecorder.com/news/40454505/two-oil-tankers-struck-by-drone-at-iraqs-basra-ports-say-sources"
+      }
+    ]
+  },
+  {
     "id": "20261220-jeddah-khazeen-gas-drone",
     "time": "2026-12-20 19:17",
     "title": "威胁后不到一天，吉达一家液化气公司遭胡塞无人机袭击（沙特联军确认）；没提到港口或石油出口受影响",
