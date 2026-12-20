@@ -1,5 +1,37 @@
 [
   {
+    "id": "20261220-jeddah-khazeen-gas-drone",
+    "time": "2026-12-20 19:17",
+    "title": "威胁后不到一天，吉达一家液化气公司遭胡塞无人机袭击（沙特联军确认）；没提到港口或石油出口受影响",
+    "what": "12月20日（周日）墨尔本傍晚约18:00，路透引述沙特联军：胡塞无人机击中红海城市吉达的Khazeen液化石油气公司，有关部门正在现场处置。截至发稿，没查到伤亡、损失或起火的说法，也没查到胡塞认领；报道没提到吉达港或石油出口受影响。沙特股市周日早盘反而涨约1.2%（利雅得时间10:56，当时这条消息刚出来）。",
+    "why": "胡塞周六刚威胁打击沙特红海港口，称要报复联军在也门拉斯伊萨港的行动。双方停火7月破裂后一直互相袭击。联军说会“坚决回应”，冲突可能继续升级。",
+    "impact": "油价：布伦特周五结算90.02美元，周末还没有价格反应；这次打的是液化气公司，不是已知的原油出口设施，单看这件事影响有限，真正的风险是吉达、延布等红海港口被打中。澳股：周一能源股偏利好，航空偏空。A股：油气、油运偏利好，化工、航空成本上升。美股：油价若再涨，会加重通胀和加息担忧。（以上是推断）",
+    "tags": [
+      "油价",
+      "宏观",
+      "澳股",
+      "A股"
+    ],
+    "sources": [
+      {
+        "name": "Reuters（Yahoo 转载）",
+        "url": "https://www.yahoo.com/news/world/articles/saudi-led-coalition-says-houthi-070023720.html"
+      },
+      {
+        "name": "Arab News",
+        "url": "https://www.arabnews.com/saudi-arabia/houthi-drone-attacks-jeddah-lpg-firm-3017137"
+      },
+      {
+        "name": "AFP（Daily Sun 转载）",
+        "url": "https://www.daily-sun.com/world/915755"
+      },
+      {
+        "name": "MLQ（沙特股市早盘）",
+        "url": "https://mlq.ai/news/saudi-stocks-rise-12-in-first-session-since-houthi-refinery-strike-claims/"
+      }
+    ]
+  },
+  {
     "id": "20261220-houthi-saudi-redsea-ports",
     "time": "2026-12-20 07:23",
     "title": "胡塞威胁打击沙特红海港口并要求立即撤离；伊朗称周六又有4艘油轮在霍尔木兹起火（未证实）",
