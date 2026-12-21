@@ -1,5 +1,49 @@
 [
   {
+    "id": "20261221-asia-tech-rally",
+    "time": "2026-12-21 17:17",
+    "title": "亚洲科技股普涨：台股收涨2.82%，创业板半日+1.65%、恒生科技半日+2.86%；澳股收涨约1%",
+    "what": "周一（12-21）：台股收39,520.69点，+2.82%，台积电+3.29%；韩股Kospi盘中+2.26%（墨尔本15:54，非收盘）。A股午盘：创业板+1.65%、深成指+1.30%、沪指只+0.35%，沪深半日成交8,999亿元、比上一交易日多661亿元，超4,600只股上涨；网络安全、软件掀涨停潮，黄金股领跌，赤峰黄金盘中逼近跌停。港股午盘：恒指+0.88%，恒生科技+2.86%，快手涨超11%。澳股ASX 200收约8,875点，+0.99%：Pro Medicus +12.61%（签下2.88亿澳元、7年美国合同），Northern Star -3.39%。A股、港股是午盘数，发稿时还没收盘。",
+    "why": "美股上周五大涨（纳指+1.92%、标普+1.46%，连涨三天），亚洲科技股跟涨。A股网络安全板块的说法是AI让网络攻击更频繁、安全需求上升（开源证券观点）。金矿股走弱，与金价上周连跌两周、市场押注美联储1月加息（概率约83%）方向一致。",
+    "impact": "A股：资金偏向软件、网络安全等成长股，银行、白酒、黄金偏弱；沪指涨得少，不是全面大涨。澳股：情绪回暖，但金矿股仍受压。美股：今晚看众议院是否表决对华芯片法案，若通过，芯片股的反弹可能受考验（推断）。油价：布伦特约90.5美元，+0.6%，伊朗袭击油轮的供应担忧还在。",
+    "tags": [
+      "A股",
+      "澳股",
+      "美股",
+      "黄金"
+    ],
+    "sources": [
+      {
+        "name": "中央社（台股收盘）",
+        "url": "https://www.cna.com.tw/news/afe/202612210113.aspx"
+      },
+      {
+        "name": "财联社/21经济网（A股午盘）",
+        "url": "https://www.21jingji.com/article/20261221/herald/a2104dfe3f13838a94100c0dbea79f84.html"
+      },
+      {
+        "name": "新浪财经（港股午盘）",
+        "url": "https://finance.sina.com.cn/stock/hkstock/marketalerts/2026-12-21/doc-inkewkkt7652052.shtml"
+      },
+      {
+        "name": "Investing.com（澳股收盘）",
+        "url": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-099-5097469"
+      },
+      {
+        "name": "ABC",
+        "url": "https://www.abc.net.au/news/2026-12-21/asx-markets-business-live-news/107521310"
+      },
+      {
+        "name": "みんかぶ（韩股盘中）",
+        "url": "https://fx.minkabu.jp/news/387712"
+      },
+      {
+        "name": "RTTNews（油价、加息概率）",
+        "url": "https://www.finanzen.ch/nachrichten/aktien/european-shares-poised-for-cautious-open-1036848311"
+      }
+    ]
+  },
+  {
     "id": "20261221-senate-chip-export-bill",
     "time": "2026-12-21 09:13",
     "title": "美国参议院一致通过对华AI芯片出口管制法案，众议院最快周一（美东时间）表决；英伟达、ASML首当其冲",
