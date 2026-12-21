@@ -1,5 +1,62 @@
 [
   {
+    "id": "20261222-overnight",
+    "time": "2026-12-22 07:17",
+    "title": "隔夜市场：美股盘中小涨、有望四连涨，芯片设备股跌约5%；布油约90美元，澳股预计平开到小涨",
+    "what": "美股周一（12-21）还没收盘（墨尔本8:00收）。美东13:43：标普+0.5%、道指+0.3%（+161点）、纳指+0.3%；12:56时纳指100为-0.3%。应用材料、泛林、科磊跌5%–6%；Anthropic纳入纳指100首日跌约6.8%，谷歌涨约3%。10年期美债收益率5.01%，两周来首次回到5%以上。布伦特盘中约90.4美元（+0.4%），WTI约81.2美元；黄金约3,639美元（-1.1%）。澳元约0.649美元（+0.5%）。周一收盘：ASX 200约8,875点（+0.99%）；沪指3,624点（+0.12%）、深成指+1.03%、创业板+1.15%，成交13,599亿元。",
+    "why": "美股延续上周的反弹，圣诞周交易日少。芯片设备股跌，是因为众议院要表决对华芯片和设备出口管制法案：媒体说点名表决推迟到美东周一晚，有网站称已通过，但没有可靠来源证实。中国外交部周一回应，将采取坚决措施保护中国企业。油价受袭击支撑：沙特确认吉赞港码头被击中，1死2伤，港口作业未中断；霍尔木兹又有2艘船被击中起火；但2027年供应过剩预期压住涨幅。金价跌与美债收益率走高方向一致。",
+    "impact": "澳股：没查到今早的期货点数，按美股小涨推断平开到小涨；能源股有支撑，金矿股承压；今天公布澳储行12月会议纪要，影响澳元和银行股。A股：法案若通过，国产半导体设备情绪偏利好，依赖进口高端芯片的公司偏空（推断）。美股：盯表决结果，以及周三的PCE物价和三季度GDP。",
+    "tags": [
+      "隔夜市场",
+      "美股",
+      "澳股",
+      "油价",
+      "黄金"
+    ],
+    "sources": [
+      {
+        "name": "AP（NY1 转载，美东13:50）",
+        "url": "https://ny1.com/nyc/all-boroughs/ap-top-news/2026/12/21/wall-street-rises-toward-a-4th-straight-gain"
+      },
+      {
+        "name": "Benzinga（美东12:56）",
+        "url": "https://benzinga.com/markets/equities/26/12/64351916/stock-market-today-anthropic-nasdaq-100-debut-chip-equipment-10-year-yield-5"
+      },
+      {
+        "name": "ABC News（众议院表决）",
+        "url": "https://abcnews.com/Politics/house-vote-senate-passed-chip-export-control-package/story?id=139093252"
+      },
+      {
+        "name": "ZeroHedge（表决推迟到晚间）",
+        "url": "https://www.zerohedge.com/markets/china-will-surely-retaliate-congress-one-vote-away-handing-trump-chip-bill-could-blow-truce"
+      },
+      {
+        "name": "21经济网（外交部回应）",
+        "url": "https://www.21jingji.com/article/20261221/herald/8e32571ff31e959cc75654097e4b5ce2.html"
+      },
+      {
+        "name": "沙特通讯社（吉赞港）",
+        "url": "https://www.spa.gov.sa/en/N2761481"
+      },
+      {
+        "name": "Invezz（油价、霍尔木兹）",
+        "url": "https://invezz.com/news/2026/12/21/oil-price-today-brent-tops-90-hormuz-strikes-jazan-attack/"
+      },
+      {
+        "name": "Trading Economics（澳元、澳储行纪要）",
+        "url": "https://tradingeconomics.com/australia/currency"
+      },
+      {
+        "name": "Investing.com（澳股收盘）",
+        "url": "https://www.investing.com/news/stock-market-news/australia-stocks-higher-at-close-of-trade-spasx-200-up-099-5097469"
+      },
+      {
+        "name": "中新网（A股收盘）",
+        "url": "https://www.chinanews.com.cn/cj/2026/12-21/10752460.shtml"
+      }
+    ]
+  },
+  {
     "id": "20261221-asia-tech-rally",
     "time": "2026-12-21 17:17",
     "title": "亚洲科技股普涨：台股收涨2.82%，创业板半日+1.65%、恒生科技半日+2.86%；澳股收涨约1%",
