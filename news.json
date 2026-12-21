@@ -1,5 +1,37 @@
 [
   {
+    "id": "20261222-house-passes-chip-export-bill",
+    "time": "2026-12-22 09:13",
+    "title": "美国众议院331票对0通过对华AI芯片出口管制法案，送特朗普签字",
+    "what": "美东周一（12-21）下午，众议院以331-0、按快速程序通过参议院前一天一致通过的《出口管制现代化法案》（S.6088，98页），合并了《AI监督法》《芯片安全法》《MATCH法》：出口的AI芯片要带位置核验防转运；违规罚款加重、追诉期延长；国会对哪些芯片能卖给中国有更大发言权，据众议员米克斯说包括禁止向中国卖英伟达Blackwell芯片；MATCH法要求外国企业限制向中国卖造芯设备，否则适用美国出口管制。法案现在送特朗普签字，他还没直接表态；媒体说两院支持票数足以推翻否决。",
+    "why": "过去几周国会追查英伟达受限芯片流入中国，商务部长卢特尼克12月17日到参议院作证；这些条款本来塞进国防授权法，没走通，改成单独法案在本届国会最后一天赶着通过（1月3日新国会开会）。",
+    "impact": "美股：英伟达对华销售受限，应用材料、泛林、科磊和ASML等设备股压力最大，周一表决前已跌5%左右（推断还要看签署情况）。A股：国产半导体设备、国产AI芯片的替代情绪偏利好，依赖进口高端芯片的算力链偏空（推断）；中方此前说过会坚决采取措施，要防中方反制、影响中美休战（推断）。澳股：直接影响小，主要看纳指科技情绪。还差特朗普签字。",
+    "tags": [
+      "中美",
+      "美股",
+      "A股",
+      "公司"
+    ],
+    "sources": [
+      {
+        "name": "AP（WRAL 转载）",
+        "url": "https://www.wral.com/news/ap/c9e2c-house-passes-bill-to-tighten-ai-export-controls-in-aftermath-of-nvidia-hearings/"
+      },
+      {
+        "name": "Axios",
+        "url": "https://www.axios.com/2026/12/21/house-passes-chip-export-controls-ai-nvidia"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/house-passes-export-control-legislation-after-nvidia-hearings-bill-heads-to-trumps-desk-214017282.html"
+      },
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/21/house-ai-chip-export-control-nvidia.html"
+      }
+    ]
+  },
+  {
     "id": "20261222-overnight",
     "time": "2026-12-22 07:17",
     "title": "隔夜市场：美股盘中小涨、有望四连涨，芯片设备股跌约5%；布油约90美元，澳股预计平开到小涨",
