@@ -1,5 +1,59 @@
 [
   {
+    "id": "20261222-chip-stocks-premarket-drop",
+    "time": "2026-12-22 23:13",
+    "title": "芯片法案冲击传到美股：英伟达盘前跌约4.7%、AMD跌4.8%，纳指100期货跌约1.1%",
+    "what": "美东12月22日（周二）盘前约5:30：英伟达-4.7%、AMD-4.8%、Marvell-6.4%、Arm-5.5%、泛林-5.1%、应用材料和ASML各-4.5%、台积电ADR-4.1%、美光-3.9%；纳指100期货约-1.1%、标普期货约-0.3%~-0.4%、道指期货持平到小涨。亚洲收盘：SK海力士-5.2%、三星-3.6%、台积电-2.3%。",
+    "why": "美众议院周一331-0通过对华AI芯片出口管制法案（含禁售Blackwell级芯片、要求外国企业限制向中国卖造芯设备），送特朗普签字；白宫没表态签还是否决。中国商务部称美方若坚持，将坚决反制；日本经产相和欧盟委员会也表示不满。另据报美商务部在定规则，禁止中国公司远程使用美国数据中心算力。",
+    "impact": "美股：今晚开盘芯片和AI硬件股压力大，纳指可能明显弱于道指；微软、苹果盘前小涨，资金从芯片转向大盘科技和防御股。A股：今天已先跌（创业板-3.4%），明天看中方是否公布反制。澳股：直接影响小，明早偏科技小盘情绪受拖累（推断）。",
+    "tags": [
+      "中美",
+      "美股",
+      "公司",
+      "A股"
+    ],
+    "sources": [
+      {
+        "name": "Reuters (via WHBL)",
+        "url": "https://www.whbl.com/2026/12/22/sp-500-nasdaq-futures-slip-as-chip-export-control-bill-rekindles-ai-jitters/"
+      },
+      {
+        "name": "StockAnalysis",
+        "url": "https://stockanalysis.com/news/chip-stocks-fall-house-export-bill/"
+      },
+      {
+        "name": "TipRanks",
+        "url": "https://www.tipranks.com/news/stock-market-today-dec-22-futures-waver-as-house-advances-bill-to-curb-chinas-ai-chip-access"
+      }
+    ]
+  },
+  {
+    "id": "20261222-iran-strikes-kuwait-patriot",
+    "time": "2026-12-22 23:13",
+    "title": "伊朗革命卫队称导弹打击科威特阿里·萨利姆空军基地的美军爱国者系统；布油涨约1.3%至91.8美元",
+    "what": "12月22日（周二）凌晨（当地时间），伊朗革命卫队称用地对地导弹打击了科威特阿里·萨利姆空军基地的美国爱国者防空系统；科威特军方称正在拦截导弹和无人机袭击。伤亡和损失没有报道，美方回应未见。同日霍尔木兹又有油轮触雷起火、阿联酋豪尔费坎外一艘LNG船被不明物体击中。布伦特约91.8美元（+1.35%），WTI约82.7美元（+1.3%）；金价跌破3,600美元。",
+    "why": "伊朗称是报复美方侵犯其领空、在南部贾斯克地区的'失败军事行动'。战事从霍尔木兹、红海扩大到直接打击海湾国家境内的美军设施。巴基斯坦总理称正在争取霍尔木兹和曼德海峡停火；特朗普今天（美东）在海湖庄园见以色列总理艾森科特，伊朗是主要议题。",
+    "impact": "油价：风险溢价继续撑住90美元以上，若美方报复或海湾港口受损，可能再涨（推断）。澳股：能源股（Woodside、Santos）有支撑；航空、运输承压。A股：油气、航运偏强，航空化工成本承压（推断）。美股：加重通胀和美债收益率5%以上的压力，偏利空成长股。",
+    "tags": [
+      "油价",
+      "宏观"
+    ],
+    "sources": [
+      {
+        "name": "AFP (via Free Malaysia Today)",
+        "url": "https://www.freemalaysiatoday.com/category/world/2026/12/22/kuwait-intercepts-missile-attack-as-iran-s-guards-say-targeted-us-patriot-system"
+      },
+      {
+        "name": "SCMP",
+        "url": "https://www.scmp.com/news/world/middle-east/article/3378929/kuwait-responds-missile-and-drone-attack-iran-targets-us-patriot-system"
+      },
+      {
+        "name": "TipRanks（油价）",
+        "url": "https://www.tipranks.com/news/stock-market-today-dec-22-futures-waver-as-house-advances-bill-to-curb-chinas-ai-chip-access"
+      }
+    ]
+  },
+  {
     "id": "20261222-chinext-close-drop",
     "time": "2026-12-22 19:13",
     "title": "A股科技股尾盘扩大跌幅：创业板指收跌3.40%、科创50跌3.73%，韩国综指跌约2%",
