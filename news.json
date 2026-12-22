@@ -1,5 +1,69 @@
 [
   {
+    "id": "20261223-overnight",
+    "time": "2026-12-23 07:13",
+    "title": "隔夜市场：芯片法案打断美股四连涨，纳指盘中跌约1.6%、半导体指数跌约5.7%；油价涨超3%，澳股恐低开",
+    "what": "美股周二（12-22）还没收盘（墨尔本8:00收）。美东中午约12:47（路透）：标普-0.77%至7,292.55，纳指-1.57%至24,625.04，道指-0.27%至49,665.69；费城半导体指数约-5.6%~-5.8%，英伟达约-4.9%、AMD约-7.4%、英特尔约-5.9%，微软、苹果小涨。10年期美债约5.01%。WTI盘中约84.2美元（+3.1%），布伦特据单一来源结算93.90美元（+3.6%）；黄金约3,613美元（-0.6%）。澳元没查到。周二收盘：ASX 200约+0.2%；A股创业板-3.40%、沪指-0.59%。",
+    "why": "美众议院周一331-0通过对华AI芯片出口管制法案（等特朗普签字，白宫没表态，中方称会反制），芯片股领跌；标普全球把英伟达信用评级从AA降到AA-。12月世企联消费者信心92.2，远低于预期约102。油价因中东袭击从霍尔木兹扩大到海湾和红海而大涨（见另一条）。",
+    "impact": "澳股：没查到今早期货点数，按纳指跌1.6%推断低开，科技、锂和偏成长小盘承压，能源股（Woodside、Santos）偏强，金矿偏弱。A股：今天看中方是否公布反制，算力硬件可能继续承压、国产替代分化（推断）。美股：今晚美东8:30公布三季度GDP终值和11月核心PCE（预期同比3.4%），通胀偏高会加重加息担忧。",
+    "tags": [
+      "隔夜市场",
+      "美股",
+      "澳股",
+      "油价",
+      "黄金",
+      "中美"
+    ],
+    "sources": [
+      {
+        "name": "Reuters（GV Wire 转载，美东12:47）",
+        "url": "https://gvwire.com/2026/12/22/wall-street-retreats-on-chip-export-curbs-nvidia-extends-losses-on-sp-move/"
+      },
+      {
+        "name": "TheStreet（美东中午）",
+        "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+      },
+      {
+        "name": "Archyde（消费者信心）",
+        "url": "https://www.archyde.com/wall-street-falls-house-passes-chip-export-bill-nvidia/"
+      },
+      {
+        "name": "Admiral Markets（周三数据日程）",
+        "url": "https://admiralmarkets.com/analytics/traders-blog/why-is-the-stock-market-down-today-22-december-2026"
+      }
+    ]
+  },
+  {
+    "id": "20261223-oil-jumps-3pct-gulf-attacks",
+    "time": "2026-12-23 07:13",
+    "title": "中东袭击扩大，油价单日涨超3%：WTI约84美元，布伦特约94美元",
+    "what": "12月22日（周二）：WTI 2月合约美东中午约84.2美元（+3.1%，TheStreet）；布伦特据globaleye24（AI辅助网站、单一来源）结算93.90美元（+3.29美元，+3.6%），WTI结算84.34美元（+3.3%）。周一布伦特结算90.61美元。",
+    "why": "袭击从霍尔木兹扩大到整个海湾和红海：伊朗革命卫队称导弹打击科威特阿里·萨利姆基地的美军爱国者系统（科威特说在拦截，美方未确认损失）；革命卫队称霍尔木兹附近4艘油轮爆炸起火（未证实）；一艘卡塔尔LNG船在海湾受损；胡塞称袭击利雅得沙特阿美（未证实）。伊拉克巴士拉石油公司否认出口中断，称出口照常。",
+    "impact": "油价：90美元以上的风险溢价在加大，美方若报复或海湾港口受损可能再涨（推断）。澳股：Woodside、Santos等能源股受益，航空（澳航）、运输成本承压。A股：油气、油运偏强，航空、化工成本承压（推断）。美股：油价加美债5%压着通胀预期，偏利空成长股。",
+    "tags": [
+      "油价",
+      "宏观"
+    ],
+    "sources": [
+      {
+        "name": "GlobalEye24（结算价，单一来源）",
+        "url": "https://globaleye24.com/news/oil-jumps-as-brent-settles-at-93-90-6566"
+      },
+      {
+        "name": "TheStreet（WTI盘中）",
+        "url": "https://pro.thestreet.com/stock-market-today/2026-12-22"
+      },
+      {
+        "name": "FinancialMarkets（巴士拉、科威特）",
+        "url": "https://www.financialmarkets.com/article/iraqs-basra-oil-company-says-exports-never-stopped-brent-has-barely-moved-as-att"
+      },
+      {
+        "name": "3News（革命卫队打击科威特）",
+        "url": "https://3news.com/news/world/iran-guards-patriot-battery-kuwait"
+      }
+    ]
+  },
+  {
     "id": "20261222-chip-stocks-premarket-drop",
     "time": "2026-12-22 23:13",
     "title": "芯片法案冲击传到美股：英伟达盘前跌约4.7%、AMD跌4.8%，纳指100期货跌约1.1%",
