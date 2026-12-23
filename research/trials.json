@@ -63,6 +63,15 @@
    "grid": "director on-market purchase x (4 distance-from-52w-high + 3 prior-month + 3 volatility buckets) x hold 21/5 sessions",
    "main": "four distance buckets, 21 sessions, A$100k-5M/day traded; |t|>=3 both periods, same sign, n>=100, net>0",
    "controls": "same entry date + same bucket + same liquidity tier stocks without a director purchase in the last 63 sessions"
+  },
+  {
+   "round": 112,
+   "file": "study112.py",
+   "registered": "2026-12-23",
+   "trials": 1,
+   "grid": "one threshold (AXJO day return <= -2%), one horizon (5 sessions); models LGB (main), HAR, naive",
+   "main": "median of daily cross-sectional median sqrt(forecast/realised) on drop days >= 1.20 in 2015-2020 and 2021+, and drop-minus-other log difference t >= 2 (date-clustered)",
+   "controls": "all other forecast dates in the same period"
   }
  ]
 }
