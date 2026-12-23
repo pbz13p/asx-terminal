@@ -1,5 +1,34 @@
 [
   {
+    "id": "20261223-china-rare-earth-ban-weighed",
+    "time": "2026-12-23 23:20",
+    "title": "路透独家：中国考虑扩大稀土出口管制、甚至全面禁止，反制美国对华芯片法案",
+    "what": "路透12月23日（墨尔本约21:50）援引两名知情人报道：中国在考虑新的稀土出口限制，可能包括全面禁止出口；还考虑把管制扩大到含中国稀土的外国造芯片设备。路透称无法确定北京是否已决定实施、针对哪些市场。中国商务部周二已威胁采取未具体说明的反制。中美贸易休战下暂停的稀土规则1月10日到期，延期谈判仍在进行。",
+    "why": "美国国会本周通过限制中国获取先进AI芯片和芯片设备的法案（还要求荷兰、日本收紧对华设备出口），等特朗普签字；特朗普周二仍说'再看看'。中国占全球磁材用精炼稀土约91%（IEA 2024），稀土是它最有分量的筹码。",
+    "impact": "澳股：Lynas（LYC）等非中国稀土股可能受追捧（推断，今天澳股收盘后才出的消息，明天开盘看）；美股：MP Materials盘前涨约6%（单一来源），芯片设备股（ASML等）多一层供应风险；A股：稀土板块或受关注，科技股仍看特朗普签不签字（推断）。目前只是'考虑'，不是已宣布的措施。",
+    "tags": [
+      "中美",
+      "澳股",
+      "A股",
+      "美股",
+      "公司"
+    ],
+    "sources": [
+      {
+        "name": "Reuters（Express Tribune 转载）",
+        "url": "https://tribune.com.pk/story/2647029/china-weighs-broader-rare-earth-export-curbs-in-showdown-over-us-chip-bill-sources-say"
+      },
+      {
+        "name": "FXStreet",
+        "url": "https://www.fxstreet.com/news/china-weighs-rare-earth-export-curbs-in-retaliation-for-us-chip-legislation-reuters-202612231008"
+      },
+      {
+        "name": "The Company Chronicle（盘前股价）",
+        "url": "https://thecompanychronicle.com/story/before-the-bell-december-23-2026"
+      }
+    ]
+  },
+  {
     "id": "20261223-ashare-close-chinext-drop2",
     "time": "2026-12-23 19:13",
     "title": "A股双创连跌第二天：创业板收跌2.52%、科创50跌2.67%，近4500只下跌",
