@@ -1,5 +1,88 @@
 [
   {
+    "id": "20261224-overnight",
+    "time": "2026-12-24 07:13",
+    "title": "隔夜市场：美股平淡、芯片股企稳；核心PCE升到3.4%，1月加息概率约83%；油价跌约3%，澳股或平稳开盘",
+    "what": "美股周三（12-23）墨尔本发稿时还没收盘（8:00收），美东下午约1:23道指49,984（+0.4%），盘中标普约+0.4%、纳指约+0.6%（雅虎直播，单一来源）；芯片股止跌，稀土股大涨（MP Materials约+6%、USA Rare Earth约+7%）。11月PCE同比3.8%（预期3.7%），核心PCE同比3.4%、三年来最高；三季度GDP终值4.3%持平。布伦特盘中约90.5–90.8美元（-3%多），WTI约81–82美元；黄金约3,596美元（-0.3%）；10年期美债约5.03%。澳元周三下午约64.86美分。ASX 200周三收涨0.9%（约8,969）。",
+    "why": "特朗普说对伊朗'没有立即行动的打算'，油价回吐5天约13%的涨幅；美国原油库存意外增加80万桶。通胀偏热让市场几乎认定美联储1月加息（CME约83%）。特朗普称芯片法案'可能引发大规模贸易战'，芯片股不再大跌。",
+    "impact": "澳股：今天（平安夜）提前到下午2:10收盘，美股没有大跌，预计平稳开盘（期货点数待核）；能源股（Woodside、Santos）可能跟油价回落，稀土股（Lynas、Iluka）周三已涨5%以上，看中国稀土是否真出手。A股：科技股看特朗普签不签芯片法案。美股：周四提前收盘、周五休市。",
+    "tags": [
+      "隔夜市场"
+    ],
+    "sources": [
+      {
+        "name": "Yahoo Finance 直播",
+        "url": "https://uk.finance.yahoo.com/news/live/stock-market-today-wednesday-december-23-dow-sp-500-nasdaq-090642629.html"
+      },
+      {
+        "name": "FXEmpire（PCE）",
+        "url": "https://www.fxempire.com/forecasts/article/us-pce-inflation-rises-3-8-as-consumer-spending-picks-up-in-november-1654685"
+      },
+      {
+        "name": "FinScans（EIA、油价）",
+        "url": "https://finscans.com/news/2026/12/23/wti-and-brent-slide-as-us-crude-inventories-climb-by-800000"
+      },
+      {
+        "name": "ABC（ASX收盘、澳元）",
+        "url": "https://www.abc.net.au/news/2026-12-23/asx-markets-business-live-news/107530044"
+      }
+    ]
+  },
+  {
+    "id": "20261224-oil-drops-trump-iran",
+    "time": "2026-12-24 07:13",
+    "title": "特朗普称对伊朗'不急于行动'，油价跌3%多、结束5天连涨：布伦特约90.5美元",
+    "what": "12月23日（周三）布伦特盘中跌约3.3–3.6%到90.5–90.8美元，WTI跌约2.8–3.8%到81–82美元（周二结算分别为93.90、84.34美元；周三结算价待核）。此前5天油价累计涨约13%。美国EIA：上周商业原油库存增80万桶到4.233亿桶，汽油、馏分油也增加。",
+    "why": "特朗普周二晚在海湖庄园说：'没有立即的计划，我们不急于做什么'（There is no immediate plan, we're not looking for anything immediate），市场下调美伊直接开战的风险；库存增加也压油价。伊朗革命卫队仍称霍尔木兹有油轮触雷（未证实）。",
+    "impact": "油价：风险溢价回吐一部分，但霍尔木兹、红海袭击没停，仍可能反复（推断）。澳股：Woodside、Santos等能源股可能回落，航空、运输压力减轻。A股：油气、油运可能降温，航空化工成本压力缓和（推断）。美股：油价回落对通胀预期略好。",
+    "tags": [
+      "油价",
+      "宏观"
+    ],
+    "sources": [
+      {
+        "name": "Inquisitr（特朗普原话）",
+        "url": "https://www.inquisitr.com/oil-prices-fall-trump-iran-strike-plan/"
+      },
+      {
+        "name": "FinScans（EIA）",
+        "url": "https://finscans.com/news/2026/12/23/wti-and-brent-slide-as-us-crude-inventories-climb-by-800000"
+      },
+      {
+        "name": "Invezz",
+        "url": "https://invezz.com/news/2026/12/23/oil-price-today-brent-holds-near-91-midday-hormuz-mines-eia-trump/"
+      }
+    ]
+  },
+  {
+    "id": "20261224-trump-chip-bill-trade-war",
+    "time": "2026-12-24 07:13",
+    "title": "特朗普：对华芯片法案'可能引发大规模贸易战甚至更糟'，彭博解读偏向否决，1月1日前要表态",
+    "what": "12月23日（周三）一早，特朗普给《华尔街日报》发短信说法案'可能引发大规模贸易战，甚至更糟'，正在'仔细研究'，还没说签还是否决；他周二说只该卡住英伟达Blackwell和'未来最顶级的芯片'，'其他都卖给他们'。按宪法10天（不算周日）算，最晚1月1日要否决，否则自动生效（stockanalysis 自己算的）。",
+    "why": "法案参议院一致、众议院331-0通过；中方威胁反制，路透称北京在考虑扩大甚至全面禁止稀土出口；中美贸易休战1月10日到期。即使否决，1月3日民主党接掌国会后可能重新通过，两党票数足以推翻否决。",
+    "impact": "美股：芯片股周三止跌（英伟达约+0.8%），设备股（应用材料、泛林约-1.9%）仍弱；A股：特朗普倾向否决对科技股是缓和信号，但1月1日前仍有反复（推断）；澳股：稀土股（Lynas）走势跟着中方是否出手稀土管制走。",
+    "tags": [
+      "中美",
+      "美股",
+      "A股",
+      "公司"
+    ],
+    "sources": [
+      {
+        "name": "StockAnalysis（转述WSJ、彭博）",
+        "url": "https://stockanalysis.com/news/trump-chip-export-bill-trade-war-veto/"
+      },
+      {
+        "name": "Yahoo Finance",
+        "url": "https://finance.yahoo.com/markets/article/trump-signals-hesitation-over-signing-chip-export-control-bill-230811228.html"
+      },
+      {
+        "name": "CNBC",
+        "url": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html"
+      }
+    ]
+  },
+  {
     "id": "20261223-china-rare-earth-ban-weighed",
     "time": "2026-12-23 23:20",
     "title": "路透独家：中国考虑扩大稀土出口管制、甚至全面禁止，反制美国对华芯片法案",
