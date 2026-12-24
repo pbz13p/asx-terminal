@@ -1,34 +1,5 @@
 [
   {
-    "id": "20261225-overnight",
-    "time": "2026-12-25 10:13",
-    "title": "隔夜市场：美股平安夜半日市、周三英伟达反弹4.4%带标普+0.8%；油价回落到约90美元；澳股休市到29日",
-    "what": "周三（12-23）美股全天：道指+0.7%至50106、标普+0.8%至7378、纳指约+1.1%（AP），英伟达+4.4%，10年期美债5.02%。周四平安夜半日市（美东13点收），通讯社收盘数待核；今天（25日）美股、澳股休市，A股照常开市。布伦特周三跌3.2%至88.45美元（AP），周四在90美元附近窄幅；金价约3600–3640美元（来源有出入）；澳元约0.651（单一来源）。",
-    "why": "周二芯片法案引发的芯片股抛售后反弹；中美釜山休战延长到2027-07-10；特朗普称对伊朗'不急于行动'压低油价；11月PCE同比3.8%略高于预期，市场押注1月加息。",
-    "impact": "节日成交清淡、波动小。A股今天开市，关注芯片法案（特朗普1月1日前表态）和稀土反制传闻对科技股的影响；澳股按ASX惯例28日（节礼日补假）也休市，29日开市，油价回落利空能源股、利好航空。",
-    "tags": [
-      "隔夜市场",
-      "美股",
-      "澳股",
-      "A股",
-      "油价"
-    ],
-    "sources": [
-      {
-        "name": "AP via WHDH",
-        "url": "https://whdh.com/news/us-stocks-rise-in-their-last-full-day-of-trading-for-the-week/"
-      },
-      {
-        "name": "Eastern Herald",
-        "url": "https://easternherald.com/market/oil-prices-today-brent-90-trump-rules-out-iran-strike/"
-      },
-      {
-        "name": "Trading Economics",
-        "url": "https://tradingeconomics.com/united-states/stock-market"
-      }
-    ]
-  },
-  {
     "id": "20261224-us-china-truce-extended-jul2027",
     "time": "2026-12-24 15:13",
     "title": "中美把釜山贸易休战延长6个月到2027年7月10日（美财长贝森特宣布）",
