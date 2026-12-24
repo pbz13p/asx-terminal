@@ -1,5 +1,29 @@
 [
   {
+    "id": "20261225-trump-will-sign-chip-bill",
+    "time": "2026-12-25 09:13",
+    "title": "特朗普改口：对华AI芯片出口管制法案“我会签”，中方此前称考虑稀土反制",
+    "what": "美东12月24日（周四）特朗普接受NBC电话采访说：“我觉得这个法案会带来很多问题，但我会签。”（路透转载，墨尔本25日早上5点多见报）没给签署日期。法案国会两院一致通过：加强国会对芯片出口的监督、要求芯片追踪防走私、收紧荷兰和日本等盟友的芯片设备出口；英伟达、AMD、博通、ASML被点名可能受影响。周二他还说签了会伤美国芯片业。",
+    "why": "法案两院一致通过，否决很可能被推翻；白宫官员称刚延长6个月的中美贸易休战范围窄、不包括出口管制。中国商务部称法案“严重侵犯他国主权”；路透周三报道中方在考虑扩大稀土出口管制，甚至全面禁止（仅“考虑”，未宣布）。",
+    "impact": "A股：今天中午12:30（墨尔本时间）开盘，国产半导体设备、国产AI芯片可能受追捧，依赖进口设备的芯片链和外需科技股或承压；稀土板块可能因反制预期走强（推断）。美股：周五休市，下周一芯片股（英伟达、AMD、ASML）承压风险上升。澳股：29日才开盘，若中方真出稀土禁令，澳洲稀土股（如Lynas）可能受益（推断）。中美休战延期的利好会被部分抵消。",
+    "tags": [
+      "中美",
+      "公司",
+      "A股",
+      "美股"
+    ],
+    "sources": [
+      {
+        "name": "Reuters（Korea Times 转载）",
+        "url": "https://www.koreatimes.co.kr/world/20261225/trump-says-he-will-sign-law-restricting-chinas-access-to-us-ai-chips-nbc-news-reports"
+      },
+      {
+        "name": "Benzinga（稀土反制报道）",
+        "url": "https://www.benzinga.com/markets/tech/26/12/64400621/china-reportedly-weighs-sweeping-rare-earth-export-ban-in-retaliation-as-trump-warns-chip-bill-could-trigger-large-scale-trade-war"
+      }
+    ]
+  },
+  {
     "id": "20261225-overnight",
     "time": "2026-12-25 07:13",
     "title": "隔夜市场：中美休战延期推动美股平安夜收涨，道指+0.86%、标普7431点；油价企稳约90美元；澳股休市到29日",
