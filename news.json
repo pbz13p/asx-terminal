@@ -1,5 +1,33 @@
 [
   {
+    "id": "20261224-us-china-truce-extended-jul2027",
+    "time": "2026-12-24 15:13",
+    "title": "中美把釜山贸易休战延长6个月到2027年7月10日（美财长贝森特宣布）",
+    "what": "美东12月23日周三（墨尔本24日早上），美财长贝森特和贸易代表格里尔发联合声明：中美同意把釜山贸易休战延长6个月，到期日从明年1月推到2027年7月10日。声明没列具体条款；原协议内容是美方降关税，中方暂停稀土和技术出口管制、恢复买美国大豆、合作管芬太尼前体。中方回应暂未见报道。",
+    "why": "原休战明年1月到期；中国商务部12月17日已说会“进一步延期”，这次美方确认了日期。同时特朗普还在考虑是否否决国会一致通过的对华AI芯片出口管制法案，路透此前报中国在考虑扩大稀土管制作为反制。",
+    "impact": "短期降低1月关税回升的风险，偏利好A股、港股和澳洲矿业/农产品出口；今天澳股收涨0.7%至9027点，铁矿股领涨（福蒂斯丘+6.5%），但澳股涨主要归因隔夜美股和油价回落。芯片法案和稀土反制仍悬而未决（特朗普1月1日前要表态），科技股风险没解除。",
+    "tags": [
+      "中美",
+      "宏观",
+      "A股",
+      "澳股"
+    ],
+    "sources": [
+      {
+        "name": "Investing.com",
+        "url": "https://www.investing.com/news/economy-news/us-and-china-agree-to-sixmonth-trade-truce-extension-bessent-says-5102947"
+      },
+      {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200"
+      },
+      {
+        "name": "ABC News",
+        "url": "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058"
+      }
+    ]
+  },
+  {
     "id": "20261224-overnight",
     "time": "2026-12-24 07:13",
     "title": "隔夜市场：美股平淡、芯片股企稳；核心PCE升到3.4%，1月加息概率约83%；油价跌约3%，澳股或平稳开盘",
