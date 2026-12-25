@@ -1,5 +1,32 @@
 [
   {
+    "id": "20261225-china-vows-countermeasures-astock-tech-drop",
+    "time": "2026-12-25 15:13",
+    "title": "中方警告对美芯片法案“坚决反制”；A股午盘科技股大跌、稀土股逆势涨停",
+    "what": "特朗普24日称会签对华AI芯片出口管制法案（S.6088）后，中国外交部在X上表示该法案“损害双边关系”，否则中方将采取“坚决反制措施”（Interesting Engineering 美东24日晚报道）。25日A股午盘：上证-0.42%、深证成指-1.14%、创业板指-1.52%、科创50-2.54%，超4600只下跌，半天成交约7821亿元；通信设备、半导体、电子元器件领跌，稀土永磁逆势走强（盛和资源、华宏科技涨停），券商保险银行上涨。",
+    "why": "美方签署在即，中方表态升级，但具体反制措施尚未公布；稀土“考虑全面禁止”仍只是报道。媒体把稀土涨主要归因于高盛上调稀土供应缺口预测，A股午评未直接提芯片法案，科技股下跌与法案的关系属推断。",
+    "impact": "A股：下午（墨尔本16:00后）科技成长股或继续承压，稀土、大金融偏强；若中方正式宣布稀土限制，稀土股可能再走强（推断）。澳股：29日开盘，Lynas等稀土股可能受益（推断）。美股：周五休市，下周一英伟达、AMD、ASML等芯片股承压风险上升。",
+    "tags": [
+      "中美",
+      "A股",
+      "公司"
+    ],
+    "sources": [
+      {
+        "name": "Interesting Engineering",
+        "url": "https://interestingengineering.com/ai-robotics/trump-us-chip-export-bill-china-retaliation"
+      },
+      {
+        "name": "澎湃新闻（A股午评）",
+        "url": "https://www.thepaper.cn/newsDetail_forward_34784174"
+      },
+      {
+        "name": "观点网（A股午评）",
+        "url": "https://www.guandian.hk/article/20261225/10107192.html"
+      }
+    ]
+  },
+  {
     "id": "20261225-trump-will-sign-chip-bill",
     "time": "2026-12-25 09:13",
     "title": "特朗普改口：对华AI芯片出口管制法案“我会签”，中方此前称考虑稀土反制",
