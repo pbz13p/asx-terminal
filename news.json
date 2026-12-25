@@ -1,5 +1,30 @@
 [
   {
+    "id": "20261226-overnight",
+    "time": "2026-12-26 07:13",
+    "title": "隔夜市场：圣诞欧美休市无交易；芯片法案仍待特朗普签字（1月1日前），澳股29日开盘",
+    "what": "12月25日（周五）美股、欧股圣诞休市，隔夜没有交易。美股最后收盘仍是12-24：道指+0.86%报50,539，标普+0.71%报7,431，纳指+0.63%报25,187（路透）。油价约90美元（布伦特，周四结算价待核）、黄金约3,650美元（单一来源）、澳元约65美分，都是周四的数。A股周五收跌：创业板-2.18%、科创50-2.25%，稀土逆势涨。截至半岛电视台25日报道，特朗普还没签对华AI芯片出口管制法案（《出口管制现代化法案》），他说“不会否决”，最迟1月1日表态。",
+    "why": "节日休市。中美休战延长到2027-07-10，但不包括出口管制；中方称法案生效就“坚决反制”，稀土禁令目前只是“考虑”，没有宣布。",
+    "impact": "澳股：28日（周一）节礼日补假休市，29日（周二）开盘，到时先看美股周一表现和芯片法案是否签署；稀土股（如Lynas）可能受反制预期带动（推断）。美股：周一恢复交易，芯片股（英伟达、AMD、ASML）是重点。A股：周一开盘，科技股能否止跌看法案和中方反制细节。油价：中东运油船遇袭风险仍在，可能反复（推断）。",
+    "tags": [
+      "隔夜市场"
+    ],
+    "sources": [
+      {
+        "name": "Al Jazeera（芯片法案）",
+        "url": "https://www.aljazeera.com/news/2026/12/25/trump-set-to-sign-bill-seeking-ai-chip-curbs-on-china-what-we-know"
+      },
+      {
+        "name": "Al Jazeera（中方回应）",
+        "url": "https://www.aljazeera.com/news/2026/12/25/china-accuses-us-of-weaponising-trade-as-trump-to-sign-chip-export-bill"
+      },
+      {
+        "name": "Reuters（Spokesman-Review 转载，12-24收盘）",
+        "url": "https://www.spokesman.com/stories/2026/dec/24/wall-street-ends-higher-on-christmas-eve-on-trade-/"
+      }
+    ]
+  },
+  {
     "id": "20261225-astock-close-chinext-down2",
     "time": "2026-12-25 19:13",
     "title": "A股收盘：创业板跌2.18%、科创50跌2.25%，约90只跌停；稀土逆势爆发",
