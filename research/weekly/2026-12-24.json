@@ -1,13 +1,221 @@
 {
   "week_end": "2026-12-24",
   "written": "2026-12-26",
-  "summary": "圣诞周只有 4 个交易日（周四 14:10 提前收盘）。ASX 200 连涨 6 天，周四收 9,026.9，12 月 10 日以来第一次回到 9,000 点以上；本周（12-18 收盘 8,788.3 起）涨 238.6 点、+2.72%。周四原材料 +1.53% 领涨，Fortescue 单日 +6.51%（和中国矿产资源集团谈完铁矿石销售）。RBA 纪要：加息、降息都有可能；美国 11 月 PCE 同比 3.8%、核心 3.4%，三季度 GDP 终值 4.3%。",
+  "summary": "圣诞周只有 4 个交易日（12-24 周四 14:10 提前收盘，12-25、12-28 休市）。ASX 200 连涨 6 天，周四收 9,026.9，12 月 10 日以来第一次回到 9,000 点上方；一周涨 238.6 点、+2.7%，结束了连跌两周。小盘指数 +1.84%，这周没跑赢大盘（之前连续四周跑赢）。11 个板块全部上涨：能源 +3.79%、金融 +3.36% 领涨（上周金融 -4.81%，银行反弹），公用事业 +1.50% 最弱。周四 Fortescue 单日 +6.51%（和中国矿产资源集团谈完铁矿石销售，维持 2027 财年发货指引）。RBA 纪要：利率 4.85% 不变，加息、降息都有可能；美国 11 月 PCE 同比 3.8%、核心 3.4%，三季度 GDP 终值 4.3%（和上次估计一样）。 波动率预测：第 5 周（12-18 预测）因为假期要到 12-29 收盘后才满 5 个交易日，下期周报再报；本期沿用第 4 周数字。",
   "indices": [
     {
       "name": "ASX 200",
       "code": "XJO",
-      "chg": 2.72,
+      "chg": 2.71,
       "last": 9026.9
+    },
+    {
+      "name": "小盘指数",
+      "code": "XSO",
+      "chg": 1.84,
+      "last": null
     }
+  ],
+  "sectors": [
+    {
+      "name": "能源",
+      "chg": 3.79
+    },
+    {
+      "name": "金融",
+      "chg": 3.36
+    },
+    {
+      "name": "必需消费",
+      "chg": 2.81
+    },
+    {
+      "name": "科技",
+      "chg": 2.8
+    },
+    {
+      "name": "地产信托",
+      "chg": 2.69
+    },
+    {
+      "name": "通信",
+      "chg": 2.57
+    },
+    {
+      "name": "原材料",
+      "chg": 2.49
+    },
+    {
+      "name": "可选消费",
+      "chg": 2.23
+    },
+    {
+      "name": "医疗",
+      "chg": 1.78
+    },
+    {
+      "name": "工业",
+      "chg": 1.73
+    },
+    {
+      "name": "公用事业",
+      "chg": 1.5
+    }
+  ],
+  "movers": [
+    {
+      "code": "FMG",
+      "chg": 6.51,
+      "price": null,
+      "note": "Fortescue：12-24 单日涨幅（不是一周）；和中国矿产资源集团谈完铁矿石销售，维持 2027 财年发货指引"
+    },
+    {
+      "code": "OBM",
+      "chg": 5.83,
+      "price": null,
+      "note": "Ora Banda：12-24 单日涨幅（不是一周），原因没写"
+    },
+    {
+      "code": "GEM",
+      "chg": null,
+      "price": null,
+      "note": "G8 Education：12-24 单日跌超过四分之一，收购谈判独家期结束、没签约"
+    }
+  ],
+  "sectors_source": "11 个板块一周涨跌全部由 EODHD 行业指数算（第 111 轮，GitHub Actions run 51897942408，12-18 收盘 → 12-24 收盘）；本周没有黄金板块数字",
+  "movers_note": "本周没拿到一周涨跌排行（smallcaps 没出圣诞周周报，第 111 轮在 quick-study 里读不到波动率跟踪名单，个股排行为空）；上面 3 只是 12-24 单日涨跌（CommBank/AAP、IBTimes），还没用 EODHD 核对。各板块最强 3 只由终端「📅 周报」用 EODHD 现算",
+  "past": [
+    {
+      "date": "2026-12-22",
+      "region": "澳洲",
+      "event": "RBA 12 月会议纪要",
+      "result": "一致决定维持 4.85%；“有的情形需要更紧、有的可能需要放松”，准备好往任一方向调；通胀“仍然太高”、预计 2027 年底前都在 3% 以上；10 月失业率升到 4.9%（RBA 原文）"
+    },
+    {
+      "date": "2026-12-23",
+      "region": "美国",
+      "event": "11 月 PCE、三季度 GDP 终值",
+      "result": "PCE 环比 +0.1%、同比 3.8%（10 月修正为 3.9%）；核心环比 +0.2%、同比 3.4%（10 月 3.3%）；个人消费 +0.4%；三季度 GDP 年化 4.3%，和第二次估计一样（Babypips、AP/Bloomberg；BEA 原文待核）"
+    },
+    {
+      "date": "2026-12-24",
+      "region": "澳洲",
+      "event": "平安夜提前收盘",
+      "result": "ASX 200 +0.65%（+58.4 点）收 9,026.9，连涨第 6 天；原材料 +1.53% 领涨，11 个板块 7 涨；涨 125 只、跌 63 只（CommBank/AAP、ABC）"
+    },
+    {
+      "date": "本周",
+      "region": "大宗",
+      "event": "油价、金价、铁矿石、澳元（12-24 下午）",
+      "result": "布伦特 90.20 美元；金价 3,628 美元/盎司；铁矿石 85.65 美元/吨；澳元 0.6513（ABC、CommBank）"
+    },
+    {
+      "date": "本周",
+      "region": "国际",
+      "event": "中美贸易",
+      "result": "中美同意把釜山贸易协议延长 6 个月到 2027-07-10（ABC）"
+    }
+  ],
+  "next": [
+    {
+      "date": "2026-12-29",
+      "region": "澳洲",
+      "event": "ASX 恢复交易（正常时间）",
+      "note": "CommBank、ABC、IBTimes"
+    },
+    {
+      "date": "2026-12-29",
+      "region": "澳洲",
+      "event": "波动率预测第 5 周（12-18 预测）满 5 个交易日，收盘后出命中率",
+      "note": "voltrack"
+    },
+    {
+      "date": "2026-12-31",
+      "region": "美国",
+      "event": "美联储 12 月会议纪要（美东 30 日 14:00，墨尔本 31 日 06:00）",
+      "note": "Newsquawk"
+    },
+    {
+      "date": "2026-12-31",
+      "region": "中国",
+      "event": "12 月官方 PMI",
+      "note": "Newsquawk"
+    },
+    {
+      "date": "2026-12-31",
+      "region": "澳洲",
+      "event": "ASX 提前到 14:10 收盘；2027-01-01 休市",
+      "note": "ABC、IBTimes"
+    },
+    {
+      "date": "2027-01-06",
+      "region": "澳洲",
+      "event": "11 月 CPI",
+      "note": "ABC"
+    },
+    {
+      "date": "2027-01-13",
+      "region": "美国",
+      "event": "12 月 CPI",
+      "note": "BLS（之前核过）"
+    },
+    {
+      "date": "2027-01-21",
+      "region": "澳洲",
+      "event": "12 月就业数据",
+      "note": "ABS"
+    },
+    {
+      "date": "2027-01-27",
+      "region": "美国",
+      "event": "美联储议息",
+      "note": "Newsquawk"
+    },
+    {
+      "date": "2027-01-27",
+      "region": "澳洲",
+      "event": "四季度 CPI",
+      "note": "InvestingLive（RBA 纪要报道）"
+    },
+    {
+      "date": "2027-02-09",
+      "region": "澳洲",
+      "event": "RBA 议息（14:30 AEDT）",
+      "note": "RBA 日历"
+    }
+  ],
+  "vol_track": {
+    "forecast_date": "2026-12-11",
+    "horizon": "5 天",
+    "n": 198,
+    "hit_25pct": 28.3,
+    "beat_naive": 35.9,
+    "direction": 44.2,
+    "hit_cal": 32.8,
+    "prev_hit_25pct": 45.5,
+    "prev_beat_naive": 53.0,
+    "median_forecast_over_realised": 1.55,
+    "recheck_hit_25pct": 28.8,
+    "h20": {
+      "forecast_date": "2026-11-20",
+      "n": 194,
+      "hit_25pct": 34.0,
+      "beat_naive": 52.6,
+      "direction": 64.4,
+      "median_forecast_over_realised": 1.31
+    },
+    "source": "GitHub Actions market-study run 50314361794（[track] 行）；复核 run 50445253850（第 111 轮）",
+    "note": "第 5 周（12-18 预测）要到 12-29 收盘后才满 5 个交易日，本期沿用第 4 周数字"
+  },
+  "sources": [
+    "https://www.commbank.com.au/articles/newsroom/2026/12/asx-christmas-eve-gain.html",
+    "https://www.abc.net.au/news/2026-12-24/asx-markets-business-news-live-updates-thursday-24-december/107534058",
+    "https://www.ibtimes.com.au/asx-christmas-boxing-day-trading-holiday-2026-1881810",
+    "https://rba.gov.au/monetary-policy/rba-board-minutes/2026/2026-12-08.html",
+    "https://investinglive.com/central-banks/rba-minutes-keep-hikes-and-cuts-in-play-for-2027-cooling-hopes-of-early-easing/",
+    "https://www.babypips.com/news/headline-us-core-pce-november-2026-yearly-rate-q3-gdp",
+    "https://www.advisorperspectives.com/articles/2026/12/23/us-consumer-spending-picks-up-inflation-gauge-slows",
+    "https://www.newsquawk.com/headlines/weekly-economic-calendar-28th---1st-january-2027",
+    "https://www.newsquawk.com/headlines/newsquawk-calendar-of-key-events---january-2027"
   ]
 }
