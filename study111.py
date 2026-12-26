@@ -70,10 +70,32 @@ def main():
                   f"{math.exp(st.median(e)) if e else 0:.2f} | realised differs from cache: {changed}")
     print("[check] codes without fresh bars:", sum(1 for v in fresh.values() if not v))
 
-    f = sorted(Path("research/weekly").glob("*.json"))[-1]
+    files = sorted(Path("research/weekly").glob("*.json"))
+    f = files[-1]
     J = json.loads(f.read_text(encoding="utf-8"))
-    last = J["week_end"]
-    base = (date.fromisoformat(last) - timedelta(days=7)).isoformat()
+    last = os.environ.get("WEEK_END") or J["week_end"]
+    # base = the previous week's last session (2026-12-26: a short week ends on a Thursday, so "last - 7 days" was wrong)
+    prev = [json.loads(g.read_text(encoding="utf-8"))["week_end"] for g in files]
+    prev = [d for d in prev if d < last]
+    base = os.environ.get("WEEK_BASE") or (prev[-1] if prev else (date.fromisoformat(last) - timedelta(days=7)).isoformat())
+    print(f"[week] {base} -> {last}")
+    # weekly % change of every index and sector (percentages only, no index levels or prices in the public log)
+    for label, code in [("ASX 200", "XJO"), ("小盘指数", "XSO")] + list(SECTOR.items()):
+        rows = {r["date"]: r["close"] for r in bars(f"{P.INDEX_SYMBOLS[code]}.INDX") if r.get("close")}
+        w = week_change(rows, base, last)
+        print(f"[week] {label} {code}: {'NO DATA' if w is None else f'{w:+.2f}%'}")
+    # biggest weekly moves among the volatility-tracked stocks (~200 larger names; percentages only)
+    mv = []
+    for c, rows in fresh.items():
+        d = dict(rows)
+        w = week_change(d, base, last)
+        if w is not None:
+            mv.append((w, c))
+    mv.sort()
+    print("[week] tracked stocks up most:", ", ".join(f"{c} {w:+.1f}%" for w, c in mv[::-1][:8]))
+    print("[week] tracked stocks down most:", ", ".join(f"{c} {w:+.1f}%" for w, c in mv[:8]))
+    if J["week_end"] != last:
+        return
     for label, code, said in ([(s["name"], SECTOR[s["name"]], s["chg"]) for s in J.get("sectors") or [] if s["name"] in SECTOR]
                               + [(i["name"], i["code"], i["chg"]) for i in J.get("indices") or []]):
         rows = {r["date"]: r["close"] for r in bars(f"{P.INDEX_SYMBOLS[code]}.INDX") if r.get("close")}
