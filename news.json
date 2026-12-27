@@ -1,5 +1,38 @@
 [
   {
+    "id": "20261228-overnight",
+    "time": "2026-12-28 07:13",
+    "title": "隔夜市场：周末无交易；伊朗称又有4艘油轮触雷（未证实），芯片法案仍未见签署；澳股今天休市、A股照常开盘",
+    "what": "12月26–27日周末全球主要市场休市。美股最后收盘仍是12-24：道指+0.86%报50,539，标普+0.71%报7,431，纳指+0.63%报25,187。油价（Rio Times行情条，时间戳待核）：布伦特约87.9美元、WTI约80.6美元；黄金约3,652美元；澳元待核。周末消息：伊朗革命卫队经官方通讯社IRNA称，12月25–26日（部分报道写27日）又有4艘油轮在霍尔木兹海峡东西两侧触雷起火，称其'走私石油'，未说船名，没有独立证实。截至搜到的报道，特朗普还没签对华AI芯片出口管制法案（他12-24说会签）；中国商务部12-25称法案实施会给全球供应链造成'大规模混乱'、美方承担全部责任，稀土反制仍未宣布具体措施。",
+    "why": "节日周末休市；中东海上冲突持续，伊朗宣称加强海峡管控；芯片法案签署期限约在元旦前后。",
+    "impact": "澳股：今天（28日）节礼日补假休市，周二开盘，先看美股今晚芯片股和法案是否签署，稀土股（如Lynas）受中方反制预期影响（推断）。A股：今天照常开盘，11月工业企业利润只增4.9%和芯片法案是主要压力（推断）。油价：周末触雷消息若被证实，今晚开盘可能反弹（推断）。美股：今晚恢复交易，元旦（周五）休市；本周看美联储12月会议纪要（美东30日）和中国12月PMI（北京时间31日9:30，预期49.5）。",
+    "tags": [
+      "隔夜市场"
+    ],
+    "sources": [
+      {
+        "name": "The Nation（伊朗称4艘油轮触雷）",
+        "url": "https://www.nation.com.pk/27-Dec-2026/iran-says-four-oil-tankers-hit-mines-near-strait-hormuz"
+      },
+      {
+        "name": "Türkiye Today（触雷细节）",
+        "url": "https://www.turkiyetoday.com/region/four-oil-tankers-struck-by-naval-mines-near-strait-of-hormuz-iran-says-3235364"
+      },
+      {
+        "name": "SCMP（中方警告芯片法案）",
+        "url": "https://www.scmp.com/economy/china-economy/article/3379365/china-warns-global-supply-chain-chaos-if-trump-implements-chip-export-control-bill"
+      },
+      {
+        "name": "Rio Times（本周日程、油金行情）",
+        "url": "https://www.riotimesonline.com/key-market-events-for-the-week-of-december-28-january-1-2027/"
+      },
+      {
+        "name": "Seeking Alpha（12-24美股收盘）",
+        "url": "https://seekingalpha.com/news/4535076-wall-street-dow-sp500-nasdaq"
+      }
+    ]
+  },
+  {
     "id": "20261227-china-industrial-profits-nov",
     "time": "2026-12-27 13:15",
     "title": "中国11月工业企业利润同比只增4.9%，比10月的20.1%大幅放缓；1—11月累计增14.8%",
