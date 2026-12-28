@@ -1,5 +1,30 @@
 [
   {
+    "id": "20261229-overnight",
+    "time": "2026-12-29 07:13",
+    "title": "隔夜市场：美国空袭古巴+芯片法案拖累，美股午后小跌、纳指约-0.5%；黄金跌1.2%、WTI跌破80美元；澳股今天节后首开",
+    "what": "美股12月28日（周一）还在交易，墨尔本早上8点收盘。截至美东下午2:16（雅虎）：道指-0.06%报50,507，标普500-0.24%报7,413，纳指-0.54%报25,052，罗素2000-0.41%，VIX升6%至15.8；早盘跌得更多（上午10点道指-0.28%、纳指约-0.75%）。英伟达早盘跌约2%，美光、闪迪开盘跌超4%，航空股跌超2%；美国稀土股（MP Materials、USA Rare Earth）上涨。WTI-1.2%报79.95美元，布伦特约88美元（上午数）；黄金-1.24%报3,601.5美元；10年期美债5.03%；比特币-3.4%。澳元待核（上周约65美分）。",
+    "why": "美军凌晨空袭古巴哈瓦那港军事设施，白宫称暂无进一步打击计划，避险情绪午后缓和；特朗普让对华AI芯片出口管制法案不签字自动生效（约1月初），芯片股承压、市场押注中方稀土反制。油价因古巴不是产油大国，冲高约1美元后回落。",
+    "impact": "澳股：今天（周二）节后首个交易日，美股跌幅不大，预计小幅低开或平开（推断，ASX期货数待核）；金矿股可能受金价跌1.2%拖累，能源股受油价走弱压制，稀土股（如Lynas）或受中方反制预期带动（推断）。A股：科技股继续看芯片法案和中方反制细节，稀土偏强（推断）。美股：本周还有美联储会议纪要（美东30日）、元旦周五休市。",
+    "tags": [
+      "隔夜市场"
+    ],
+    "sources": [
+      {
+        "name": "Yahoo Finance（美股直播，截至美东14:16）",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-monday-december-28-dow-sp-500-nasdaq-cuba-strike-143308358.html"
+      },
+      {
+        "name": "Foreign Policy Journal（早盘数据）",
+        "url": "https://www.foreignpolicyjournal.com/2026/12/28/dow-jones-industrial-average-djia-slips-as-us-strike-on-cuba-rattles-wall-street/"
+      },
+      {
+        "name": "Business Recorder/Reuters（油价）",
+        "url": "https://www.brecorder.com/news/40455589/oil-futures-stabilise-after-spike-from-us-strike-on-cuba"
+      }
+    ]
+  },
+  {
     "id": "20261228-us-strike-cuba-havana",
     "time": "2026-12-28 21:13",
     "title": "美国空袭古巴哈瓦那港军事设施；纳指期货跌1.2%、标普期货跌0.6%，油价基本没动",
