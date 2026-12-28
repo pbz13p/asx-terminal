@@ -1,5 +1,34 @@
 [
   {
+    "id": "20261228-trump-chip-bill-law-no-signature",
+    "time": "2026-12-28 11:13",
+    "title": "特朗普改口：对华AI芯片管制法案不签字也不否决，1月1日前自动生效；美股期货开盘走低",
+    "what": "美东12月27日（周日，墨尔本28日早上）特朗普在Truth Social发文：'我会让这项错误的立法通过，但不会签字'，三天前他还说会签。按路透，法案约在1月1日自动成为法律，由商务部执行。内容：禁止向中国出售英伟达Blackwell等最先进芯片（H200等仍可申请许可、需提前15天通知国会），要求追踪芯片防走私，并施压荷兰、日本等盟友限制对华卖芯片设备。彭博：东京时间8:22（墨尔本10:22）标普500期货-0.3%、纳指100期货-0.4%；布油约91美元、WTI跌0.7%至80.40，金价-0.2%至3,631.7。",
+    "why": "国会两院一致通过（众议院331-0），否决大概率被推翻；特朗普称法案伤害对华关系，并称中国原本准备加倍采购美国农产品的大单'没了'（北京尚未宣布取消任何采购）。",
+    "impact": "芯片股（英伟达、芯片设备、台积电/韩国芯片）承压；中方此前警告'坚决反制'，路透报其考虑扩大甚至全面禁止稀土出口——若落地，A股稀土股或继续受捧、科技股承压，澳股稀土股（如Lynas）可能受益；美国大豆、玉米等农产品期货有风险。A股今天12:30（墨尔本时间）开盘，澳股今天休市、明天开。",
+    "tags": [
+      "中美",
+      "美股",
+      "A股",
+      "澳股",
+      "公司"
+    ],
+    "sources": [
+      {
+        "name": "Reuters（via Investing.com）",
+        "url": "https://www.investing.com/news/politics-news/trump-says-he-will-let-exportcontrol-bill-become-law-without-his-signature-5104212"
+      },
+      {
+        "name": "Bloomberg（via swissinfo）",
+        "url": "https://www.swissinfo.ch/eng/us-stock-futures-dip-on-chip-concerns,-oil-slips:-markets-wrap/92602665"
+      },
+      {
+        "name": "investingLive",
+        "url": "https://investinglive.com/stocks/no-veto-from-trump-china-chip-curbs-set-to-become-law-despite-his-farm-warning/"
+      }
+    ]
+  },
+  {
     "id": "20261228-overnight",
     "time": "2026-12-28 07:13",
     "title": "隔夜市场：周末无交易；伊朗称又有4艘油轮触雷（未证实），芯片法案仍未见签署；澳股今天休市、A股照常开盘",
