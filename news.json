@@ -1,5 +1,42 @@
 [
   {
+    "id": "20261230-overnight",
+    "time": "2026-12-30 07:13",
+    "title": "隔夜市场：特朗普称空袭古巴是“第一阶段”，美股午后续跌、纳指约-0.7%；黄金再跌1.2%、WTI约79美元；A股小涨、澳股周二七连涨",
+    "what": "美股12月29日（周二）墨尔本早上8点才收盘。截至美东下午2:11（雅虎）：道指-0.12%报50,423，标普500-0.46%报7,385，纳指-0.69%报24,918，罗素2000-0.44%，VIX 15.8。周一终盘：道指-0.11%报50,482、标普-0.16%报7,419、纳指-0.38%报25,091，芯片股反弹（费城半导体+0.84%、ASML+4.3%），美国稀土股大涨（USA Rare Earth+13%）。商品（美东下午）：WTI 78.88美元（-1.3%），布伦特约88–90美元（各来源不一）；黄金3,558.5美元（-1.24%，连跌两天）；10年期美债5.07%；比特币约4.79万美元（-1.35%）。A股周二收：上证+0.25%报3562.50，创业板+0.23%，科创50+0.38%（午盘曾+1.85%），成交1.16万亿元。澳股周二节后首日据报道收涨、七连涨，银行抵消铁矿股下跌（点数、澳元待核）。",
+    "why": "雅虎报道特朗普称空袭古巴是改变古巴的“第一阶段”，暗示可能升级；古巴已断绝剩余外交关系，美国暂停航空公司进入古巴领空，但市场反应总体平淡。对华AI芯片出口管制法案约1月1日自动生效，中方称“坚决反制”，稀土禁令仍只是“考虑”、未宣布。CME显示约八成多押注美联储1月加息，美债收益率上行压金价；油价受霍尔木兹周一又有两艘油轮在阿曼附近被击中支撑，但没能走高。",
+    "impact": "澳股：美股小跌，今天（周三）可能小幅低开（推断，ASX期货数待核）；金矿股受金价连跌拖累，能源股看油价，稀土股（如Lynas）继续受中方反制预期影响（推断）。A股：今天看芯片法案临近生效和中方反制细节，明天（31日）9:30公布12月PMI。美股：美东30日下午2点公布美联储12月会议纪要，元旦（周五）休市。油价：霍尔木兹袭击和伊朗拒谈，可能反复（推断）。",
+    "tags": [
+      "隔夜市场"
+    ],
+    "sources": [
+      {
+        "name": "Yahoo Finance（美股直播，截至美东14:11）",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-tuesday-december-29-dow-sp-500-nasdaq-123917494.html"
+      },
+      {
+        "name": "FinChannel（周一收盘）",
+        "url": "https://finchannel.com/wall-street-ends-lower-after-cuba-strikes-as-chip-stocks-recover/146353/american-business-trends/stock-prices/2026/12/"
+      },
+      {
+        "name": "TechFlow（周一芯片、稀土股）",
+        "url": "https://www.techflowpost.com/en-US/article/36444/us-stocks-dec-29-cuba-strike-stocks-dip-sox-turns-higher-asml-up-4-crml-surges-19"
+      },
+      {
+        "name": "Business Recorder/Reuters（油价、霍尔木兹）",
+        "url": "https://www.brecorder.com/news/40455779/oil-prices-steady-though-hormuz-tanker-attacks-revive-some-supply-concerns"
+      },
+      {
+        "name": "A股大师（A股收盘）",
+        "url": "https://agudashi.com/2026-12-29-close/"
+      },
+      {
+        "name": "QNC News（澳股七连涨）",
+        "url": "https://qncnews.com/2026/12/29/australian-shares-close-higher-for-a-seventh-straight-session-as-banks-offset-iron-ore-falls/"
+      }
+    ]
+  },
+  {
     "id": "20261229-overnight",
     "time": "2026-12-29 07:13",
     "title": "隔夜市场：美国空袭古巴+芯片法案拖累，美股午后小跌、纳指约-0.5%；黄金跌1.2%、WTI跌破80美元；澳股今天节后首开",
