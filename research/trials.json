@@ -72,6 +72,15 @@
    "grid": "one threshold (AXJO day return <= -2%), one horizon (5 sessions); models LGB (main), HAR, naive",
    "main": "median of daily cross-sectional median sqrt(forecast/realised) on drop days >= 1.20 in 2015-2020 and 2021+, and drop-minus-other log difference t >= 2 (date-clustered)",
    "controls": "all other forecast dates in the same period"
+  },
+  {
+   "round": 113,
+   "file": "study113.py",
+   "registered": "2026-12-30",
+   "trials": 1,
+   "grid": "one alternative (drop exp(s2/2): report the lognormal median), one horizon (5 sessions); models LGB (main), HAR",
+   "main": "in 2015-2020 and 2021+: pooled +/-25% hit rate of median version minus mean version >= 5.0 points AND beat-naive share not worse by more than 0.5 points",
+   "controls": "same forecasts with the + s2/2 term (current live version); naive hit printed for reference"
   }
  ]
 }
