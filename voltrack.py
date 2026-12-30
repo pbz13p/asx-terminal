@@ -85,10 +85,18 @@ def realised(code, day, h, cache=None):
     return math.sqrt(s / h * 252) * 100
 
 
-def score_items(items, h, real, calib=None):
+# round 113 (2026-12-30): history says the model reports the lognormal MEAN (exp(s2/2)); the median version hit
+# +10 points. Frozen factor exp(-s2/4) in volatility units, s2 = 1.257 (LGB, 2021 on). Shadow only, 5-day only,
+# for weeks forecast after MED_FROM (out-of-sample). The official hit rate is unchanged.
+MED_FACTOR = 0.730
+MED_FROM = "2026-12-30"
+
+
+def score_items(items, h, real, calib=None, med=None):
     """real(code) -> realised vol or None. Returns the hit counts for horizon h.
-    calib: frozen round-107 factor; when given, also the shadow hit rate of forecast x calib ("hit_cal")."""
-    n = hit = hitc = beat = dn = dok = 0
+    calib: frozen round-107 factor; when given, also the shadow hit rate of forecast x calib ("hit_cal").
+    med: frozen round-113 factor; when given, shadow hit / beat-naive of forecast x med ("hit_med", "beat_med")."""
+    n = hit = hitc = beat = dn = dok = hitm = beatm = 0
     for it in items:
         f, nv = it.get(f"vol{h}"), it.get(f"naive_vol{h}")
         y = real(it["code"])
@@ -98,6 +106,10 @@ def score_items(items, h, real, calib=None):
         hit += abs(f / y - 1) <= HIT_BAND
         if calib:
             hitc += abs(f * calib / y - 1) <= HIT_BAND
+        if med:
+            hitm += abs(f * med / y - 1) <= HIT_BAND
+            if nv:
+                beatm += abs(math.log(f * med / y)) < abs(math.log(nv / y))
         if nv:
             beat += abs(math.log(f / y)) < abs(math.log(nv / y))
             if f != nv and y != nv:
@@ -109,6 +121,9 @@ def score_items(items, h, real, calib=None):
          "direction": round(100 * dok / dn, 1) if dn else None}
     if calib:
         r["hit_cal"] = round(100 * hitc / n, 1)
+    if med:
+        r["hit_med"] = round(100 * hitm / n, 1)
+        r["beat_med"] = round(100 * beatm / n, 1)
     return r
 
 
@@ -122,7 +137,8 @@ def score(T, cache=None):
         for h in HORIZONS:
             if str(h) in sc:
                 continue
-            r = score_items(W["items"], h, lambda c_: realised(c_, day, h, cache), c)
+            m = MED_FACTOR if h == 5 and day > MED_FROM else None
+            r = score_items(W["items"], h, lambda c_: realised(c_, day, h, cache), c, m)
             if r:
                 sc[str(h)] = r
     return T

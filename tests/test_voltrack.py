@@ -59,3 +59,11 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
+def test_median_shadow_round113():
+    import voltrack as v
+    items = [{"code": "A", "vol5": 100.0, "naive_vol5": 60.0}]
+    r = v.score_items(items, 5, lambda c: 73.0, None, v.MED_FACTOR)
+    assert r["hit"] == 0.0 and r["hit_med"] == 100.0 and r["beat_med"] == 100.0
+    assert "hit_med" not in v.score_items(items, 5, lambda c: 73.0)
