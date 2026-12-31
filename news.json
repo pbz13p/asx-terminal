@@ -1,5 +1,37 @@
 [
   {
+    "id": "20261231-oil-jumps-houthi-riyadh",
+    "time": "2026-12-31 15:13",
+    "title": "胡塞武装威胁利雅得摩天楼、特朗普考虑再打伊朗，油价亚洲盘反弹约3.6%：布伦特87.4、WTI 79.2美元",
+    "what": "12月31日（周四）亚洲盘，布伦特涨3.6%至87.37美元、WTI涨3.7%至79.15美元（阿联酋时间7:54，即墨尔本14:54，The National）；墨尔本13:13左右布伦特约86.4美元（+2.4%）。基本收复周三约3%的跌幅。起因：胡塞武装要求民众“立即撤离”利雅得法赫德国王路54层的Al Majdoul大楼，称其为目标；沙特当局发出危险警报，约10分钟后解除，法新社记者听到爆炸声，原因和损失不明。胡塞还称周三深夜袭击了沙特4处设施（延布以东阿美泵站、纳季兰、吉赞），吉赞炼厂附近一艘油轮据报被不明飞行物击中。",
+    "why": "沙特供应风险重新被关注；Axios和路透称特朗普周三在海湖庄园与国安团队开会，考虑恢复对伊朗的大规模军事打击、逼伊朗回到谈判桌，尚无决定。年末假期成交清淡，涨跌可能被放大。",
+    "impact": "油价：中东风险溢价回升，若美国真恢复打击伊朗，可能继续涨（推断）。澳股：今天年末最后一天据Grafa报道约跌0.5%，能源股（Woodside、Santos）可能相对抗跌（推断）。美股：今晚年内最后一个交易日，油价上涨叠加美联储纪要偏鹰，通胀和加息担忧加重（推断）。A股：今天影响有限，明天元旦休市。",
+    "tags": [
+      "油价",
+      "宏观",
+      "澳股",
+      "美股"
+    ],
+    "sources": [
+      {
+        "name": "The National",
+        "url": "https://www.thenationalnews.com/business/energy/2026/12/31/oil-rises-2-after-houthi-threat-to-riyadh-tower-on-final-trading-day-of-2026/"
+      },
+      {
+        "name": "investingLive",
+        "url": "https://investinglive.com/commodities/oil-rises-more-than-2-as-riyadh-alert-puts-saudi-supply-risk-back-in-focus/"
+      },
+      {
+        "name": "TradingKey（via HK MoneyClub，特朗普考虑打伊朗）",
+        "url": "https://www.hkmoneyclub.com/en/2026/12/31/oil-prices-jump-over-3-as-trump-considers-resuming-military-strikes-on-iran/"
+      },
+      {
+        "name": "Grafa（澳股收盘，标题）",
+        "url": "https://grafa.com/en/news/australia/asx-slides-0-5-on-final-day-of-2026"
+      }
+    ]
+  },
+  {
     "id": "20261231-overnight",
     "time": "2026-12-31 07:13",
     "title": "隔夜市场：美联储纪要偏鹰、AI股走弱，美股午后跌约1%；WTI跌3.3%至76美元；黄金约3537、澳元64.9美分",
