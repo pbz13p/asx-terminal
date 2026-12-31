@@ -1,5 +1,62 @@
 [
   {
+    "id": "20261231-us-copper-tariff-15pct",
+    "time": "2026-12-31 21:13",
+    "title": "美国对进口精炼铜征15%关税（1月1日起、2028年升到30%），铜价暴涨：COMEX最高+18%、伦铜+8.5%；特朗普同时签署禁售中国汽车法",
+    "what": "特朗普美东12月30日（周三）签署公告，依据232条款（国家安全），2027年1月1日起对进口精炼铜（含铜合金）征15%关税，2028年1月1日升到30%；铜衍生品范围商务部几周内另提。没公布豁免名单。31日亚洲盘：COMEX铜盘中最高涨约18%，首尔时间16点约6.28美元/磅（+13.9%）；伦铜三个月最高+8.5%至约13,030美元/吨；上海铜主力一度涨停（99,700元）。白宫官员称特朗普同日签署法律，禁止中资持股25%以上车企在美进口、销售和制造汽车（点名比亚迪、吉利、蔚来、小鹏、小米），可延到2042年，中方称“不公平”。",
+    "why": "2025年2月启动的铜进口国家安全调查落地，商务部长卢特尼克建议征税；美国每年进口约100万吨精炼铜，此前2025年8月对半成品铜已征50%但不含精炼铜。",
+    "impact": "铜价：美国和伦敦价差拉大，全球铜流向重塑。澳股：澳洲铜多以精矿运往亚洲冶炼厂，直接冲击小，但铜价大涨对BHP、Sandfire等铜矿股偏利好（分析师观点，推断）；智利、秘鲁、加拿大受直接冲击。A股：铜价上涨利好铜矿股，但汽车禁令对比亚迪等出海车企是长期利空，A股元旦休市、1月5日开盘（推断）。美股：今晚年内最后一个交易日，铜相关股可能受捧。",
+    "tags": [
+      "宏观",
+      "中美",
+      "公司",
+      "澳股",
+      "A股"
+    ],
+    "sources": [
+      {
+        "name": "The National",
+        "url": "https://www.thenationalnews.com/business/markets/2026/12/31/copper-surges-as-trump-imposes-15-tariff-and-signs-chinese-car-ban-into-law/"
+      },
+      {
+        "name": "Reuters（via Investing.com，市场反应）",
+        "url": "https://www.investing.com/news/forex-news/reaction-to-us-imposing-import-tariffs-on-refined-copper-5108465"
+      },
+      {
+        "name": "Seoul Economic Daily",
+        "url": "https://en.sedaily.com/world/2026/12/31/copper-futures-surge-18-percent-as-trump-imposes-15-percent"
+      }
+    ]
+  },
+  {
+    "id": "20261231-oil-jumps-5pct-iran-strike-report",
+    "time": "2026-12-31 21:13",
+    "title": "更新：纽约时报称特朗普“认真考虑”恢复对伊朗大规模打击，油价涨幅扩大到约5.6%：布伦特89、WTI 80.7美元；美股期货跌约0.5%",
+    "what": "12月31日欧洲早盘（oilprice 美中部时间3:28，墨尔本20:28）：布伦特+5.57%报89.02美元、WTI+5.74%报80.74美元，收复周三3.3%的跌幅；2026年布伦特全年涨超40%、WTI涨超30%，均为2021年以来最大。彭博：标普500期货-0.4%、纳指100期货-0.5%、道指期货-0.5%，标普或连跌4天（全年仍+7.1%）；10年期美债升6个基点到5.13%；现货黄金+1%约3,561美元。伊朗官方媒体称军方说又有7艘油轮在霍尔木兹触雷起火，路透无法核实。",
+    "why": "纽约时报引美以官员称特朗普认真考虑恢复对伊朗大规模军事打击，尚未决定（今年数次考虑后收手）；胡塞威胁利雅得大楼并称袭击沙特能源设施（沙特未证实）。但美国原油库存意外增加500万桶，限制涨幅。",
+    "impact": "油价：若真打伊朗可能继续涨，若再次收手可能回吐（推断）。美股：今晚年内最后一个交易日，油价、美债收益率5.13%和美联储加息预期一起压估值，科技股承压（推断）。澳股：明天元旦休市，1月2日（周五）开盘，能源股（Woodside、Santos）相对受益、高估值股承压（推断）。A股：元旦休市，1月5日开盘。",
+    "tags": [
+      "油价",
+      "宏观",
+      "美股",
+      "黄金"
+    ],
+    "sources": [
+      {
+        "name": "OilPrice.com（转路透）",
+        "url": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Jump-45-as-Trump-Weighs-New-Iran-Strikes.html"
+      },
+      {
+        "name": "Bloomberg（via swissinfo）",
+        "url": "https://www.swissinfo.ch/eng/oil-jolt-weighs-on-stocks-and-bonds-into-year-end:-markets-wrap/92616744"
+      },
+      {
+        "name": "Axios",
+        "url": "https://www.axios.com/2026/12/30/trump-iran-meeting-national-security-team"
+      }
+    ]
+  },
+  {
     "id": "20261231-astock-yearend-close",
     "time": "2026-12-31 19:13",
     "title": "A股2026年收官日普涨：深证成指涨1.68%、沪指重回3610点；全年沪指跌9%、创业板跌30%",
@@ -6218,3 +6275,4 @@
     ]
   }
 ]
+
