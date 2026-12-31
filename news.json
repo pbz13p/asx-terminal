@@ -1,5 +1,38 @@
 [
   {
+    "id": "20270101-overnight",
+    "time": "2027-01-01 07:13",
+    "title": "隔夜市场：油价涨约6%、美债升到约5.2%，美股年末最后一天跌约1.2%；铜因关税涨约10%；澳股周五开盘",
+    "what": "美股12月31日墨尔本早上8点才收盘，截至美东约12:50–13:30（Benzinga/雅虎）：道指-1.1%约49,425，标普500 -1.2%约7,245，纳指综合-1.4%约24,382，罗素2000 -1.4%，VIX升11%至18.7；标普或连跌4天，全年约+5.8%（午盘数，各来源5.8%–7%不一）。WTI +5.7%报80.70美元，布伦特+6.5%报89.79美元；黄金+1.6%报3,590美元；10年期美债5.18%–5.20%、2年期4.96%；COMEX铜+9.9%报6.02美元/磅，Freeport约+12%；JetBlue约-11%。澳股周四缩短交易：ASX200约-0.9%报8,994.5（单一来源标题，待核），中午时全年约+3.2%；澳元64.74美分（周四中午）。",
+    "why": "纽约时报称特朗普认真考虑恢复对伊朗大规模打击（尚未决定），伊朗称又有7艘油轮在霍尔木兹触雷（未核实），油价大涨；油价叠加美联储纪要偏鹰推高美债收益率、压估值；美国对进口精炼铜征15%关税1月1日生效推高铜价。对华AI芯片出口管制法约1月1日生效，彭博报道中方顾问称先采取“小步、可控”的预警措施，具体反制未宣布。",
+    "impact": "澳股：今天元旦休市，1月2日（周五）开盘预计低开（推断，期货数待核）；能源（Woodside、Santos）、铜矿、金矿相对抗跌，科技、高估值和航空（Qantas）承压（推断）。A股：休市到1月5日，看中方反制和稀土（2025年10月暂停的稀土管制1月10日到期）。美股：周五休市，1月4日恢复。油价：打不打伊朗是关键，若再次收手可能回吐（推断）。",
+    "tags": [
+      "隔夜市场"
+    ],
+    "sources": [
+      {
+        "name": "Benzinga（美东12:50）",
+        "url": "https://www.benzinga.com/markets/equities/26/12/64537621/stock-market-today-copper-tariff-oil-iran-sp500-final-day-2026"
+      },
+      {
+        "name": "Yahoo Finance（美股直播）",
+        "url": "https://finance.yahoo.com/markets/live/stock-market-today-thursday-december-31-dow-sp-500-nasdaq-final-trading-day-123612599.html"
+      },
+      {
+        "name": "AAP（via Michael West，澳股午盘、澳元）",
+        "url": "https://michaelwest.com.au/aussie-bourse-to-end-the-year-higher-but-not-by-much-aap"
+      },
+      {
+        "name": "Swingfolio（澳股收盘，标题）",
+        "url": "https://swingfolio.com/daily/2026-12-31/afternoon"
+      },
+      {
+        "name": "AI Weekly（转彭博，中方应对）",
+        "url": "https://aiweekly.co/alerts/china-plans-early-warning-response-to-us-chip-law-advisers-say"
+      }
+    ]
+  },
+  {
     "id": "20261231-us-copper-tariff-15pct",
     "time": "2026-12-31 21:13",
     "title": "美国对进口精炼铜征15%关税（1月1日起、2028年升到30%），铜价暴涨：COMEX最高+18%、伦铜+8.5%；特朗普同时签署禁售中国汽车法",
