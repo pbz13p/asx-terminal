@@ -1,5 +1,32 @@
 [
   {
+    "id": "20270101-trump-iran-nothing-imminent",
+    "time": "2027-01-01 17:13",
+    "title": "特朗普称打伊朗“没有迫在眉睫”，伊朗外长称“准备好打仗”但筹备地区会谈；周四油价涨约6%的战争溢价可能回吐",
+    "what": "美东12月31日晚（墨尔本1月1日中午前后）特朗普在海湖庄园跨年晚会前对记者说：“没有迫在眉睫的（打击），但伊朗在捣乱。”他对Axios称还没决定是否恢复大规模打击。伊朗外长阿拉格齐周四晚说：“别威胁我们，我们比任何时候都准备好打仗。”外交部发言人称几天内主办地区国家会议，Axios称卡塔尔、土耳其、沙特、埃及、巴基斯坦外长周日访问德黑兰。伊朗官方媒体称阿巴斯港、格什姆岛周五凌晨有爆炸声，美国军方称“美国没有打击”，未证实。阿曼苏哈尔以北9海里一艘油轮被不明飞行物击中（UKMTO）。",
+    "why": "周四油价大涨（布伦特约89.8、WTI约80.7美元）主要因纽约时报称特朗普认真考虑再打伊朗；现在他语气放软，地区外交在推进。",
+    "impact": "油价：美国时间周日晚开盘，若没有新袭击，周四涨幅可能部分回吐（推断），但霍尔木兹触雷、油轮遇袭仍在，可能反复。澳股：1月2日（周五）开盘，能源股（Woodside、Santos）的战争溢价可能收窄，航空和高估值股压力减轻（推断）。A股：休市到1月5日。美股：周五休市，1月4日恢复。",
+    "tags": [
+      "油价",
+      "宏观",
+      "澳股"
+    ],
+    "sources": [
+      {
+        "name": "Iran International（直播）",
+        "url": "https://www.iranintl.com/en/liveblog/202612267802"
+      },
+      {
+        "name": "Al Jazeera",
+        "url": "https://www.aljazeera.com/news/2027/1/1/iranian-foreign-minister-says-tehran-ready-for-war-as-us-mulls-next-steps"
+      },
+      {
+        "name": "Khaleej Times（转路透）",
+        "url": "https://www.khaleejtimes.com/world/mena/us-israel-iran-saudi-arabia-yemen-war-live-updates-january-1-2027"
+      }
+    ]
+  },
+  {
     "id": "20270101-overnight",
     "time": "2027-01-01 07:13",
     "title": "隔夜市场：油价涨约6%、美债升到约5.2%，美股年末最后一天跌约1.2%；铜因关税涨约10%；澳股周五开盘",
@@ -6308,4 +6335,3 @@
     ]
   }
 ]
-
