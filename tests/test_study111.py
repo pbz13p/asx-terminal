@@ -24,3 +24,11 @@ def test_compare():
 def test_week_change_short_week():
     # 2026-12-26: Christmas week ends on Thursday; base must be the previous Friday, not "last - 7 days"
     assert round(s.week_change({"2026-12-18": 100, "2026-12-24": 102.72}, "2026-12-18", "2026-12-24"), 2) == 2.72
+
+
+def test_rank_liquid_and_groups():
+    days = {"d0": {"A": (1.0, 1.0, 10**6), "B": (1.0, 1.0, 10**6), "C": (0.01, 0.01, 10**9)},
+            "d1": {"A": (1.2, 1.2, 10**6), "B": (0.9, 0.9, 100), "C": (0.02, 0.02, 10**9)}}
+    mv, best = s.rank(days, "d0", "d1", {"A": "Materials"})
+    assert [c for _, c, _ in mv] == ["A"]          # B too thin, C below min price
+    assert best == {"Materials": [("A", mv[0][0])]}
