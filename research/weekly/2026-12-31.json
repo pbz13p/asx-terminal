@@ -1,11 +1,292 @@
 {
   "week_end": "2026-12-31",
   "written": "2027-01-02",
-  "summary": "草稿，数字待填",
-  "indices": [],
-  "sectors": [],
-  "movers": [],
-  "past": [],
-  "next": [],
-  "sources": []
+  "summary": "新年短周只有 3 个交易日（12-29 到 12-31，12-31 14:10 提前收盘，1-1 休市）。ASX 200 一周 -0.36%，12-30 小跌 0.02% 结束了连涨 7 天（The Bull），12-31 继续走低，按 EODHD 推算收约 8,994 点、又跌回 9,000 下方（收盘点位待核）。小盘指数 -1.22%，连续两周跑输大盘。11 个板块 5 涨 6 跌：能源 +1.01%、公用事业 +0.95% 领涨，地产信托 -2.96% 最弱（12-30 单日跌 1.45%，全年约 -8.9%）。全年看：ASX 200 小幅上涨（Reuters 12-31 盘中约 +3.5%，2014 年以来最小年涨幅），能源全年约 +32%、必需消费约 +14%，RBA 一年加息 5 次到 4.85%。美联储 12 月纪要：几乎所有官员认为还要继续加息，有两位觉得可以一次加超过 25 基点；18 人里 17 人预计 2027 年底利率高于现在。波动率预测：第 6 周（12-24 预测）因为假期要到 1-5 收盘后才满 5 个交易日，本期沿用第 5 周数字（±25% 内 26.8%）。",
+  "indices": [
+    {
+      "name": "ASX 200",
+      "code": "XJO",
+      "chg": -0.36,
+      "last": null
+    },
+    {
+      "name": "小盘指数",
+      "code": "XSO",
+      "chg": -1.22,
+      "last": null
+    }
+  ],
+  "sectors": [
+    {
+      "name": "能源",
+      "chg": 1.01
+    },
+    {
+      "name": "公用事业",
+      "chg": 0.95
+    },
+    {
+      "name": "科技",
+      "chg": 0.68
+    },
+    {
+      "name": "必需消费",
+      "chg": 0.43
+    },
+    {
+      "name": "医疗",
+      "chg": 0.26
+    },
+    {
+      "name": "可选消费",
+      "chg": -0.05
+    },
+    {
+      "name": "原材料",
+      "chg": -0.37
+    },
+    {
+      "name": "金融",
+      "chg": -0.39
+    },
+    {
+      "name": "工业",
+      "chg": -0.67
+    },
+    {
+      "name": "通信",
+      "chg": -0.9
+    },
+    {
+      "name": "地产信托",
+      "chg": -2.96
+    }
+  ],
+  "movers": [
+    {
+      "code": "IXR",
+      "chg": 32.3,
+      "price": null,
+      "note": "原材料；一周涨幅最大（流动性过滤后），原因待核"
+    },
+    {
+      "code": "RGS",
+      "chg": 26.0,
+      "price": null,
+      "note": "医疗器械与服务；原因待核"
+    },
+    {
+      "code": "DXN",
+      "chg": 25.6,
+      "price": null,
+      "note": "软件与服务；原因待核"
+    },
+    {
+      "code": "OMA",
+      "chg": 20.0,
+      "price": null,
+      "note": "能源；原因待核"
+    },
+    {
+      "code": "EXR",
+      "chg": 14.9,
+      "price": null,
+      "note": "能源；原因待核"
+    },
+    {
+      "code": "ARU",
+      "chg": 13.8,
+      "price": null,
+      "note": "原材料；原因待核"
+    },
+    {
+      "code": "VUL",
+      "chg": 11.8,
+      "price": null,
+      "note": "原材料；原因待核"
+    },
+    {
+      "code": "NVX",
+      "chg": -26.0,
+      "price": null,
+      "note": "一周跌幅最大，原因待核"
+    },
+    {
+      "code": "JNS",
+      "chg": -22.3,
+      "price": null,
+      "note": "原因待核"
+    }
+  ],
+  "sector_leaders": {
+    "原材料": [
+      "IXR +32.3%",
+      "ARU +13.8%",
+      "VUL +11.8%"
+    ],
+    "医疗器械与服务": [
+      "RGS +26.0%",
+      "IDX +4.3%",
+      "REG +1.5%"
+    ],
+    "软件与服务": [
+      "DXN +25.6%",
+      "APX +3.3%",
+      "WTC +3.2%"
+    ],
+    "能源": [
+      "OMA +20.0%",
+      "EXR +14.9%",
+      "TBN +3.2%"
+    ],
+    "资本品": [
+      "DRO +7.5%",
+      "TEA +5.1%",
+      "FDC +2.7%"
+    ],
+    "医药生物": [
+      "AVH +2.4%",
+      "CSL +1.4%",
+      "MYX +0.0%"
+    ],
+    "金融服务": [
+      "HMC +2.0%",
+      "AFG +1.4%",
+      "ASX +1.1%"
+    ],
+    "公用事业": [
+      "APA +1.3%",
+      "ORG +0.8%",
+      "AGL +0.6%"
+    ],
+    "银行": [
+      "CBA -0.3%",
+      "NAB -0.7%",
+      "WBC -0.8%"
+    ],
+    "房地产信托": [
+      "HCW -1.3%",
+      "RFF -1.6%",
+      "GMG -1.6%"
+    ]
+  },
+  "sectors_source": "指数和 11 个板块一周涨跌由 EODHD 行业指数算（第 111 轮，GitHub Actions quick-study run 53249305454，12-24 收盘 → 12-31 收盘）",
+  "movers_note": "个股排行是第 111 轮新加的全市场版：EODHD 批量日线，只算本周每天成交额中位数 ≥ 30 万澳元、股价 ≥ 5 分的 524 只；一周涨跌用未复权收盘价，前 12 名和后 8 名都查过 EODHD 拆股/合股记录，没有。原因还没查原始公告，只有 EODHD 一个来源。行业组按 ASX 公司名录的 GICS 行业组。",
+  "past": [
+    {
+      "date": "2026-12-30",
+      "region": "美国",
+      "event": "美联储 12 月（8–9 日）会议纪要",
+      "result": "12 月一致加息 25 基点到 4.00–4.25%；几乎所有官员认为还要继续加息，两位认为可以加超过 25 基点；多数认为降通胀进展停滞；点阵图 17/18 人预计 2027 年底利率高于现在，2027 年中位数 4.6%（美联储新闻稿；StockAnalysis 摘要，纪要原文未逐句核）"
+    },
+    {
+      "date": "2026-12-30",
+      "region": "澳洲",
+      "event": "ASX 200 结束连涨",
+      "result": "小跌 0.02%，结束 7 连涨；地产信托 -1.45% 最差，NXT -4.5%；Coles、QBE、IAG、Computershare 等创 52 周新高（The Bull）"
+    },
+    {
+      "date": "2026-12-31",
+      "region": "澳洲",
+      "event": "2026 最后一个交易日（14:10 收盘）",
+      "result": "盘中跌约 0.5%；全年约 +3.5%，第四年上涨但是 2014 年以来最小年涨幅；能源全年约 +32%、医疗约 +9%、矿业约 +5.7%、金融约 +1.4%（Reuters）"
+    },
+    {
+      "date": "2026 全年",
+      "region": "澳洲",
+      "event": "RBA",
+      "result": "2026 年加息 5 次（2、3、5、9、11 月）到 4.85%，12 月一致按兵不动；多数银行预计 2 月首次会议不动（Reuters 转载）"
+    },
+    {
+      "date": "2026-12-31",
+      "region": "中国",
+      "event": "12 月官方 PMI",
+      "result": "待核（本次没查到 2026 年 12 月的数字）"
+    }
+  ],
+  "next": [
+    {
+      "date": "2027-01-05",
+      "region": "澳洲",
+      "event": "波动率预测第 6 周（12-24 预测）满 5 个交易日，收盘后出命中率",
+      "note": "voltrack"
+    },
+    {
+      "date": "2027-01-06",
+      "region": "美国",
+      "event": "12 月 ISM 制造业、11 月 JOLTS 职位空缺（美东 1-5 10:00，墨尔本 1-6 02:00）",
+      "note": "ThriveInMarkets"
+    },
+    {
+      "date": "2027-01-06",
+      "region": "澳洲",
+      "event": "11 月 CPI（月度）",
+      "note": "ABC；Newsquawk 列在 1 月第 2 周"
+    },
+    {
+      "date": "2027-01-09",
+      "region": "美国",
+      "event": "12 月非农就业（美东 1-8，墨尔本 1-9 凌晨，具体时间待核）",
+      "note": "ThriveInMarkets、Newsquawk"
+    },
+    {
+      "date": "2027-01-13",
+      "region": "美国",
+      "event": "12 月 CPI",
+      "note": "BLS（之前核过）"
+    },
+    {
+      "date": "2027-01-21",
+      "region": "澳洲",
+      "event": "12 月就业数据",
+      "note": "ABS"
+    },
+    {
+      "date": "2027-01-27",
+      "region": "美国",
+      "event": "美联储议息",
+      "note": "StockAnalysis、Newsquawk"
+    },
+    {
+      "date": "2027-01-27",
+      "region": "澳洲",
+      "event": "四季度 CPI",
+      "note": "InvestingLive"
+    },
+    {
+      "date": "2027-02-09",
+      "region": "澳洲",
+      "event": "RBA 议息（14:30 AEDT）",
+      "note": "RBA 日历"
+    }
+  ],
+  "vol_track": {
+    "forecast_date": "2026-12-18",
+    "horizon": "5 天",
+    "n": 198,
+    "hit_25pct": 26.8,
+    "beat_naive": 63.6,
+    "direction": 67.7,
+    "hit_cal": 30.8,
+    "prev_hit_25pct": 28.3,
+    "prev_beat_naive": 35.9,
+    "series": [
+      57.7,
+      45.7,
+      45.5,
+      28.3,
+      26.8
+    ],
+    "source": "GitHub Actions market-study run 53162690419（[track] 行，2027-01-01）",
+    "note": "第 6 周（12-24 预测）因假期 1-5 收盘后才满 5 个交易日；中位数版影子命中率 hit_med 从 12-30 以后的周开始记（第 113 轮），最早 1 月中出第一个数。下周各股票波动率预测在终端「📅 周报」里现算。"
+  },
+  "sources": [
+    "https://stockanalysis.com/news/fed-minutes-december-2026/",
+    "https://federalreserve.gov/newsevents/pressreleases/monetary20261230a.htm",
+    "https://wtvbam.com/2026/12/30/australian-shares-set-for-smallest-annual-gain-since-2014-as-inflation-rate-hikes-bite/",
+    "https://political.org/2026/12/31/australian-shares-head-for-smallest-annual-gain-since-2014-as-rate-hikes-inflation-bite/",
+    "https://thebull.com.au/news/asx-200-holding-gains-into-year-end-todays-movers/",
+    "https://thriveinmarkets.com/calendar/2027-01-04/",
+    "https://www.newsquawk.com/headlines/newsquawk-calendar-of-key-events---january-2027"
+  ]
 }
