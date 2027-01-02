@@ -1,5 +1,35 @@
 [
   {
+    "id": "20270102-iran-war-khamenei-targeted-gulf-retaliation",
+    "time": "2027-01-02 13:13",
+    "title": "更新：美方称伊朗最高领袖穆杰塔巴·哈梅内伊是空袭目标之一（生死未明）；伊朗报复美军地区基地和以色列，迪拜、巴格达传爆炸",
+    "what": "CBS引美国官员称穆杰塔巴·哈梅内伊在美以空袭目标之列，状态不明（纽约邮报、Axios也这么报，未说消息来源）；打击对象包括革命卫队、核设施、导弹和无人机基地、指挥节点，以色列称行动名“真正联盟”。伤亡暂无数字。伊朗革命卫队称对美以目标发动“大规模导弹和无人机打击”，Nour News称打了美军地区基地（损失未报）；耶路撒冷、特拉维夫传爆炸，以色列机场全部停飞；阿联酋称发现“威胁”、迪拜传爆炸（暂无损失报告），约旦拦截越境导弹，巴格达、卡尔巴拉传爆炸；美国提高阿联酋、约旦、沙特旅行警告。截至美东1日21:13（墨尔本2日13:13）未见霍尔木兹正式封锁的报道。",
+    "why": "特朗普称革命卫队是“必须根除的毒瘤”，指伊朗策划暗杀、发展化学武器（未出示证据）；并警告伊朗若打地区油气设施，就“彻底摧毁”伊朗能源设施和经济。沙特王储事前劝特朗普别打。特朗普美东周六上午9点（墨尔本周日凌晨1点）在海湖庄园开发布会。",
+    "impact": "油价：美国时间周日晚（墨尔本周一上午）期货开盘，跳涨风险大；若伊朗打海湾油气设施或封锁霍尔木兹，可能大幅上涨（推断）。澳股、美股、A股：1月4日（周一）开盘先看避险，能源（Woodside、Santos）、金矿、黄金偏受益，航空（Qantas）、高估值科技承压（推断）。美债约5.2%叠加油价推高通胀预期，美联储加息压力更大（推断）。",
+    "tags": [
+      "油价",
+      "黄金",
+      "宏观",
+      "美股",
+      "澳股",
+      "A股"
+    ],
+    "sources": [
+      {
+        "name": "CBS News（直播）",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+      },
+      {
+        "name": "Business Standard（转彭博）",
+        "url": "https://www.business-standard.com/world-news/us-israel-reignite-iran-war-with-wave-of-new-attacks-tehran-retaliates-127010200057_1.html"
+      },
+      {
+        "name": "PBS NewsHour（AP直播）",
+        "url": "https://www.pbs.org/newshour/world/live-updates-u-s-israel-launch-new-strikes-against-iran"
+      }
+    ]
+  },
+  {
     "id": "20270102-us-israel-strike-iran",
     "time": "2027-01-02 11:13",
     "title": "美以对伊朗发动新一轮联合空袭，伊朗向以色列发射导弹报复",
