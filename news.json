@@ -1,5 +1,35 @@
 [
   {
+    "id": "20270102-us-israel-strike-iran",
+    "time": "2027-01-02 11:13",
+    "title": "美以对伊朗发动新一轮联合空袭，伊朗向以色列发射导弹报复",
+    "what": "墨尔本时间1月2日约09:40（UTC 1日22:40），伊朗官方媒体报德黑兰、马什哈德、伊斯法罕等多地爆炸；特朗普在社交媒体称美国实施了“导弹、空中和无人机攻击”，以军称“恢复打击以削弱核计划”；约10:00起伊朗向以色列发射多波导弹，特拉维夫拉响防空警报。伤亡、霍尔木兹后续待核。",
+    "why": "美伊停火破裂后霍尔木兹连日油轮触雷遇袭；特朗普1日与国安团队开会，并对NBC称“看来总有一天会动手”，数小时后即开打。",
+    "impact": "油价周四已涨约7%到布伦特90美元，周一开盘大概率再跳涨；黄金、能源股（WDS、STO）、金矿股偏利好，航空、运输和高估值科技股承压；美股期货墨尔本周一10点左右开盘、澳股A股周一（1月4日）开盘先看避险情绪。",
+    "tags": [
+      "油价",
+      "黄金",
+      "美股",
+      "澳股",
+      "A股",
+      "宏观"
+    ],
+    "sources": [
+      {
+        "name": "NPR",
+        "url": "https://www.nwpb.org/npr-top-stories/2027-01-01/the-u-s-and-israel-have-launched-new-strikes-against-iran"
+      },
+      {
+        "name": "UK Defence Journal",
+        "url": "https://ukdefencejournal.org.uk/us-and-israel-launch-fresh-strikes-across-iran/"
+      },
+      {
+        "name": "NBC News",
+        "url": "https://www.nbcnews.com/world/middle-east/live-blog/live-updates-iran-trump-us-israel-launch-attack-mojtaba-khamenei-rcna617414"
+      }
+    ]
+  },
+  {
     "id": "20270102-uk-withdraws-iran-staff",
     "time": "2027-01-02 09:13",
     "title": "英国临时撤出驻伊朗使馆人员，美伊开战担忧升温；霍尔木兹周五又报多起油轮触雷、遇袭",
