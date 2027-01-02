@@ -1,5 +1,34 @@
 [
   {
+    "id": "20270102-irgc-bans-gulf-tanker-docking",
+    "time": "2027-01-02 19:13",
+    "title": "伊朗革命卫队禁止油轮停靠波斯湾、阿曼湾油码头，威胁打击装货港口；特朗普称“不要协议”",
+    "what": "伊朗革命卫队1月2日（周六）宣布：“德黑兰时间今天下午5点起（UTC 13:30，墨尔本3日00:30），禁止油轮停靠波斯湾和阿曼湾的油码头”；伊朗海军称“我们会打击它们装货的港口”（ANI，Tribune墨尔本约18:37刊发），同时开始报复行动第一波。特朗普对纽约时报说“我不找谈判，不要协议”，对Fox称打击“远没结束，会持续很久”。截至CBS美东2日2:51的更新，伊朗未官方确认或否认最高领袖穆杰塔巴·哈梅内伊生死；暂未见海湾油气设施被打。IEA：2026年11月海湾石油日出口约1,780万桶，约1,180万桶经霍尔木兹。",
+    "why": "美以1日晚恢复对伊朗大规模空袭、瞄准伊朗领导层，伊朗从打美军地区基地和以色列，升级到威胁整个海湾的石油出口；特朗普此前警告伊朗若打海湾能源设施，美国就打伊朗电厂。",
+    "impact": "油价：周四布伦特已到90.33美元，美国时间周日晚（墨尔本周一上午）期货开盘跳涨风险很大；若伊朗真打沙特、阿联酋等装货港，涨幅可能很大（推断）。澳股：1月4日（周一）开盘，能源（Woodside、Santos）、金矿偏受益，Qantas和高估值股承压（推断）。美股、A股：1月4日开盘，油价推高通胀预期，美联储加息压力更大、压估值（推断）。特朗普美东周六上午9点（墨尔本周日凌晨1点）开发布会。",
+    "tags": [
+      "油价",
+      "宏观",
+      "澳股",
+      "美股",
+      "A股"
+    ],
+    "sources": [
+      {
+        "name": "Times of Israel",
+        "url": "https://www.timesofisrael.com/liveblog_entry/irgc-bans-oil-tankers-from-docking-at-persian-gulf-and-gulf-of-oman-terminals/"
+      },
+      {
+        "name": "Tribune（转ANI）",
+        "url": "https://www.tribuneindia.com/news/iran-us-conflict/iran-armed-forces-blocks-tankers-from-docking-in-persian-gulf-and-gulf-of-oman-tehran-vows-father-of-missiles"
+      },
+      {
+        "name": "CBS News（直播）",
+        "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/"
+      }
+    ]
+  },
+  {
     "id": "20270102-israel-believes-mojtaba-killed",
     "time": "2027-01-02 17:13",
     "title": "更新：以色列告诉美方“相信”伊朗最高领袖穆杰塔巴·哈梅内伊已在马什哈德空袭中身亡（未证实）",
